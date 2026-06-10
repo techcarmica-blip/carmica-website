@@ -1,0 +1,602 @@
+[
+  {
+    "slug": "/ceramic-coating-pune",
+    "component": "CeramicCoatingPune",
+    "category": "services",
+    "title": "Ceramic Coating for Cars in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/graphene-coating-pune",
+    "component": "GrapheneCoatingPune",
+    "category": "services",
+    "title": "Graphene Coating for Cars in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/ppf-paint-protection-film-pune",
+    "component": "PpfPaintProtectionFilmPune",
+    "category": "services",
+    "title": "Paint Protection Film (PPF) in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/compounding-polishing-pune",
+    "component": "CompoundingPolishingPune",
+    "category": "education",
+    "title": "Car Compounding & Polishing in Pune | Swirl Mark Removal | Carmica"
+  },
+  {
+    "slug": "/deep-interior-car-cleaning-pune",
+    "component": "DeepInteriorCarCleaningPune",
+    "category": "services",
+    "title": "Deep Interior Car Cleaning in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/foam-wash-car-detailing-pune",
+    "component": "FoamWashCarDetailingPune",
+    "category": "services",
+    "title": "Foam Wash & Car Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/full-car-detailing-package-pune",
+    "component": "FullCarDetailingPackagePune",
+    "category": "services",
+    "title": "Full Car Detailing Packages in Pune | Silver, Gold & Platinum | Carmica"
+  },
+  {
+    "slug": "/silver-detailing-package-pune",
+    "component": "SilverDetailingPackagePune",
+    "category": "services",
+    "title": "Silver Car Detailing Package Pune | Foam Wash + Interior | Carmica"
+  },
+  {
+    "slug": "/gold-detailing-package-pune",
+    "component": "GoldDetailingPackagePune",
+    "category": "services",
+    "title": "Gold Car Detailing Package Pune | Ceramic Coating + Polish | Carmica"
+  },
+  {
+    "slug": "/platinum-detailing-package-pune",
+    "component": "PlatinumDetailingPackagePune",
+    "category": "services",
+    "title": "Platinum Car Detailing Package Pune | PPF + Graphene + Full Interior | Carmica"
+  },
+  {
+    "slug": "/new-car-protection-package-pune",
+    "component": "NewCarProtectionPackagePune",
+    "category": "services",
+    "title": "New Car Protection Package in Pune | PPF + Ceramic Before First Drive | Carmica"
+  },
+  {
+    "slug": "/monsoon-car-protection-pune",
+    "component": "MonsoonCarProtectionPune",
+    "category": "education",
+    "title": "Monsoon Car Protection Package Pune | Rain, Rust & Coating | Carmica"
+  },
+  {
+    "slug": "/windshield-glass-coating-pune",
+    "component": "WindshieldGlassCoatingPune",
+    "category": "services",
+    "title": "Windshield & Glass Coating in Pune | Rain Repellent | Carmica"
+  },
+  {
+    "slug": "/headlight-restoration-pune",
+    "component": "HeadlightRestorationPune",
+    "category": "services",
+    "title": "Headlight Restoration in Pune | Yellowed & Foggy Headlights | Carmica"
+  },
+  {
+    "slug": "/engine-bay-cleaning-pune",
+    "component": "EngineBayCleaningPune",
+    "category": "services",
+    "title": "Engine Bay Cleaning in Pune | Professional Detailing | Carmica"
+  },
+  {
+    "slug": "/underbody-rust-protection-pune",
+    "component": "UnderbodyRustProtectionPune",
+    "category": "services",
+    "title": "Underbody Rust Protection Coating Pune | Anti-Corrosion | Carmica"
+  },
+  {
+    "slug": "/car-ac-cleaning-pune",
+    "component": "CarAcCleaningPune",
+    "category": "services",
+    "title": "Car AC Vent Cleaning & Sanitisation Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/paint-correction-pune",
+    "component": "PaintCorrectionPune",
+    "category": "services",
+    "title": "Paint Correction Service in Pune | Scratch & Swirl Removal | Carmica"
+  },
+  {
+    "slug": "/car-odour-removal-pune",
+    "component": "CarOdourRemovalPune",
+    "category": "services",
+    "title": "Car Odour Removal in Pune | Ozone Treatment | Carmica Auto Detail"
+  },
+  {
+    "slug": "/pre-sale-car-detailing-pune",
+    "component": "PreSaleCarDetailingPune",
+    "category": "services",
+    "title": "Pre-Sale Car Detailing in Pune | Resale Value Detailing | Carmica"
+  },
+  {
+    "slug": "/fleet-corporate-detailing-pune",
+    "component": "FleetCorporateDetailingPune",
+    "category": "services",
+    "title": "Fleet & Corporate Car Detailing Pune | Bulk Packages | Carmica"
+  },
+  {
+    "slug": "/luxury-suv-detailing-pune",
+    "component": "LuxurySuvDetailingPune",
+    "category": "services",
+    "title": "Luxury & SUV Car Detailing Pune | BMW, Mercedes, Audi, Range Rover | Carmica"
+  },
+  {
+    "slug": "/ceramic-vs-graphene-coating-pune",
+    "component": "CeramicVsGrapheneCoatingPune",
+    "category": "education",
+    "title": "Ceramic vs Graphene Coating \u2014 Which Is Better? | Carmica Pune"
+  },
+  {
+    "slug": "/doorstep-car-detailing-pune",
+    "component": "DoorstepCarDetailingPune",
+    "category": "services",
+    "title": "Doorstep Car Detailing in Pune | At-Home Service | Carmica"
+  },
+  {
+    "slug": "/bike-detailing-pune",
+    "component": "BikeDetailingPune",
+    "category": "services",
+    "title": "Bike & Two-Wheeler Detailing in Pune | Royal Enfield, KTM | Carmica"
+  },
+  {
+    "slug": "/hyundai-creta-ceramic-coating-pune",
+    "component": "HyundaiCretaCeramicCoatingPune",
+    "category": "models",
+    "title": "Hyundai Creta Ceramic Coating in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/kia-seltos-ppf-detailing-pune",
+    "component": "KiaSeltosPpfDetailingPune",
+    "category": "models",
+    "title": "Kia Seltos PPF & Detailing in Pune | Paint Protection Film | Carmica"
+  },
+  {
+    "slug": "/mahindra-xuv700-ceramic-coating-pune",
+    "component": "MahindraXuv700CeramicCoatingPune",
+    "category": "models",
+    "title": "Mahindra XUV700 Ceramic Coating in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/tata-nexon-detailing-pune",
+    "component": "TataNexonDetailingPune",
+    "category": "models",
+    "title": "Tata Nexon Compounding & Ceramic Coating Pune | Carmica"
+  },
+  {
+    "slug": "/toyota-innova-hycross-detailing-pune",
+    "component": "ToyotaInnovaHycrossDetailingPune",
+    "category": "models",
+    "title": "Toyota Innova HyCross Detailing & Interior Cleaning Pune | Carmica"
+  },
+  {
+    "slug": "/mahindra-scorpio-n-detailing-pune",
+    "component": "MahindraScorpioNDetailingPune",
+    "category": "models",
+    "title": "Mahindra Scorpio-N Detailing & PPF in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/tata-harrier-detailing-pune",
+    "component": "TataHarrierDetailingPune",
+    "category": "models",
+    "title": "Tata Harrier Detailing & Graphene Coating Pune | Carmica"
+  },
+  {
+    "slug": "/maruti-grand-vitara-detailing-pune",
+    "component": "MarutiGrandVitaraDetailingPune",
+    "category": "models",
+    "title": "Maruti Grand Vitara Ceramic Coating Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/honda-city-detailing-pune",
+    "component": "HondaCityDetailingPune",
+    "category": "models",
+    "title": "Honda City Detailing & PPF in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/vw-taigun-detailing-pune",
+    "component": "VwTaigunDetailingPune",
+    "category": "models",
+    "title": "Volkswagen Taigun Ceramic Coating & Compounding Pune | Carmica"
+  },
+  {
+    "slug": "/skoda-kushaq-detailing-pune",
+    "component": "SkodaKushaqDetailingPune",
+    "category": "models",
+    "title": "Skoda Kushaq Detailing & PPF in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/toyota-fortuner-detailing-pune",
+    "component": "ToyotaFortunerDetailingPune",
+    "category": "models",
+    "title": "Toyota Fortuner Detailing & Graphene Coating Pune | Carmica"
+  },
+  {
+    "slug": "/mahindra-thar-roxx-detailing-pune",
+    "component": "MahindraTharRoxxDetailingPune",
+    "category": "models",
+    "title": "Mahindra Thar Roxx Detailing & Protection Pune | Carmica"
+  },
+  {
+    "slug": "/mg-hector-detailing-pune",
+    "component": "MgHectorDetailingPune",
+    "category": "models",
+    "title": "MG Hector Ceramic Coating & Interior Detailing Pune | Carmica"
+  },
+  {
+    "slug": "/jeep-compass-detailing-pune",
+    "component": "JeepCompassDetailingPune",
+    "category": "models",
+    "title": "Jeep Compass Detailing & PPF in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/hyundai-tucson-detailing-pune",
+    "component": "HyundaiTucsonDetailingPune",
+    "category": "models",
+    "title": "Hyundai Tucson Detailing & Graphene Coating Pune | Carmica"
+  },
+  {
+    "slug": "/bmw-detailing-pune",
+    "component": "BmwDetailingPune",
+    "category": "models",
+    "title": "BMW 3 Series & 5 Series Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/mercedes-benz-detailing-pune",
+    "component": "MercedesBenzDetailingPune",
+    "category": "models",
+    "title": "Mercedes-Benz Detailing in Pune | Ceramic & Graphene Coating | Carmica"
+  },
+  {
+    "slug": "/audi-detailing-pune",
+    "component": "AudiDetailingPune",
+    "category": "models",
+    "title": "Audi Detailing & Ceramic Coating Pune | A4, Q5, Q7 | Carmica"
+  },
+  {
+    "slug": "/range-rover-detailing-pune",
+    "component": "RangeRoverDetailingPune",
+    "category": "models",
+    "title": "Range Rover & Land Rover Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/tata-sierra-detailing-pune",
+    "component": "TataSierraDetailingPune",
+    "category": "models",
+    "title": "Tata Sierra Detailing & New Car Protection Pune | Carmica"
+  },
+  {
+    "slug": "/mahindra-xuv3xo-detailing-pune",
+    "component": "MahindraXuv3xoDetailingPune",
+    "category": "models",
+    "title": "Mahindra XUV 3XO Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/kia-carens-detailing-pune",
+    "component": "KiaCarensDetailingPune",
+    "category": "models",
+    "title": "Kia Carens Interior & Foam Wash in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/hyundai-alcazar-detailing-pune",
+    "component": "HyundaiAlcazarDetailingPune",
+    "category": "models",
+    "title": "Hyundai Alcazar Ceramic Coating Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/toyota-camry-vellfire-detailing-pune",
+    "component": "ToyotaCamryVellfireDetailingPune",
+    "category": "models",
+    "title": "Toyota Camry & Vellfire Detailing Pune | Executive Car Care | Carmica"
+  },
+  {
+    "slug": "/maruti-fronx-detailing-pune",
+    "component": "MarutiFronxDetailingPune",
+    "category": "models",
+    "title": "Maruti Fronx Ceramic Coating Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/tata-nexon-ev-detailing-pune",
+    "component": "TataNexonEvDetailingPune",
+    "category": "models",
+    "title": "Tata Nexon EV Detailing & Paint Protection Pune | Carmica"
+  },
+  {
+    "slug": "/supercar-detailing-pune",
+    "component": "SupercarDetailingPune",
+    "category": "models",
+    "title": "Supercar & Porsche Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/royal-enfield-ktm-detailing-pune",
+    "component": "RoyalEnfieldKtmDetailingPune",
+    "category": "models",
+    "title": "Royal Enfield & KTM Bike Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/volvo-detailing-pune",
+    "component": "VolvoDetailingPune",
+    "category": "models",
+    "title": "Volvo XC40 & XC60 Detailing in Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-kharadi-pune",
+    "component": "CarDetailingKharadiPune",
+    "category": "areas",
+    "title": "Car Detailing in Kharadi, Pune | Ceramic Coating Near You | Carmica"
+  },
+  {
+    "slug": "/ceramic-coating-viman-nagar-pune",
+    "component": "CeramicCoatingVimanNagarPune",
+    "category": "areas",
+    "title": "Ceramic Coating in Viman Nagar, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-hadapsar-pune",
+    "component": "CarDetailingHadapsarPune",
+    "category": "areas",
+    "title": "Car Detailing in Hadapsar, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/ppf-detailing-kalyani-nagar-pune",
+    "component": "PpfDetailingKalyaniNagarPune",
+    "category": "areas",
+    "title": "PPF & Car Detailing in Kalyani Nagar, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-koregaon-park-pune",
+    "component": "CarDetailingKoregaonParkPune",
+    "category": "areas",
+    "title": "Car Detailing in Koregaon Park, Pune | Luxury Car Specialists | Carmica"
+  },
+  {
+    "slug": "/graphene-coating-wagholi-pune",
+    "component": "GrapheneCoatingWagholiPune",
+    "category": "areas",
+    "title": "Car Detailing & Graphene Coating in Wagholi, Pune | Carmica"
+  },
+  {
+    "slug": "/car-detailing-mundhwa-pune",
+    "component": "CarDetailingMundhwaPune",
+    "category": "areas",
+    "title": "Car Detailing in Mundhwa, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/ceramic-coating-magarpatta-pune",
+    "component": "CeramicCoatingMagarpattaPune",
+    "category": "areas",
+    "title": "Car Detailing in Magarpatta City, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-lohegaon-pune",
+    "component": "CarDetailingLohegaonPune",
+    "category": "areas",
+    "title": "Car Detailing in Lohegaon, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-dhanori-pune",
+    "component": "CarDetailingDhanoriPune",
+    "category": "areas",
+    "title": "Car Detailing in Dhanori, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-keshav-nagar-pune",
+    "component": "CarDetailingKeshavNagarPune",
+    "category": "areas",
+    "title": "Car Detailing in Keshav Nagar, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/ppf-detailing-wadgaon-sheri-pune",
+    "component": "PpfDetailingWadgaonSheriPune",
+    "category": "areas",
+    "title": "Car Detailing in Wadgaon Sheri, Pune | PPF & Ceramic | Carmica"
+  },
+  {
+    "slug": "/car-detailing-manjri-pune",
+    "component": "CarDetailingManjriPune",
+    "category": "areas",
+    "title": "Car Detailing in Manjri, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-wanwadi-pune",
+    "component": "CarDetailingWanwadiPune",
+    "category": "areas",
+    "title": "Car Detailing in Wanwadi, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-ghorpadi-pune",
+    "component": "CarDetailingGhorpadiPune",
+    "category": "areas",
+    "title": "Car Detailing in Ghorpadi, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-yerwada-pune",
+    "component": "CarDetailingYerwadaPune",
+    "category": "areas",
+    "title": "Car Detailing in Yerwada, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-amanora-pune",
+    "component": "CarDetailingAmanoraPune",
+    "category": "areas",
+    "title": "Car Detailing in Amanora Park Town, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-vishrantwadi-pune",
+    "component": "CarDetailingVishrantwadiPune",
+    "category": "areas",
+    "title": "Car Detailing in Vishrantwadi, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/car-detailing-nagar-road-pune",
+    "component": "CarDetailingNagarRoadPune",
+    "category": "areas",
+    "title": "Car Detailing on Nagar Road, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/ppf-detailing-phursungi-pune",
+    "component": "PpfDetailingPhursungiPune",
+    "category": "areas",
+    "title": "PPF & Car Detailing in Phursungi, Pune | Carmica Auto Detail"
+  },
+  {
+    "slug": "/carpro-cquartz-ceramic-coating-pune",
+    "component": "CarproCquartzCeramicCoatingPune",
+    "category": "brands",
+    "title": "CarPro Cquartz Ceramic Coating in Pune | Review & Service | Carmica"
+  },
+  {
+    "slug": "/carpro-hydro2-review-india",
+    "component": "CarproHydro2ReviewIndia",
+    "category": "brands",
+    "title": "CarPro HydrO2 Spray Coating India \u2014 Is It Worth It? | Carmica"
+  },
+  {
+    "slug": "/carpro-eraser-paint-prep-india",
+    "component": "CarproEraserPaintPrepIndia",
+    "category": "brands",
+    "title": "CarPro Eraser \u2014 Pre-Coating Paint Prep for Indian Cars | Carmica"
+  },
+  {
+    "slug": "/stek-dynoshield-ppf-pune",
+    "component": "StekDynoshieldPpfPune",
+    "category": "brands",
+    "title": "STEK DYNOshield PPF Installation in Pune | Pricing & Process | Carmica"
+  },
+  {
+    "slug": "/stek-dynomatte-ppf-pune",
+    "component": "StekDynomattePpfPune",
+    "category": "brands",
+    "title": "STEK DYNOmatte Matte PPF in Pune | Paint Protection Film | Carmica"
+  },
+  {
+    "slug": "/stek-vs-3m-ppf-india",
+    "component": "StekVs3mPpfIndia",
+    "category": "brands",
+    "title": "STEK vs 3M PPF India \u2014 Which Is Better for Indian Cars? | Carmica"
+  },
+  {
+    "slug": "/knight-skin-ppf-pune",
+    "component": "KnightSkinPpfPune",
+    "category": "brands",
+    "title": "Knight Skin PPF in Pune | Paint Protection Film Installation | Carmica"
+  },
+  {
+    "slug": "/knight-skin-vs-stek-ppf",
+    "component": "KnightSkinVsStekPpf",
+    "category": "brands",
+    "title": "Knight Skin vs STEK PPF \u2014 Which Is Better for Indian Cars? | Carmica"
+  },
+  {
+    "slug": "/detailmax-products-pune",
+    "component": "DetailmaxProductsPune",
+    "category": "brands",
+    "title": "DetailMax Products \u2014 Professional Detailing in Pune | Carmica"
+  },
+  {
+    "slug": "/best-ceramic-coating-brands-india",
+    "component": "BestCeramicCoatingBrandsIndia",
+    "category": "brands",
+    "title": "Best Ceramic Coating Brands in India 2025 | Honest Comparison | Carmica"
+  },
+  {
+    "slug": "/graphene-vs-ceramic-coating-india",
+    "component": "GrapheneVsCeramicCoatingIndia",
+    "category": "education",
+    "title": "Graphene vs Ceramic Coating in India \u2014 Which Is Better? | Carmica"
+  },
+  {
+    "slug": "/carpro-perl-tyre-trim-india",
+    "component": "CarproPerlTyreTrimIndia",
+    "category": "brands",
+    "title": "CarPro PERL Tyre & Trim Dressing India | Review | Carmica"
+  },
+  {
+    "slug": "/what-is-ceramic-coating-india",
+    "component": "WhatIsCeramicCoatingIndia",
+    "category": "education",
+    "title": "What Is Ceramic Coating? Complete Guide for Indian Car Owners | Carmica"
+  },
+  {
+    "slug": "/what-is-graphene-coating-india",
+    "component": "WhatIsGrapheneCoatingIndia",
+    "category": "education",
+    "title": "What Is Graphene Coating for Cars? India Guide 2025 | Carmica"
+  },
+  {
+    "slug": "/ceramic-coating-vs-ppf-india",
+    "component": "CeramicCoatingVsPpfIndia",
+    "category": "education",
+    "title": "Ceramic Coating vs PPF \u2014 Which Should You Choose in India? | Carmica"
+  },
+  {
+    "slug": "/ceramic-coating-cost-pune-2025",
+    "component": "CeramicCoatingCostPune2025",
+    "category": "education",
+    "title": "Ceramic Coating Cost in Pune 2025 | Pricing Guide | Carmica"
+  },
+  {
+    "slug": "/ppf-cost-pune",
+    "component": "PpfCostPune",
+    "category": "education",
+    "title": "PPF Cost in Pune 2025 | Full-Body vs Partial Pricing Guide | Carmica"
+  },
+  {
+    "slug": "/car-protection-monsoon-pune",
+    "component": "CarProtectionMonsoonPune",
+    "category": "education",
+    "title": "How to Protect Your Car in Pune's Monsoon | Carmica Guide"
+  },
+  {
+    "slug": "/what-is-paint-compounding-india",
+    "component": "WhatIsPaintCompoundingIndia",
+    "category": "education",
+    "title": "What Is Paint Compounding? Swirl Marks Explained | Carmica Pune"
+  },
+  {
+    "slug": "/is-ceramic-coating-worth-it-india",
+    "component": "IsCeramicCoatingWorthItIndia",
+    "category": "education",
+    "title": "Is Ceramic Coating Worth It in India? Honest Answer | Carmica Pune"
+  },
+  {
+    "slug": "/maintain-ceramic-coated-car-india",
+    "component": "MaintainCeramicCoatedCarIndia",
+    "category": "education",
+    "title": "How to Maintain a Ceramic Coated Car in India | Carmica Guide"
+  },
+  {
+    "slug": "/automatic-vs-hand-wash-india",
+    "component": "AutomaticVsHandWashIndia",
+    "category": "education",
+    "title": "Automatic Car Wash vs Hand Wash \u2014 Which Damages Paint? | Carmica"
+  },
+  {
+    "slug": "/remove-water-spots-car-paint-pune",
+    "component": "RemoveWaterSpotsCarPaintPune",
+    "category": "education",
+    "title": "How to Remove Water Spots from Car Paint in Pune | Carmica Guide"
+  },
+  {
+    "slug": "/new-car-detailing-guide-india",
+    "component": "NewCarDetailingGuideIndia",
+    "category": "education",
+    "title": "New Car Detailing \u2014 Do You Need It Before Driving Home? | Carmica"
+  },
+  {
+    "slug": "/car-detailing-resale-value-india",
+    "component": "CarDetailingResaleValueIndia",
+    "category": "education",
+    "title": "Car Detailing for Resale Value \u2014 Does It Actually Help? | Carmica Pune"
+  }
+]

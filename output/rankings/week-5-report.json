@@ -1,0 +1,328 @@
+{
+  "week": 5,
+  "report_date": "2026-05-24",
+  "data_source": "gsc-metrics-api",
+  "gsc_site_property": "sc-domain:carmica.in",
+  "gsc_period": { "start": "2026-04-26", "end": "2026-05-23" },
+  "active_data_days": ["2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22", "2026-05-23"],
+  "overall": {
+    "clicks": 5,
+    "impressions": 290,
+    "ctr": "1.72%",
+    "avg_position": 22.0,
+    "note": "Trend totals from 6 active days. Clicks +67% vs Week 4 (3→5). Impressions +88% (154→290). CTR dipped slightly as impressions outpaced clicks — expected at this stage."
+  },
+  "vs_week_4": {
+    "clicks_change": "+2 (3 → 5)",
+    "impressions_change": "+136 (154 → 290) — +88% week over week",
+    "ctr_change": "-0.46% (2.18% → 1.72%) — impressions growing faster than clicks, driven by 0% CTR pages",
+    "avg_position_change": "Slight improvement — more active days, more indexed pages pulling queries",
+    "key_note": "Strong impression growth. CTR is the problem — /contact (29 imp, 0%), /ceramic-coating-in-pune-worth-it/ (19 imp, 0%), /areas/kharadi (15 imp, 0%), /areas/hadapsar (11 imp, 0%) are all generating impressions but zero clicks."
+  },
+  "keywords_tracked": 25,
+  "rising": [
+    {
+      "keyword": "carmica",
+      "prev": 6.9,
+      "curr": 5.3,
+      "change": "+1.6",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "note": "Continuing to rise — Week 3: 9.6, Week 4: 6.9, Week 5: 5.3. Will reach pos 3-4 in 2-3 weeks. Homepage meta fix applied 2026-05-22 but CTR still 0% despite pos 5.3 and 18 impressions. Needs a stronger meta description."
+    },
+    {
+      "keyword": "car mechanic in wadgaon sheri pune",
+      "prev": 67,
+      "curr": 53.2,
+      "change": "+13.8",
+      "impressions": 9,
+      "note": "Area page pulling adjacent queries. Not a core keyword — monitor only."
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "prev": 17.7,
+      "curr": 17.3,
+      "change": "+0.4",
+      "impressions": 8,
+      "note": "Marginal gain. Tied to /areas/kharadi redirect issue — fixing redirect could accelerate this."
+    }
+  ],
+  "stable": [
+    { "keyword": "carmica auto detail", "prev": 1, "curr": 1, "impressions": 12, "clicks": 2, "ctr": 16.67, "note": "Holding #1. Best performing keyword by CTR." },
+    { "keyword": "cara mica", "prev": 3, "curr": 3, "impressions": 1 },
+    { "keyword": "car ppf installation service in kharadi pune", "prev": 6, "curr": 9.9, "change": "-3.9", "impressions": 9, "ctr": 0, "note": "Slipped 3.9 positions — approaching falling threshold. Still zero CTR. Redirect fix on /areas/kharadi is critical before this drops further." },
+    { "keyword": "car wash near me", "prev": 9, "curr": 9, "impressions": 1 },
+    { "keyword": "ceramic coating for bikes near me", "prev": 10, "curr": 10, "impressions": 1, "ctr": 0, "note": "Holding pos 10. Optimize /ceramic-coating-bikes/ meta to pull clicks." },
+    { "keyword": "car wash kharadi", "prev": 12, "curr": 12, "impressions": 1, "ctr": 0, "note": "Stable — tied to /areas/kharadi fix." },
+    { "keyword": "car scratch remover spray", "curr": 14, "impressions": 1, "note": "New last week — holding. Not a core keyword." },
+    { "keyword": "car scratch remover wax", "prev": 16, "curr": 16, "impressions": 1 },
+    { "keyword": "ceramic coating near me", "curr": 16, "impressions": 1, "note": "Week 4 new entry — holding at pos 16. HIGH VALUE keyword — old /ceramic-coating/ WP page pulling this. Target with new service page once indexed." },
+    { "keyword": "car washing center in vadgaon sheri pune", "prev": 16, "curr": 16, "impressions": 8, "ctr": 0, "note": "Stable at 16. Area page signal — 8 impressions with 0 CTR." },
+    { "keyword": "car scratch remover shop near me", "prev": 19, "curr": 19, "impressions": 1 },
+    { "keyword": "auto body shops pune", "prev": 17.7, "curr": 19.3, "change": "-1.6", "impressions": 6, "note": "Slight drop — within stable range." },
+    { "keyword": "car ppf installation service in ghorpadi pune", "prev": 21, "curr": 21, "impressions": 5 },
+    { "keyword": "auto body repairing shop in pune", "prev": 34.3, "curr": 37, "change": "-2.7", "impressions": 10, "note": "Slight drop — not a core keyword." },
+    { "keyword": "car ppf installation service in dhankawadi pune", "prev": 36, "curr": 35.4, "change": "+0.6", "impressions": 9 },
+    { "keyword": "car ppf installation service in wagholi pune", "prev": 36, "curr": 36, "impressions": 2 },
+    { "keyword": "car garage in kalyani nagar pune", "prev": 47.7, "curr": 47, "change": "+0.7", "impressions": 5 },
+    { "keyword": "car painting pune", "prev": 1, "curr": 1, "impressions": 1, "note": "Holding #1. Unexpected ranking — do not optimize for this keyword." },
+    { "keyword": "car ppf in pune", "prev": 41, "curr": 41, "impressions": 1, "note": "Core PPF keyword — holding pos 41. Needs new PPF service page to get indexed." }
+  ],
+  "falling": [
+    {
+      "keyword": "car ppf installation service in pune",
+      "prev": 41,
+      "curr": 49.6,
+      "change": "-8.6",
+      "impressions": 7,
+      "note": "FALLING. Dropped 8.6 positions. Not a core keyword but confirms general PPF signals weakening. Likely caused by new content not yet indexed — once ceramic-coating/ppf service pages are indexed, these generic signals should stabilize.",
+      "action": "Monitor — will stabilize once new service pages are indexed and pass link equity. No direct action needed now."
+    },
+    {
+      "keyword": "auto body shop in pune",
+      "prev": 16,
+      "curr": 26,
+      "change": "-10",
+      "impressions": 4,
+      "note": "Dropped 10 positions. Not a core keyword — not a target for Carmica's service positioning.",
+      "action": "No action — not worth optimizing for."
+    }
+  ],
+  "new_entries": [
+    {
+      "keyword": "bike ppf pune",
+      "curr": 1,
+      "impressions": 1,
+      "clicks": 0,
+      "note": "RANKED #1 on first appearance. Bikes PPF page (/paint-protection-film-bikes/) is pulling this. Low volume for now but confirms bikes content is indexed and ranking. Add internal link from /ceramic-coating-bikes/ to the bikes PPF page."
+    },
+    {
+      "keyword": "ceramic coating near me for bike",
+      "curr": 12,
+      "impressions": 2,
+      "ctr": 0,
+      "note": "NEW — pos 12 with 2 impressions. /ceramic-coating-bikes/ page pulling this. Optimize meta to capture clicks. Related to 'ceramic coating for bikes near me' (pos 10)."
+    },
+    {
+      "keyword": "liquid glass coating for cars",
+      "curr": 15,
+      "impressions": 1,
+      "note": "Not a target keyword — monitoring only."
+    },
+    {
+      "keyword": "mica car",
+      "curr": 4,
+      "impressions": 1,
+      "note": "Brand misspelling variant — monitoring only."
+    }
+  ],
+  "not_ranking": [
+    "ceramic coating Pune",
+    "graphene coating Pune",
+    "paint correction Pune",
+    "car detailing packages Pune",
+    "2 step paint correction Pune",
+    "swirl mark removal Pune",
+    "machine polish Pune",
+    "car paint correction price Pune",
+    "PPF installation Pune",
+    "ceramic coating Kalyani Nagar Pune",
+    "ceramic coating Kharadi Pune",
+    "PPF Koregaon Park Pune"
+  ],
+  "top_pages_this_week": [
+    { "page": "carmica.in/", "clicks": 3, "impressions": 54, "ctr": "5.56%", "avg_position": 3.6, "note": "Non-www homepage — solid. 3 clicks from 54 impressions." },
+    { "page": "www.carmica.in/", "clicks": 2, "impressions": 150, "ctr": "1.33%", "avg_position": 24.1, "note": "CRITICAL — www version showing as separate entity with 150 impressions at avg pos 24.1. www → non-www redirect must be enforced universally. This is splitting ranking signals." },
+    { "page": "carmica.in/contact", "clicks": 0, "impressions": 29, "ctr": "0%", "avg_position": 4.3, "note": "HIGHEST CTR PRIORITY — 29 impressions at pos 4.3, zero clicks. Meta rewrite needed urgently." },
+    { "page": "carmica.in/ceramic-coating-in-pune-worth-it/", "clicks": 0, "impressions": 19, "ctr": "0%", "avg_position": 3.8, "note": "Old WordPress URL, pos 3.8, 19 impressions. 301 redirect added Week 4. GSC should consolidate this with /is-ceramic-coating-worth-it-india soon. If redirect is not working, ranking signals are being wasted." },
+    { "page": "carmica.in/articles/ppf-vs-ceramic-coating-which-is-right-for-your-car", "clicks": 0, "impressions": 35, "ctr": "0%", "avg_position": 50.5, "note": "35 impressions but avg pos 50.5 — deep rank. High impressions indicate keyword demand. Needs on-page optimization to climb from page 5 to page 1-2." },
+    { "page": "carmica.in/areas/kharadi", "clicks": 0, "impressions": 15, "ctr": "0%", "avg_position": 6.7, "note": "15 impressions at pos 6.7, 0 clicks. Still flagged as 'Page with redirect' in GSC. Redirect fix is priority — this page has real potential." },
+    { "page": "carmica.in/areas/hadapsar", "clicks": 0, "impressions": 11, "ctr": "0%", "avg_position": 6.3, "note": "11 impressions at pos 6.3 — indexed and ranking. Meta rewrite needed. Good opportunity." },
+    { "page": "carmica.in/articles/monsoon-car-care-pune-paint-protection", "clicks": 0, "impressions": 11, "ctr": "0%", "avg_position": 10.3, "note": "11 impressions at pos 10.3. Best article by position. Meta updated Week 4 — CTR improvement still not showing." },
+    { "page": "carmica.in/areas/koregaon-park", "clicks": 0, "impressions": 8, "ctr": "0%", "avg_position": 7.6, "note": "NEW — 8 impressions at pos 7.6. Koregaon Park area page getting traction. Meta rewrite opportunity." },
+    { "page": "carmica.in/ceramic-coating-bikes/", "clicks": 0, "impressions": 10, "ctr": "0%", "avg_position": 11.6, "note": "10 impressions, pos 11.6. Two bike coating keywords (pos 10, pos 12) pulling here. Optimize meta." }
+  ],
+  "ctr_issues": [
+    { "keyword_or_page": "/contact page", "position": 4.3, "impressions": 29, "ctr": 0, "fix": "Run meta-generator — title + meta description rewrite. This is the highest-priority CTR fix on the site." },
+    { "keyword_or_page": "carmica (brand keyword)", "position": 5.3, "impressions": 18, "ctr": 0, "fix": "Homepage meta fix applied Week 4 — monitor 5-7 more days. If still 0% next week, rewrite again more aggressively." },
+    { "keyword_or_page": "/areas/kharadi", "position": 6.7, "impressions": 15, "ctr": 0, "fix": "Fix redirect coverage issue first, then rewrite meta for 'car detailing Kharadi Pune'." },
+    { "keyword_or_page": "/areas/hadapsar", "position": 6.3, "impressions": 11, "ctr": 0, "fix": "Run meta-generator for 'car detailing Hadapsar Pune'. Page is indexed — this is a quick win." },
+    { "keyword_or_page": "/areas/koregaon-park", "position": 7.6, "impressions": 8, "ctr": 0, "fix": "Meta rewrite for 'PPF Koregaon Park Pune' or 'car detailing Koregaon Park'." },
+    { "keyword_or_page": "ceramic coating for bikes near me (pos 10)", "position": 10, "impressions": 1, "ctr": 0, "fix": "Optimize /ceramic-coating-bikes/ meta for bike coating keywords." },
+    { "keyword_or_page": "/ceramic-coating-bikes/", "position": 11.6, "impressions": 10, "ctr": 0, "fix": "Meta rewrite — 2 bike coating keywords (pos 10, 12) pulling to this page." },
+    { "keyword_or_page": "car washing center in vadgaon sheri pune (pos 16)", "position": 16, "impressions": 8, "ctr": 0, "fix": "Area page meta update for Vadgaon Sheri." }
+  ],
+  "index_spot_check": [
+    { "url": "https://carmica.in", "verdict": "PASS", "coverageState": "Submitted and indexed", "lastCrawled": "2026-05-20T11:53:40Z" },
+    { "url": "https://carmica.in/areas/kharadi", "verdict": "NEUTRAL", "coverageState": "Page with redirect", "lastCrawled": "2026-05-21T18:57:59Z", "note": "UNRESOLVED from Week 4. Priority fix." },
+    { "url": "https://carmica.in/areas/hadapsar", "verdict": "PASS", "coverageState": "Submitted and indexed", "lastCrawled": "2026-05-06T14:04:48Z", "note": "Indexed — meta rewrite opportunity." },
+    { "url": "https://carmica.in/ceramic-coating-bikes/", "verdict": "PASS", "coverageState": "Submitted and indexed", "lastCrawled": "2026-05-15T06:53:40Z", "note": "Indexed — meta optimization needed." },
+    { "url": "https://carmica.in/articles/ppf-vs-ceramic-coating-which-is-right-for-your-car", "verdict": "PASS", "coverageState": "Submitted and indexed", "lastCrawled": "2026-05-05T09:13:22Z", "note": "Indexed. 35 impressions at pos 50 — needs on-page optimization." }
+  ],
+  "sitemap": {
+    "url": "https://carmica.in/sitemap.xml",
+    "last_submitted": "2026-05-23T03:21:19Z",
+    "last_downloaded": "2026-05-23T03:21:21Z",
+    "errors": 0,
+    "warnings": 0,
+    "pages_submitted": 24,
+    "pages_indexed": 0,
+    "note": "Sitemap showing 0 indexed — persistent GSC reporting lag. Individual URL inspections confirm homepage, hadapsar, kharadi, bikes, and PPF article are indexed. 3 new service pages (ceramic coating, PPF, paint correction) are NOT in the sitemap — add them and resubmit."
+  },
+  "flags": {
+    "www_split": {
+      "issue": "www.carmica.in is appearing as a separate entity with 150 impressions at avg pos 24.1. This is splitting ranking signals between www and non-www versions.",
+      "priority": "HIGH",
+      "action": "Verify Vercel config enforces www → carmica.in (non-www) redirect with 301. Check vercel.json redirects. If redirect exists, GSC may take 1-2 weeks to consolidate. If missing, add it immediately."
+    },
+    "kharadi_redirect": {
+      "url": "https://carmica.in/areas/kharadi",
+      "issue": "Page with redirect — unresolved from Week 4. Getting 15 impressions at pos 6.7 but 0 clicks due to coverage issue.",
+      "priority": "HIGH",
+      "action": "Check App.jsx routing and vercel.json for /areas/kharadi — ensure it returns 200 directly, no redirect chain."
+    },
+    "old_wp_url_ctr": {
+      "url": "https://carmica.in/ceramic-coating-in-pune-worth-it/",
+      "issue": "Old WordPress URL at pos 3.8 with 19 impressions, 0% CTR. 301 redirect to /is-ceramic-coating-worth-it-india was added Week 4.",
+      "priority": "MONITOR",
+      "action": "Verify the redirect is returning 301 (not 302). GSC typically takes 2-4 weeks to transfer signals after a 301 redirect. Check with curl: curl -I https://carmica.in/ceramic-coating-in-pune-worth-it/"
+    },
+    "new_service_pages_not_in_sitemap": {
+      "urls": [
+        "https://carmica.in/services/ceramic-coating-pune",
+        "https://carmica.in/services/paint-protection-pune",
+        "https://carmica.in/services/paint-correction-pune"
+      ],
+      "note": "Sitemap still has 24 pages — new service pages not included. Add these 3 URLs to public/sitemap.xml and resubmit.",
+      "priority": "HIGH"
+    },
+    "category_page_ranking": {
+      "url": "https://carmica.in/category/carmica/",
+      "issue": "Old WordPress /category/carmica/ page appearing at pos 1.6 with 5 impressions. This is a WP artifact. Ensure it 301-redirects to an appropriate page.",
+      "priority": "MEDIUM"
+    }
+  },
+  "easy_wins": [
+    {
+      "keyword_or_page": "/contact page",
+      "position": 4.3,
+      "impressions": 29,
+      "ctr": 0,
+      "action": "Meta-generator rewrite — title and meta description. This page has brand search intent at near-top-5 position. A compelling meta will pull 3-5 clicks immediately.",
+      "priority": 1,
+      "effort": "30min"
+    },
+    {
+      "keyword_or_page": "/areas/hadapsar",
+      "position": 6.3,
+      "impressions": 11,
+      "ctr": 0,
+      "action": "Meta-generator for 'car detailing Hadapsar Pune'. Page is indexed, ranking, and getting impressions. Pure meta copy problem.",
+      "priority": 2,
+      "effort": "30min"
+    },
+    {
+      "keyword_or_page": "/areas/koregaon-park",
+      "position": 7.6,
+      "impressions": 8,
+      "ctr": 0,
+      "action": "Meta-generator for 'car detailing / PPF Koregaon Park Pune'.",
+      "priority": 3,
+      "effort": "30min"
+    },
+    {
+      "keyword_or_page": "/ceramic-coating-bikes/ (pos 11.6, 10 imp)",
+      "position": 11.6,
+      "impressions": 10,
+      "ctr": 0,
+      "action": "Meta-generator for 'ceramic coating bikes Pune'. Two keywords (pos 10, pos 12) are both pulling to this page — one meta update captures both.",
+      "priority": 4,
+      "effort": "30min"
+    },
+    {
+      "keyword_or_page": "auto detailing in kharadi pune (pos 17.3)",
+      "position": 17.3,
+      "impressions": 8,
+      "ctr": 0,
+      "action": "Tied to /areas/kharadi redirect fix. Once resolved, rewrite meta for Kharadi area page.",
+      "priority": 5,
+      "effort": "45min (including redirect fix)"
+    }
+  ],
+  "calendar_check": {
+    "month_1_week_1": { "title": "Ceramic Coating service page", "status": "WRITTEN — output/content/, not yet published to site" },
+    "month_1_week_2": { "title": "PPF service page", "status": "WRITTEN — output/content/, not yet published to site" },
+    "month_1_week_3": { "title": "Paint Correction service page", "status": "WRITTEN TODAY — output/content/paint-correction-pune-service-page.md" },
+    "month_1_week_4": { "title": "Car Detailing Packages & Pricing", "keyword": "car detailing packages Pune", "status": "PENDING — Day 6, up next" },
+    "month_2_week_5": { "title": "Ceramic Coating in Kalyani Nagar", "keyword": "ceramic coating Kalyani Nagar Pune", "status": "NOT YET DUE — Month 2 begins after Packages page" },
+    "behind_schedule": ["3 service pages written but NOT published to live site — these need to be added as JSON to public/content/ and committed to git to go live"]
+  },
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Rewrite /contact page meta — 29 impressions at pos 4.3, 0% CTR. Biggest single CTR opportunity on the site.",
+      "page": "/contact (React component in src/pages/)",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "With 29 impressions at pos 4.3, a good meta description should yield 5-8 clicks/week. Current CTR of 0% means the title/description isn't compelling enough to click.",
+      "effort": "30min"
+    },
+    {
+      "priority": 2,
+      "action": "Investigate and fix /areas/kharadi redirect — 15 impressions at pos 6.7, still 'Page with redirect' in GSC. Carry-over from Week 4.",
+      "page": "/areas/kharadi — check App.jsx and vercel.json",
+      "skill_to_use": "seo-audit",
+      "expected_impact": "Fixing the redirect coverage issue means Google can directly index this page. Combined PPF + detailing keywords in Kharadi area could yield consistent clicks.",
+      "effort": "30min"
+    },
+    {
+      "priority": 3,
+      "action": "Verify www → non-www redirect in Vercel. www.carmica.in is showing 150 impressions at pos 24.1 — this is actively diluting carmica.in's authority.",
+      "page": "vercel.json",
+      "skill_to_use": "seo-audit",
+      "expected_impact": "Consolidating www and non-www ranking signals could meaningfully improve main domain's average position over 2-4 weeks.",
+      "effort": "15min"
+    },
+    {
+      "priority": 4,
+      "action": "Rewrite meta for /areas/hadapsar — pos 6.3, 11 impressions, 0% CTR. Indexed and ranking, pure meta problem.",
+      "page": "src/data/areas.js (hadapsar entry seoTitle + metaDescription)",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Near top 5 with growing impressions. Better meta should yield 1-3 clicks/week from current volume.",
+      "effort": "30min"
+    },
+    {
+      "priority": 5,
+      "action": "Rewrite meta for /ceramic-coating-bikes/ — 10 impressions at pos 11.6, 0% CTR. Two bike coating keywords pulling here.",
+      "page": "React component for /ceramic-coating-bikes/",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "'ceramic coating for bikes near me' (pos 10) and 'ceramic coating near me for bike' (pos 12) are both sending impressions here — one meta update captures both keywords.",
+      "effort": "30min"
+    },
+    {
+      "priority": 6,
+      "action": "Add 3 new service pages to sitemap.xml and resubmit — ceramic-coating-pune, paint-protection-pune, paint-correction-pune service pages are not in the sitemap and not yet on the live site.",
+      "page": "public/sitemap.xml + public/content/",
+      "skill_to_use": "content-writer (publish step) + manual-gsc (resubmit)",
+      "expected_impact": "These are the core money-keyword pages. Getting them live and in the sitemap is the most important ranking action for Month 2.",
+      "effort": "2hrs (publish JSON to public/content/) + 15min (sitemap + GSC resubmit)"
+    },
+    {
+      "priority": 7,
+      "action": "Write Car Detailing Packages page — Month 1 final piece, Day 6 task.",
+      "page": "output/content/car-detailing-packages-pune-service-page.md",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Completes Month 1 service page foundation. This page links to all 3 service pages and targets 'car detailing packages Pune'.",
+      "effort": "2hrs"
+    },
+    {
+      "priority": 8,
+      "action": "Rewrite meta for /areas/koregaon-park — NEW this week, pos 7.6, 8 impressions, 0% CTR.",
+      "page": "src/data/areas.js (koregaon-park entry)",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Area page emerging — better meta secures early clicks before competition notices.",
+      "effort": "30min"
+    }
+  ],
+  "next_check": "2026-05-31"
+}

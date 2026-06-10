@@ -1,0 +1,205 @@
+{
+  "type": "landing",
+  "slug": "car-detailing-yerwada-pune",
+  "meta": {
+    "title": "Car Detailing in Yerwada, Pune — Carmica Auto Detail",
+    "seoTitle": "Car Detailing in Yerwada, Pune — Carmica",
+    "description": "Premium car detailing for Yerwada owners. Carmica's studio is 18 minutes from Yerwada. Ceramic coating, PPF, and professional detailing with glossmeter-verified results and free pickup.",
+    "canonical": "/lp/car-detailing-yerwada-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Yerwada, Pune",
+      "headline": "Premium Car Detailing & Protection — Studio 18 Minutes from Yerwada",
+      "subheadline": "Yerwada's dust storms, IT park traffic, and social washer damage are aging your paint. Carmica brings professional detailing, ceramic coating, and PPF to your doorstep with free pickup included.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Yerwada and want to book a free gloss check for car detailing or ceramic coating."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["18 Min from Yerwada", "Glossmeter-Verified Results", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Yerwada Cars Need Professional Detailing",
+      "heading": "Your Paint Is Taking More Damage Than You Realise",
+      "paragraphs": [
+        "Yerwada is home to major IT parks and office complexes. Your car sits through long workdays exposed to Pune's brutal dust storms, summer heat above 45°C, and daily contact with communal washers that drag through swirl marks. Even new cars age fast under these conditions.",
+        "Most Yerwada car owners rely on budget wash services that use harsh brushes and recycled water. This creates fine scratches — swirl marks — that show up under sunlight as a dull, aged appearance. On dark or silver cars, this damage is impossible to hide and directly impacts resale value.",
+        "Professional detailing at Carmica starts with a clean slate: decontamination wash, clay bar treatment, and machine polishing to remove existing damage. Then we seal or coat the surface so future washing damage cannot penetrate. You get measured proof with a glossmeter — before and after numbers, not promises."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What We Offer",
+      "heading": "Car Detailing & Protection Services in Yerwada",
+      "items": [
+        {
+          "title": "Premium Wash & Decontamination",
+          "description": "pH-neutral foam wash, iron contamination removal, and clay bar treatment. This is the foundation for any long-term paint protection — no shortcuts.",
+          "icon": "shield"
+        },
+        {
+          "title": "Paint Correction & Polishing",
+          "description": "Machine polishing to remove swirl marks, water spots, and light scratches. Your paint goes from dull and aged to showroom-level gloss. Glossmeter verified before and after.",
+          "icon": "star"
+        },
+        {
+          "title": "Ceramic Coating",
+          "description": "SiO2 or graphene-infused nano ceramic applied after correction. 2–7 years of protection against Yerwada's harsh conditions. Graphene recommended for IT park parking and monsoon.",
+          "icon": "zap"
+        },
+        {
+          "title": "Paint Protection Film (PPF)",
+          "description": "XPEL clear protective film on bonnet, bumper, and A-pillars. Protects from stone chips, insects, and UV damage. Invisible when installed correctly.",
+          "icon": "document"
+        },
+        {
+          "title": "Free Pickup & Drop",
+          "description": "Complimentary pickup and drop within Yerwada for all detailing and coating sessions. No need to take time off work or sit at the studio.",
+          "icon": "clock"
+        },
+        {
+          "title": "Studio 18 Minutes Away",
+          "description": "Our studio is in New Kalyani Nagar — 18 minutes from Yerwada via ECC Road. Walk-ins welcome for free gloss checks during studio hours.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Our Process",
+      "heading": "What Happens at the Studio",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Free Gloss Check",
+          "body": "We measure your paint's current gloss units with a calibrated glossmeter and assess surface condition — swirl marks, water spots, paint depth, and UV damage. You get an honest recommendation for correction and protection."
+        },
+        {
+          "number": "02",
+          "title": "Decontamination Wash",
+          "body": "pH-neutral foam wash removes surface contaminants. Iron contamination is chemically dissolved. Clay bar removes embedded particles that washing alone cannot remove."
+        },
+        {
+          "number": "03",
+          "title": "Paint Correction (If Needed)",
+          "body": "Machine polishing removes swirl marks and light scratches. Your paint goes from dull and aged to deep, showroom gloss. This must happen before coating or PPF for maximum results."
+        },
+        {
+          "number": "04",
+          "title": "Protection Layer & Verification",
+          "body": "Ceramic coating, graphene coating, or PPF applied based on your needs. Post-application glossmeter reading taken on all panels. Both readings documented and shared with you at delivery."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Detailing & Protection Pricing for Yerwada",
+      "note": "Prices depend on car size and paint condition. All packages include pre-service assessment and post-service verification.",
+      "plans": [
+        {
+          "name": "Express Detail & Ceramic Coating",
+          "price": "₹14,000 – ₹18,000",
+          "priceNote": "light correction + SiO2 coating",
+          "features": [
+            "Decontamination wash + clay bar",
+            "Light machine polishing",
+            "SiO2 ceramic coating (2–3 years)",
+            "Glossmeter before & after",
+            "Free post-wash top-up (30 days)"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Complete Detailing + Graphene",
+          "price": "₹22,000 – ₹32,000",
+          "priceNote": "full correction + graphene coating",
+          "features": [
+            "Deep decontamination + clay",
+            "Full machine paint correction",
+            "Graphene-infused nano ceramic",
+            "5–7 year protection (Yerwada-tested)",
+            "Better heat resistance & water repellency",
+            "Glossmeter before & after"
+          ],
+          "featured": true
+        },
+        {
+          "name": "PPF + Ceramic Bundle",
+          "price": "₹28,000 – ₹38,000",
+          "priceNote": "PPF impact zones + ceramic full car",
+          "features": [
+            "Full decontamination + correction",
+            "XPEL PPF on bonnet, bumper, A-pillars",
+            "SiO2 ceramic on full car",
+            "Stone chip + washage protection",
+            "Glossmeter verification",
+            "1-year PPF warranty"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Yerwada Customers",
+      "items": [
+        {
+          "quote": "My Skoda got battered by the IT park parking lot. Swirl marks everywhere. Carmica's correction brought it back to life — gloss went from 58 to 91. With graphene coating now, I'm not worried about the monsoon or summer heat.",
+          "name": "Vikram J.",
+          "car": "Skoda Slavia",
+          "area": "Yerwada, IT Park",
+          "beforeGU": 58,
+          "afterGU": 91
+        },
+        {
+          "quote": "The free pickup from Yerwada made it super convenient. I dropped my car when leaving for work and picked it up the next evening with pristine detailing and ceramic coating. The glossmeter readings were the trust factor.",
+          "name": "Priya M.",
+          "car": "Hyundai i20 N Line",
+          "area": "Yerwada",
+          "beforeGU": 70,
+          "afterGU": 92
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How long does a full detailing session take for a Yerwada car?",
+          "a": "A complete detailing with correction and ceramic coating typically takes 2 full days including preparation, machine polishing, coating application, and initial cure time. We provide an exact timeline at the free gloss check and arrange pickup/delivery around your office hours."
+        },
+        {
+          "q": "Do you pick up cars from Yerwada?",
+          "a": "Yes. We offer complimentary pickup and drop within Yerwada for all detailing, coating, and PPF sessions. WhatsApp us with your office location and preferred timing."
+        },
+        {
+          "q": "Is graphene coating worth it for Yerwada's climate?",
+          "a": "Absolutely. Yerwada parking lots expose cars to extreme heat (bonnets exceed 60°C in summer) and monsoon moisture. Graphene handles the heat load better than standard ceramic, lasts 5–7 years instead of 2–3, and is our standard recommendation for your area."
+        },
+        {
+          "q": "Can I combine PPF with ceramic coating?",
+          "a": "Yes. PPF protects impact zones (bonnet, bumper, A-pillars) from stone chips and insects. Ceramic coating protects the rest of the car from chemical and weather damage. Both together give you maximum protection — common for Yerwada IT professionals with highway driving."
+        },
+        {
+          "q": "What is a glossmeter reading and why do you use it?",
+          "a": "A glossmeter measures paint gloss in GU (gloss units). It's objective proof of surface condition before service and polish/coating effectiveness after service. You see exact numbers — before and after — not subjective opinions. This is our standard at Carmica."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free Gloss Check — Free Pickup from Yerwada",
+      "body": "See your car's gloss score before and after. No commitment, no pressure. Complimentary pickup from your Yerwada office or home.",
+      "buttonLabel": "Book Free Gloss Check →",
+      "whatsappMessage": "Hi, I'm in Yerwada and want to book a free gloss check for car detailing or ceramic coating."
+    }
+  ]
+}

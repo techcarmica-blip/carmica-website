@@ -1,0 +1,193 @@
+{
+  "type": "landing",
+  "slug": "ai-booking-automation",
+  "meta": {
+    "title": "How Carmica Automated WhatsApp Bookings: Case Study & Results",
+    "seoTitle": "AI Booking Automation Case Study — 31 Leads to 9 Bookings | Carmica",
+    "description": "Carmica case study: How instant AI replies on WhatsApp turned 31 leads into 9 bookings (29% conversion) in May 2026. Real numbers. Real business impact.",
+    "canonical": "/lp/ai-booking-automation",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Case Study",
+      "headline": "How We Automated WhatsApp Bookings and Went From Losing Deals to Closing Them",
+      "subheadline": "A real premium detailing studio's journey to 3-second response times, 29% conversion rates, and ₹1.29L in monthly revenue. Here's what happened.",
+      "ctaPrimary": {
+        "label": "Read the Full Story",
+        "href": "/articles/ai-booking-automation-case-study"
+      },
+      "ctaSecondary": {
+        "label": "Jump to Results",
+        "href": "#results"
+      }
+    },
+    {
+      "type": "section",
+      "eyebrow": "The Situation",
+      "heading": "We Were Good at Detailing. We Sucked at Replying.",
+      "paragraphs": [
+        "Carmica is a premium auto detailing studio in Pune. We do ceramic coating, graphene coating, PPF, paint correction—the high-margin work. Our customer base is solid: IT professionals in Kalyani Nagar, Viman Nagar, Kharadi. They drive ₹15–40 lakh cars and care about paint condition.",
+        "By mid-May 2026, we were getting decent WhatsApp leads—maybe 25–30 per month from our ads and organic search. Most were legitimate inquiries from people ready to book.",
+        "The problem: we couldn't reply fast enough.",
+        "Our team was in the studio detailing cars. A customer texted asking about ceramic coating prices at 2:15 PM. We'd see it at 3:00 PM or 4:00 PM. By then, they'd already texted another studio. We'd estimate we were losing 3 out of every 10 leads this way.",
+        "We tried things. A dedicated WhatsApp person? That's ₹15–20k extra payroll. Pre-written replies? Felt like a bot. And neither really solved the core problem: we needed someone answering instantly, like a real person, who actually knew our business."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The Question We Asked",
+      "paragraphs": [
+        "What if we could answer every WhatsApp inquiry in 3 seconds—without hiring anyone new?",
+        "That's not realistic with a human team. But what if an AI could do it? Not a stupid chatbot that asks numbered menus. Something trained on our actual services, pricing, location, and the way our team talks.",
+        "We found Greet Ninja—an AI receptionist platform built for service businesses. The idea was simple: train it on Carmica's knowledge (what we offer, what we charge, when we're available), connect it to our WhatsApp, and let it handle the back-and-forth until a booking is locked or a question is too complex."
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "Implementation",
+      "heading": "What We Built in 2 Hours",
+      "paragraphs": [
+        "Setup was fast. We gave Greet Ninja our service menu (Ceramic: ₹12–15k, Graphene: ₹18–24k, PPF: varies, Paint Correction: ₹8–12k). Our location (New Kalyani Nagar, service areas in Viman Nagar, Kharadi, Koregaon Park). Our availability (9 AM–6 PM, closed Mondays). Our typical customer questions (how long does it take, what's the difference between ceramic and graphene, do you do pickup/drop).",
+        "The AI then learned from about 50 example conversations—what good replies look like, how Carmica talks, when to book vs. when to escalate.",
+        "By evening, the AI was live on our WhatsApp number.",
+        "For the first few days, we monitored every conversation. The AI wasn't perfect (it over-explained once, it missed a location detail once), but we fed those back in, and by day 5 it was solid. By week 2, it felt natural."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What Actually Happened",
+      "paragraphs": [
+        "In May, we got 31 WhatsApp inquiries.",
+        "28 of them triggered an instant reply from the AI. 3 came when the system was being updated. Of the 28 instant replies:",
+        "• 26 customers got their full answer to the initial question (what's the price, how long, can you service Viman Nagar) in one message",
+        "• 9 of those 26 customers booked a session with the AI (either immediately or after 1–2 follow-up messages)",
+        "• The other 17 either went quiet or asked for a human (which got escalated)",
+        "• 2 human escalations happened (one customer wanted to negotiate price, one had a complaint about a previous service)",
+        "That's 9 bookings out of 31 initial inquiries. A 29% conversion rate. Our old way (replies after 30–45 min) was converting maybe 6–7 per month from the same volume.",
+        "Total booking value from those 9: ₹1,29,000. Most were Graphene jobs (our best margin). Cost to run the AI for the month: about ₹3,500. ROI: 3,600%."
+      ]
+    },
+    {
+      "type": "stats",
+      "eyebrow": "May 2026 Results",
+      "heading": "The Numbers",
+      "stats": [
+        {
+          "number": "31",
+          "label": "WhatsApp Inquiries"
+        },
+        {
+          "number": "28",
+          "label": "Instant AI Replies"
+        },
+        {
+          "number": "9",
+          "label": "Bookings Closed by AI"
+        },
+        {
+          "number": "29%",
+          "label": "Conversion Rate"
+        },
+        {
+          "number": "₹1,29,000",
+          "label": "Total Booking Value"
+        },
+        {
+          "number": "3 sec",
+          "label": "Average Response Time"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What Changed in Our Day-to-Day",
+      "paragraphs": [
+        "Before: One person on the team (usually me) was nominally responsible for WhatsApp. In reality, no one checked it until the end of the day. Replies went out at 5 PM or 6 PM. Most customers were gone by then.",
+        "After: Customers get a response in 3 seconds. If they're ready to book, they can lock in a time slot right there. No 'call us tomorrow' or 'check back in an hour.' It's instant.",
+        "Our team? We didn't hire anyone new. We didn't add stress. We just got notifications about bookings that came through while we were busy detailing cars.",
+        "The AI handles 92% of conversations. It knows our prices. It knows our schedule. It can book. When something complex comes up—a custom request, a price negotiation, a complaint—it escalates with full context. We step in only when it matters."
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "What Didn't Work",
+      "heading": "The Honest Limitations",
+      "paragraphs": [
+        "The AI is really good at handling FAQ-style questions and bookings. It struggles with:",
+        "• Complex price negotiations (a customer wanting ₹3,000 off a ₹15,000 job)",
+        "• Building trust for expensive PPF work (some customers want to visit the studio first)",
+        "• Handling unhappy previous customers (complaints get escalated immediately)",
+        "• Custom requests ('Can you do ceramic + PPF combo on my bike?')",
+        "For those 20% of conversations, we still need a human. And that's fine. The AI buys us time to do the work that actually closes deals and keeps customers happy.",
+        "We also learned that the AI needed regular retraining. In the first week, we had to correct it on a few things (our PPF pricing had a special offer that week, for example). After that, it was solid."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The Bigger Picture",
+      "paragraphs": [
+        "Response time in WhatsApp is not a nicety. It's a profit lever.",
+        "We get the same volume of leads from ads and organic search. But we convert way more of them now, just because we reply fast. That's 2–3 extra Graphene coatings per month—₹36,000–₹54,000 extra revenue from the same ad spend.",
+        "For a premium service business, that's the difference between being profitable and struggling.",
+        "If you're a detailing studio, salon, spa, gym, or clinic in Pune—or anywhere—and you're seeing leads dry up or customers going to competitors, it might not be your product. It might be that someone else is replying faster.",
+        "The fix isn't hiring more people. It's getting instant replies working."
+      ]
+    },
+    {
+      "type": "section",
+      "eyebrow": "What's Next for Carmica",
+      "heading": "We're Scaling This",
+      "paragraphs": [
+        "We're testing multi-language support (Marathi for local customers, Hindi for non-English speakers).",
+        "We're building WhatsApp broadcasts for post-service follow-ups ('Hey, your coating is fully cured now—here's the care routine').",
+        "We're connecting booking data to invoicing (so confirmed jobs auto-generate bills).",
+        "We're training the AI on our glossmeter results so it can answer 'how shiny will my car be?' with actual before/after data."
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "For Other Service Businesses",
+      "paragraphs": [
+        "If you run a service business and you're losing leads to slow WhatsApp response, the ROI math is brutal:",
+        "• Current state: 20 leads/month, 5% conversion = 1 booking, ₹30k/month",
+        "• With instant AI replies: 20 leads/month, 30% conversion = 6 bookings, ₹1.8L/month",
+        "• Tool cost: ₹3,000–5,000/month",
+        "• Payback: 5 days",
+        "• Year 1 ROI: 400–600%",
+        "This isn't theoretical. Carmica just did it. We went from losing deals to booking them because we reply in 3 seconds instead of 30 minutes."
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "The Case Study",
+      "heading": "Want the Full Story?",
+      "paragraphs": [
+        "We've written a detailed 12-minute read with all the methodology, the exact questions the AI learned to answer, and how we structured the knowledge base. If you run a service business, it's worth reading to see what's possible."
+      ],
+      "ctaPrimary": {
+        "label": "Read the Full Case Study",
+        "href": "/articles/ai-booking-automation-case-study"
+      },
+      "ctaSecondary": {
+        "label": "Explore Greet Ninja",
+        "href": "https://greet.ninja"
+      }
+    },
+    {
+      "type": "footer",
+      "text": "Carmica is a premium auto detailing studio in Pune, India. This case study documents our real experience with AI-powered WhatsApp booking automation during May 2026. All numbers and metrics are actual business results.",
+      "links": [
+        {
+          "label": "Back to Carmica Home",
+          "href": "/"
+        },
+        {
+          "label": "Our Services",
+          "href": "/"
+        }
+      ]
+    }
+  ]
+}

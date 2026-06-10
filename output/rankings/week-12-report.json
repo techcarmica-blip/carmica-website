@@ -1,0 +1,422 @@
+{
+  "week": 12,
+  "report_date": "2026-06-03",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": {
+    "start": "2026-05-06",
+    "end": "2026-06-02"
+  },
+  "overall": {
+    "clicks": 10,
+    "impressions": 675,
+    "ctr": "1.48%",
+    "avg_position": "22.8"
+  },
+  "week_over_week": {
+    "clicks_change": "+1 (11.1%)",
+    "impressions_change": "+131 (+24.1%)",
+    "ctr_change": "-0.17% (1.65% → 1.48%)",
+    "position_change": "-1.2 (21.6 → 22.8)"
+  },
+  "keywords_tracked": 25,
+  "rising": [
+    {
+      "keyword": "car ceramic coating in pune",
+      "prev": "58.0",
+      "curr": "45.0",
+      "change": "13.0",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "stable": [
+    {
+      "keyword": "carmica",
+      "prev": "4.5",
+      "curr": "4.0",
+      "change": "0.5",
+      "impressions": 41,
+      "clicks": 2,
+      "ctr": 4.88
+    },
+    {
+      "keyword": "carmica auto detail",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 26,
+      "clicks": 2,
+      "ctr": 7.69
+    },
+    {
+      "keyword": "auto body repairing shop in pune",
+      "prev": "41.6",
+      "curr": "41.9",
+      "change": "-0.3",
+      "impressions": 22,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto body shop in pune",
+      "prev": "29.0",
+      "curr": "31.0",
+      "change": "-2.0",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto body shops pune",
+      "prev": "23.5",
+      "curr": "22.4",
+      "change": "1.1",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "prev": "20.2",
+      "curr": "19.2",
+      "change": "1.0",
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "best ceramic coating in pune",
+      "prev": "18.0",
+      "curr": "18.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "bike ppf pune",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car detailing studio",
+      "prev": "81.0",
+      "curr": "81.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car garage in kalyani nagar pune",
+      "prev": "48.1",
+      "curr": "47.7",
+      "change": "0.4",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car mechanic in wadgaon sheri pune",
+      "prev": "50.4",
+      "curr": "51.0",
+      "change": "-0.6",
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car paint protection",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car painting near me",
+      "prev": "30.0",
+      "curr": "30.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car painting pune",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf in pune",
+      "prev": "41.0",
+      "curr": "41.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in dhankawadi pune",
+      "prev": "35.6",
+      "curr": "35.7",
+      "change": "-0.1",
+      "impressions": 17,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "prev": "19.8",
+      "curr": "19.9",
+      "change": "-0.1",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "prev": "11.7",
+      "curr": "11.0",
+      "change": "0.7",
+      "impressions": 19,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in laxmipura",
+      "prev": "21.0",
+      "curr": "21.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "falling": [],
+  "new_entries": [
+    {
+      "keyword": "auto detailing",
+      "position": 7,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "autodetail",
+      "position": 3,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "automotive surface styling",
+      "position": 12,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "best denting painting shop near me",
+      "position": 19,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "bike coating pune",
+      "position": 13,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "not_ranking": [
+    {
+      "keyword": "2026-05-19 17:38 UTC"
+    },
+    {
+      "keyword": "9h ceramic coating pune"
+    },
+    {
+      "keyword": "sio2 ceramic coating pune"
+    },
+    {
+      "keyword": "ceramic coating hinjewadi pune"
+    },
+    {
+      "keyword": "ceramic coating baner pune"
+    }
+  ],
+  "ctr_issues": [
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "position": 19.2,
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "position": 19.9,
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 11,
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    }
+  ],
+  "easy_wins": [
+    {
+      "keyword": "auto detailing",
+      "position": 7,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "position": 19.2,
+      "impressions": 17,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "automotive surface styling",
+      "position": 12,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "best ceramic coating in pune",
+      "position": 18,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "best denting painting shop near me",
+      "position": 19,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "bike coating pune",
+      "position": 13,
+      "impressions": 2,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "position": 19.9,
+      "impressions": 9,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 11,
+      "impressions": 19,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    }
+  ],
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Push \"auto detailing\" (pos 7), \"auto detailing in kharadi pune\" (pos 19.2), \"automotive surface styling\" (pos 12) into top 3",
+      "page": "respective landing pages",
+      "skill_to_use": "on-page-optimizer",
+      "expected_impact": "Top-3 ranking → increased CTR → leads",
+      "effort": "2hrs"
+    },
+    {
+      "priority": 2,
+      "action": "Rewrite meta for 3 low-CTR queries",
+      "page": "top ranking pages",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "CTR from <3% to 5%+",
+      "effort": "1hr"
+    },
+    {
+      "priority": 3,
+      "action": "Publish Week 12: Ceramic Coating & PPF FAQ page",
+      "page": "/faq/ceramic-coating-ppf-pune",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Capture FAQ search intent, add internal links to all service pages",
+      "effort": "2hrs"
+    }
+  ],
+  "insights": {
+    "positive": [
+      "Impressions +131 (+24.1%) (544 → 675)",
+      "Clicks +1 (9 → 10)",
+      "1 keywords rising",
+      "5 new keyword entries"
+    ],
+    "blockers": [
+      "Average position slipped 1.2 places (21.6 → 22.8)",
+      "3 pages with CTR < 3% — need meta rewrite",
+      "3/5 key URLs not yet indexed"
+    ]
+  },
+  "index_status": [
+    {
+      "url": "https://carmica.in",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-05-30T17:17:01Z",
+      "robotsTxtState": "ALLOWED"
+    },
+    {
+      "url": "https://carmica.in/ceramic-coating-pune",
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "lastCrawlTime": "-",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://carmica.in/graphene-coating-pune",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "lastCrawlTime": "2026-06-02T15:16:14Z",
+      "robotsTxtState": "ALLOWED"
+    },
+    {
+      "url": "https://carmica.in/ppf-paint-protection-film-pune",
+      "verdict": "NEUTRAL",
+      "coverageState": "Discovered - currently not indexed",
+      "lastCrawlTime": "-",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://carmica.in/car-detailing-pune",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "lastCrawlTime": "-",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    }
+  ],
+  "sitemap_status": [
+    {
+      "path": "https://carmica.in/sitemap.xml",
+      "errors": "0",
+      "warnings": "0"
+    }
+  ]
+}

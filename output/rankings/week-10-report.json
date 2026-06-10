@@ -1,0 +1,109 @@
+{
+  "week": 10,
+  "report_date": "2026-05-30",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": { "start": "2026-05-02", "end": "2026-05-29" },
+  "overall": {
+    "clicks": 9,
+    "impressions": 479,
+    "ctr": "1.88%",
+    "avg_position": 22.2
+  },
+  "keywords_tracked": 25,
+  "week_over_week": {
+    "clicks_change": "+2 (+28%)",
+    "impressions_change": "+120 (+33%)",
+    "ctr_change": "-0.07% (1.95% → 1.88%)",
+    "position_change": "-1.1 (23.3 → 22.2)"
+  },
+  "rising": [
+    { "keyword": "carmica", "prev": 5.9, "curr": 5.0, "change": 0.9, "impressions": 28, "clicks": 2, "ctr": 7.14 },
+    { "keyword": "auto body repairing shop in pune", "prev": 51.7, "curr": 35.7, "change": 16, "impressions": 15, "clicks": 0, "ctr": 0 },
+    { "keyword": "car mechanic in wadgaon sheri pune", "prev": 51.7, "curr": 50.4, "change": 1.3, "impressions": 18, "clicks": 0, "ctr": 0 }
+  ],
+  "stable": [
+    { "keyword": "carmica auto detail", "prev": 1.0, "curr": 1.0, "change": 0, "impressions": 16, "clicks": 2, "ctr": 12.5 },
+    { "keyword": "auto detailing in kharadi pune", "prev": 17.3, "curr": 20.9, "change": -3.6, "impressions": 11, "clicks": 0, "ctr": 0 },
+    { "keyword": "car ppf installation service in kharadi pune", "prev": 11.0, "curr": 11.0, "change": 0, "impressions": 13, "clicks": 0, "ctr": 0 },
+    { "keyword": "car wash near me", "prev": 9.0, "curr": 9.0, "change": 0, "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "bike ppf pune", "prev": 1.0, "curr": 1.0, "change": 0, "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "car painting pune", "prev": 1.0, "curr": 1.0, "change": 0, "impressions": 1, "clicks": 0, "ctr": 0 }
+  ],
+  "falling": [
+    { "keyword": "auto detailing in kharadi pune", "prev": 17.3, "curr": 20.9, "change": -3.6, "impressions": 11, "clicks": 0, "ctr": 0, "reason": "Kharadi landing page may need optimization" }
+  ],
+  "new_entries": [
+    { "keyword": "best ceramic coating in pune", "position": 18.0, "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "ceramic coating", "position": 18.0, "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "ceramic coating for bikes near me", "position": 10.0, "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "car washing services in pune kalyani nagar", "position": 11.0, "impressions": 1, "clicks": 0, "ctr": 0 }
+  ],
+  "easy_wins": [
+    { "keyword": "carmica", "position": 5.0, "impressions": 28, "clicks": 2, "action": "Amplify with internal links" },
+    { "keyword": "car ppf installation service in kharadi pune", "position": 11.0, "impressions": 13, "clicks": 0, "action": "Rewrite Kharadi landing page meta" },
+    { "keyword": "auto detailing in kharadi pune", "position": 20.9, "impressions": 11, "clicks": 0, "action": "Add 'auto detailing' to Kharadi page meta" },
+    { "keyword": "car washing center in vadgaon sheri pune", "position": 16.4, "impressions": 13, "clicks": 0, "action": "Launch Vadgaon Sheri area page" }
+  ],
+  "mobile_vs_desktop": {
+    "mobile": { "clicks": 6, "impressions": 164, "ctr": "3.66%", "avg_position": 7.8 },
+    "desktop": { "clicks": 3, "impressions": 315, "ctr": "0.95%", "avg_position": 28.3 },
+    "insight": "Mobile 3.8x more efficient. Desktop rankings much worse (pos 28 vs 7)."
+  },
+  "canonicalization_issue": {
+    "status": "UNRESOLVED",
+    "problem": "Homepage split: www.carmica.in (266 impressions) vs carmica.in (96 impressions)",
+    "action": "Fix Vercel www→non-www redirect + verify canonical tag"
+  },
+  "calendar_check": {
+    "week_9_due": "Ceramic Coating in Wagholi, Pune",
+    "week_9_published": "Yes — 2026-05-29",
+    "week_10_due": "Car Detailing in Yerwada, Pune",
+    "status": "ON TRACK"
+  },
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Fix www vs non-www canonicalization",
+      "page": "vercel.json + src/index.html",
+      "skill": "seo-audit",
+      "impact": "Consolidate 266 www impressions to main domain",
+      "effort": "30min"
+    },
+    {
+      "priority": 2,
+      "action": "Debug desktop vs mobile ranking gap (pos 28 vs 7)",
+      "page": "site-wide",
+      "skill": "seo-audit",
+      "impact": "Unlock desktop traffic — mobile CTR is 3.8x better",
+      "effort": "1hr"
+    },
+    {
+      "priority": 3,
+      "action": "Rewrite Kharadi landing page meta to target PPF + auto detailing queries",
+      "page": "/lp/ceramic-coating-kharadi-pune",
+      "skill": "meta-generator",
+      "impact": "Convert 24 easy-win impressions to clicks",
+      "effort": "30min"
+    },
+    {
+      "priority": 4,
+      "action": "Write Car Detailing in Yerwada, Pune (Week 10)",
+      "page": "/lp/car-detailing-yerwada-pune",
+      "skill": "content-writer",
+      "impact": "Maintain location page cadence",
+      "effort": "1.5hr"
+    }
+  ],
+  "insights": {
+    "positive": [
+      "Impressions +33% (359 → 479)",
+      "Clicks +28% (7 → 9)",
+      "Brand 'carmica' improving: pos 5.9 → 5.0"
+    ],
+    "blockers": [
+      "Canonicalization split bleeding 266 impressions",
+      "Desktop rankings 20+ positions worse than mobile",
+      "Easy-win keywords not converting (0 CTR mostly)"
+    ]
+  }
+}

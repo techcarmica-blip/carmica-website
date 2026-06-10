@@ -1,0 +1,18 @@
+{
+  "total": 100,
+  "by_category": {
+    "services": 22,
+    "models": 30,
+    "areas": 20,
+    "brands": 11,
+    "education": 17
+  },
+  "generated_at": "2026-05-18",
+  "categories": [
+    "services",
+    "models",
+    "areas",
+    "brands",
+    "education"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "generated_for": "Carmica Auto Detail, Pune",
+  "campaign_duration_months": 5,
+  "total_pieces": 19,
+
+  "service_pages": [
+    {
+      "title": "Ceramic Coating in Pune — Carmica Auto Detail",
+      "primary_keyword": "ceramic coating Pune",
+      "secondary_keywords": ["9H ceramic coating Pune", "best ceramic coating Pune"],
+      "word_count_target": 1500,
+      "month": 1,
+      "week": 1,
+      "priority": "P1",
+      "links_to": ["ppf-pune", "paint-correction-pune", "detailing-packages"],
+      "score": 10
+    },
+    {
+      "title": "Paint Protection Film (PPF) in Pune — Carmica",
+      "primary_keyword": "PPF installation Pune",
+      "secondary_keywords": ["XPEL PPF Pune", "paint protection film cost Pune"],
+      "word_count_target": 1500,
+      "month": 1,
+      "week": 2,
+      "priority": "P1",
+      "links_to": ["ceramic-coating-pune", "paint-correction-pune"],
+      "score": 10
+    }
+  ],
+
+  "location_pages": [
+    {
+      "title": "Ceramic Coating in Baner, Pune",
+      "primary_keyword": "ceramic coating Baner Pune",
+      "word_count_target": 700,
+      "month": 2,
+      "week": 5,
+      "priority": "P2",
+      "links_to": ["ceramic-coating-pune", "detailing-packages"],
+      "score": 8
+    },
+    {
+      "title": "Car Detailing in Hinjewadi, Pune",
+      "primary_keyword": "car detailing Hinjewadi Pune",
+      "word_count_target": 700,
+      "month": 2,
+      "week": 6,
+      "priority": "P2",
+      "links_to": ["ceramic-coating-pune", "ppf-pune"],
+      "score": 7
+    }
+  ],
+
+  "blog_posts": [
+    {
+      "title": "PPF vs Ceramic Coating: Which is Right for Your Car in Pune?",
+      "primary_keyword": "PPF vs ceramic coating Pune",
+      "word_count_target": 1400,
+      "month": 3,
+      "week": 9,
+      "priority": "P1",
+      "links_to": ["ceramic-coating-pune", "ppf-pune"],
+      "score": 9
+    },
+    {
+      "title": "How Long Does Ceramic Coating Last in Pune's Climate?",
+      "primary_keyword": "how long does ceramic coating last India",
+      "word_count_target": 1200,
+      "month": 3,
+      "week": 10,
+      "priority": "P2",
+      "links_to": ["ceramic-coating-pune"],
+      "score": 8
+    },
+    {
+      "title": "Why Monsoon Season is the Best Time to Get PPF in Pune",
+      "primary_keyword": "PPF monsoon Pune",
+      "word_count_target": 1100,
+      "month": 3,
+      "week": 11,
+      "priority": "P2",
+      "links_to": ["ppf-pune", "ceramic-coating-pune"],
+      "score": 8
+    },
+    {
+      "title": "Is Ceramic Coating Worth It? An Honest Guide for Pune Car Owners",
+      "primary_keyword": "is ceramic coating worth it India",
+      "word_count_target": 1300,
+      "month": 4,
+      "week": 13,
+      "priority": "P2",
+      "links_to": ["ceramic-coating-pune", "detailing-packages"],
+      "score": 9
+    }
+  ],
+
+  "faq_pages": [
+    {
+      "title": "Ceramic Coating & PPF FAQ — Carmica Auto Detail Pune",
+      "primary_keyword": "ceramic coating FAQ Pune",
+      "word_count_target": 1000,
+      "month": 2,
+      "week": 8,
+      "priority": "P2",
+      "links_to": ["ceramic-coating-pune", "ppf-pune", "paint-correction-pune", "detailing-packages"],
+      "score": 7
+    }
+  ]
+}

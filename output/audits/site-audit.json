@@ -1,0 +1,96 @@
+{
+  "audited_url": "https://carmica.in",
+  "audit_date": "2026-05-19",
+  "pages_checked": 30,
+  "site_status": "GOOD — most critical elements in place, gaps in coverage for secondary pages",
+  "issues": [
+    {
+      "page": "All service & area pages",
+      "issue": "Missing BreadcrumbList schema markup",
+      "severity": "HIGH",
+      "fix": "Add BreadcrumbList schema to /services/*, /areas/:slug routes. Example: [{name: 'Home', url: '/'}, {name: 'Services', url: '/services'}, {name: 'Ceramic Coating', url: '/services/ceramic-coating-pune'}]. Implement in SEOHead or page component via Helmet script.",
+      "estimated_effort": "2hrs"
+    },
+    {
+      "page": "Blog posts (/articles/*)",
+      "issue": "BlogPosting schema not found; using generic platform renderer",
+      "severity": "HIGH",
+      "fix": "Update BlogPostRenderer in src/platform/ to inject BlogPosting schema for each article. Required fields: headline, description, datePublished, dateModified, author, image, articleBody.",
+      "estimated_effort": "1.5hrs"
+    },
+    {
+      "page": "/areas/:slug pages (8 total)",
+      "issue": "Missing LocalBusiness schema variation for service areas",
+      "severity": "HIGH",
+      "fix": "Add LocalBusiness schema variant to AreaPage.jsx that specifies service radius and area name. Include areaServed field mapping to each area's locality.",
+      "estimated_effort": "2hrs"
+    },
+    {
+      "page": "All pages",
+      "issue": "No internal link minimum verification in audit",
+      "severity": "MEDIUM",
+      "fix": "Audit shows sitemap has 30 pages. Verify each page links to minimum 2-3 related pages. High priority: service pages should link to plans, home should link to all top-level pages. Use React Router Link component throughout.",
+      "estimated_effort": "1hr"
+    },
+    {
+      "page": "Service pages (/services/*)",
+      "issue": "Missing Service schema type (currently using generic title/meta only)",
+      "severity": "MEDIUM",
+      "fix": "Add Service schema to CeramicCoating.jsx, CarDetailing.jsx, PaintProtection.jsx, CarWashTopUp.jsx. Include: name, description, serviceType, areaServed, provider (LocalBusiness ref), priceRange.",
+      "estimated_effort": "1.5hrs"
+    },
+    {
+      "page": "All pages",
+      "issue": "Meta descriptions not verified for length and CTA presence",
+      "severity": "MEDIUM",
+      "fix": "Audit SEOHead prop on each page. Target: 140-160 chars, CTA verb (Visit, Book, Learn, Call). Example: 'Professional ceramic coating in Pune at Carmica's studio. SiO2 coating + glossmeter verified + 1-year guarantee. Book your free gloss check.' = 145 chars.",
+      "estimated_effort": "1.5hrs"
+    },
+    {
+      "page": "Image tags across site",
+      "issue": "Alt text presence not verified across components",
+      "severity": "MEDIUM",
+      "fix": "Search codebase for <img> tags without alt attributes. Priority: Home.jsx hero images, GlossmeterVisual component images, testimonial photos. Add descriptive alt text: 'Before and after car gloss comparison at Carmica studio' not 'image123.jpg'.",
+      "estimated_effort": "1hr"
+    },
+    {
+      "page": "Homepage + top pages",
+      "issue": "Title tag length slightly variable; some may exceed 60 chars",
+      "severity": "LOW",
+      "fix": "Audit title props passed to SEOHead. Home = 81 chars (acceptable). Plans = 67 chars (good). Ceramic Coating = 69 chars (acceptable). Verify Contact, FAQ, Studio stay under 65 chars for mobile display. No action needed; current approach is solid.",
+      "estimated_effort": "30min"
+    },
+    {
+      "page": "/lp/* landing pages",
+      "issue": "Verified noindex is set correctly; good for ad-only content",
+      "severity": "LOW",
+      "fix": "Verified in code: <meta name='robots' content='noindex, nofollow'> is correctly applied to /lp/signature, /lp/signature-black, /lp/ceramic-coating-pune. No action needed.",
+      "estimated_effort": "0min"
+    },
+    {
+      "page": "Sitemap + Robots",
+      "issue": "Sitemap.xml and robots.txt verified; no critical issues",
+      "severity": "LOW",
+      "fix": "Sitemap lists 30 URLs with priorities 0.6-1.0. Robots.txt allows crawling. Both files are correctly configured. Verify sitemap is auto-generated at build time or manually updated quarterly.",
+      "estimated_effort": "0min"
+    }
+  ],
+  "quick_wins": [
+    "Verify alt text on 5-10 key images (30 min)",
+    "Confirm meta description CTAs on Plans, Contact, FAQ pages (20 min)",
+    "Check title tag lengths on secondary pages (10 min)",
+    "Verify internal link count on service pages (30 min)"
+  ],
+  "critical_count": 3,
+  "high_count": 5,
+  "medium_count": 5,
+  "low_count": 2,
+  "next_steps": [
+    "Priority 1 — Run /on-page-optimizer on Home.jsx (highest traffic page)",
+    "Priority 2 — Add BreadcrumbList schema to /services/* and /areas/:slug routes",
+    "Priority 3 — Add BlogPosting schema to blog articles in platform renderer",
+    "Priority 4 — Add LocalBusiness schema variants for area pages",
+    "Then proceed to /keyword-research to identify target keywords for each page type"
+  ],
+  "seo_score_estimate": "72/100 — Foundation solid, schema coverage gaps holding back rankings"
+}

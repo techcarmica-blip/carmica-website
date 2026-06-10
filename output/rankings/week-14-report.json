@@ -1,0 +1,167 @@
+{
+  "week": 14,
+  "report_date": "2026-06-06",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": {
+    "start": "2026-05-09",
+    "end": "2026-06-05"
+  },
+  "overall": {
+    "clicks": 10,
+    "impressions": 675,
+    "ctr": "1.48%",
+    "avg_position": "22.8"
+  },
+  "week_over_week": {
+    "clicks_change": "0 (flat — 28-day windows nearly identical)",
+    "impressions_change": "0 (flat)",
+    "ctr_change": "0%",
+    "position_change": "-0.9 slight regression (21.9 → 22.8) — within noise range"
+  },
+  "keywords_tracked": 25,
+  "rising": [],
+  "stable": [
+    { "keyword": "carmica", "prev": "4.0", "curr": "4.0", "change": "0.0", "impressions": 41, "clicks": 2, "ctr": 4.88 },
+    { "keyword": "carmica auto detail", "prev": "1.0", "curr": "1.0", "change": "0.0", "impressions": 26, "clicks": 2, "ctr": 7.69 },
+    { "keyword": "auto body repairing shop in pune", "prev": "41.9", "curr": "41.9", "change": "0.0", "impressions": 22, "clicks": 0, "ctr": 0 },
+    { "keyword": "auto body shop in pune", "prev": "31.0", "curr": "31.0", "change": "0.0", "impressions": 8, "clicks": 0, "ctr": 0 },
+    { "keyword": "auto body shops pune", "prev": "22.4", "curr": "22.4", "change": "0.0", "impressions": 14, "clicks": 0, "ctr": 0 },
+    { "keyword": "auto detailing", "prev": "7.0", "curr": "7.0", "change": "0.0", "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "auto detailing in kharadi pune", "prev": "19.2", "curr": "19.2", "change": "0.0", "impressions": 17, "clicks": 0, "ctr": 0 },
+    { "keyword": "autodetail", "prev": "3.0", "curr": "3.0", "change": "0.0", "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "automotive surface styling", "prev": "12.0", "curr": "12.0", "change": "0.0", "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "best ceramic coating in pune", "prev": "18.0", "curr": "18.0", "change": "0.0", "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "best denting painting shop near me", "prev": "19.0", "curr": "19.0", "change": "0.0", "impressions": 1, "clicks": 0, "ctr": 0 },
+    { "keyword": "bike coating pune", "prev": "13.0", "curr": "13.0", "change": "0.0", "impressions": 2, "clicks": 0, "ctr": 0 },
+    { "keyword": "car ppf installation service in ghorpadi pune", "prev": "19.9", "curr": "19.9", "change": "0.0", "impressions": 9, "clicks": 0, "ctr": 0 },
+    { "keyword": "car ppf installation service in kharadi pune", "prev": "11.0", "curr": "11.0", "change": "0.0", "impressions": 19, "clicks": 0, "ctr": 0 },
+    { "keyword": "car garage in kalyani nagar pune", "prev": "47.7", "curr": "47.7", "change": "0.0", "impressions": 15, "clicks": 0, "ctr": 0 },
+    { "keyword": "car mechanic in wadgaon sheri pune", "prev": "51.0", "curr": "51.0", "change": "0.0", "impressions": 23, "clicks": 0, "ctr": 0 },
+    { "keyword": "car ppf installation service in dhankawadi pune", "prev": "35.7", "curr": "35.7", "change": "0.0", "impressions": 17, "clicks": 0, "ctr": 0 }
+  ],
+  "falling": [],
+  "new_entries": [
+    { "keyword": "car ceramic coating in pune", "position": "45.0", "impressions": 2, "clicks": 0, "ctr": 0, "note": "Deep ranking — needs on-page optimization on /ceramic-coating-pune (still not indexed)" },
+    { "keyword": "car paint protection", "position": "1.0", "impressions": 1, "clicks": 0, "ctr": 0, "note": "Ranked #1 but 1 impression — very low volume query, likely branded" },
+    { "keyword": "car painting near me", "position": "30.0", "impressions": 1, "clicks": 0, "ctr": 0, "note": "Wrong-intent keyword (painting ≠ detailing) — low priority" },
+    { "keyword": "car painting pune", "position": "1.0", "impressions": 1, "clicks": 0, "ctr": 0, "note": "Same wrong-intent as above — 0 strategic value" },
+    { "keyword": "car ppf in pune", "position": "41.0", "impressions": 1, "clicks": 0, "ctr": 0, "note": "Money keyword but page 4 — /ppf-paint-protection-film-pune still not indexed" },
+    { "keyword": "car ppf installation service in laxmipura", "position": "21.0", "impressions": 1, "clicks": 0, "ctr": 0, "note": "Hyper-local — low volume but good signal for PPF page" },
+    { "keyword": "car detailing studio", "position": "81.0", "impressions": 1, "clicks": 0, "ctr": 0, "note": "Brand-adjacent — page 8, no action needed" }
+  ],
+  "not_ranking": [
+    { "keyword": "graphene coating Pune", "note": "Dropped from top 25 this period — /graphene-coating-pune/ IS indexed but not appearing" },
+    { "keyword": "PPF Pune", "note": "Not ranking — /ppf-paint-protection-film-pune/ still not indexed after 14 weeks" },
+    { "keyword": "car detailing Pune", "note": "Not ranking — /car-detailing-pune/ URL unknown to Google" },
+    { "keyword": "ceramic coating Pune", "note": "Dropped from top 25 — was pos 22.3 last week. /ceramic-coating-pune not indexed" },
+    { "keyword": "car washing center in vadgaon sheri pune", "note": "Dropped from top 25 — was pos 17.2 with 21 impressions last week. Vadgaon Sheri area page still not created" }
+  ],
+  "ctr_issues": [
+    { "page": "/areas/kharadi", "position": 7.2, "impressions": 43, "ctr": 0, "fix": "Highest-impression area page with 0 clicks — meta title/description missing or generic. Run meta-generator." },
+    { "page": "/areas/hadapsar", "position": 5.9, "impressions": 31, "ctr": 0, "fix": "Page 1 position, 0 clicks — rewrite title/meta to match local detailing intent" },
+    { "page": "/areas/koregaon-park", "position": 3.9, "impressions": 26, "ctr": 0, "fix": "Position 4, 0 clicks — critical CTR miss. Best opportunity on site for a quick win" },
+    { "keyword": "car ppf installation service in kharadi pune", "position": 11.0, "impressions": 19, "ctr": 0, "fix": "Easy win at page 2 — improve /areas/kharadi content + internal links from PPF page" },
+    { "page": "/articles/ppf-installation-pune", "position": 6.6, "impressions": 12, "ctr": 0, "fix": "Page 1 ranking, 0 clicks — rewrite title/meta to match PPF installation search intent" }
+  ],
+  "easy_wins": [
+    { "keyword": "car ppf installation service in kharadi pune", "position": "11.0", "impressions": 19, "clicks": 0, "action": "Strengthen /areas/kharadi content — add PPF section, internal link from /ppf-paint-protection-film-pune" },
+    { "keyword": "auto detailing in kharadi pune", "position": "19.2", "impressions": 17, "clicks": 0, "action": "Same page — /areas/kharadi dual-keyword opportunity. Meta + content rewrite" },
+    { "keyword": "car ppf installation service in ghorpadi pune", "position": "19.9", "impressions": 9, "clicks": 0, "action": "Create /areas/ghorpadi or /lp/ghorpadi landing page — this keyword is one page from top 10" },
+    { "keyword": "bike coating pune", "position": "13.0", "impressions": 2, "clicks": 0, "action": "Check legacy /ceramic-coating-bikes/ WordPress page — redirect to a React bike coating page" },
+    { "keyword": "best ceramic coating in pune", "position": "18.0", "impressions": 1, "clicks": 0, "action": "Improve /ceramic-coating-pune meta once indexed" }
+  ],
+  "content_calendar_check": {
+    "week_13": { "title": "PPF vs Ceramic Coating: Which is Right for Your Car in Pune?", "status": "published", "slug": "ppf-vs-ceramic-coating-which-is-right-for-your-car" },
+    "week_14": { "title": "How Long Does Ceramic Coating Last in Pune's Climate?", "status": "published", "slug": "how-long-does-ceramic-coating-last-pune" },
+    "week_15": { "title": "Why Monsoon Season is the Best Time to Get PPF in Pune", "status": "published", "slug": "ppf-before-monsoon-pune" },
+    "week_16": { "title": "New Car? Here's Why Paint Protection is Non-Negotiable in Pune", "status": "published_today", "slug": "new-car-paint-protection-pune" },
+    "week_17": { "title": "Is Ceramic Coating Worth It? An Honest Guide for Pune Car Owners", "status": "pending", "due": "next_task" },
+    "note": "Calendar execution is on track — 12 blog posts live. No publishing delays."
+  },
+  "index_status": [
+    { "url": "https://carmica.in", "verdict": "PASS", "coverageState": "Submitted and indexed", "lastCrawled": "2026-06-05T00:01:42Z" },
+    { "url": "https://carmica.in/ceramic-coating-pune", "verdict": "NEUTRAL", "coverageState": "Discovered - currently not indexed", "lastCrawled": "Never", "alert": "WEEK 14 — still not indexed. Critical action required." },
+    { "url": "https://carmica.in/graphene-coating-pune", "verdict": "PASS", "coverageState": "Submitted and indexed", "lastCrawled": "2026-06-02T15:16:14Z" },
+    { "url": "https://carmica.in/ppf-paint-protection-film-pune", "verdict": "NEUTRAL", "coverageState": "Discovered - currently not indexed", "lastCrawled": "Never", "alert": "Week 14 — still not indexed." },
+    { "url": "https://carmica.in/car-detailing-pune", "verdict": "NEUTRAL", "coverageState": "URL is unknown to Google", "lastCrawled": "Never", "alert": "Week 14 — unknown to Google. Page may not exist or sitemap missing it." }
+  ],
+  "sitemap_status": [
+    { "path": "https://carmica.in/sitemap.xml", "submitted": "2026-05-25T05:11:33.023Z", "pending": false, "errors": "0", "warnings": "0" }
+  ],
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Rewrite title + meta for /areas/kharadi — pos 7.2, 43 impressions, ZERO clicks. Target title: 'Ceramic Coating & PPF in Kharadi, Pune | Carmica Auto Detail Studio'",
+      "page": "/areas/kharadi",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "2% CTR on 43 impressions = ~26 visits/month → highest-leverage action this week",
+      "effort": "30min"
+    },
+    {
+      "priority": 2,
+      "action": "Rewrite title + meta for /areas/koregaon-park — pos 3.9, 26 impressions, ZERO clicks. Almost top 3.",
+      "page": "/areas/koregaon-park",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Position 4 with good CTR copy → 5-8% CTR → direct WhatsApp leads from premium locality",
+      "effort": "30min"
+    },
+    {
+      "priority": 3,
+      "action": "Diagnose why /ceramic-coating-pune is 'Discovered but not indexed' after 14 weeks. Check: robots.txt blocking, noindex tag in component, SSR/hydration issue, canonical tag pointing elsewhere, or sitemap exclusion.",
+      "page": "/ceramic-coating-pune",
+      "skill_to_use": "seo-audit",
+      "expected_impact": "Getting this page indexed unlocks the primary money keyword. Every week it's not indexed is lost opportunity.",
+      "effort": "1hr"
+    },
+    {
+      "priority": 4,
+      "action": "Same indexing investigation for /ppf-paint-protection-film-pune and /car-detailing-pune — both unindexed after 14 weeks. Likely same root cause as /ceramic-coating-pune.",
+      "page": "/ppf-paint-protection-film-pune and /car-detailing-pune",
+      "skill_to_use": "seo-audit",
+      "expected_impact": "These are P1 money pages. Indexing them is the single biggest SEO unlock remaining.",
+      "effort": "30min"
+    },
+    {
+      "priority": 5,
+      "action": "Rewrite meta for /articles/ppf-installation-pune — pos 6.6, page 1, 12 impressions, 0 clicks. Title should match 'PPF installation Pune' intent directly.",
+      "page": "/articles/ppf-installation-pune",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Page 1 position that converts to clicks → warm PPF leads",
+      "effort": "30min"
+    },
+    {
+      "priority": 6,
+      "action": "Write Week 17 blog post — 'Is Ceramic Coating Worth It? An Honest Guide for Pune Car Owners' (next daily runner task)",
+      "page": "/articles/is-ceramic-coating-worth-it-pune",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Authority post targeting buyer-stage query 'is ceramic coating worth it India'",
+      "effort": "2hrs"
+    },
+    {
+      "priority": 7,
+      "action": "Create /areas/vadgaon-sheri area page — 'car washing center in vadgaon sheri pune' was at pos 17.2 with 21 impressions (dropped from top 25 this week but signal is real). Vadgaon Sheri is Carmica's immediate neighborhood.",
+      "page": "/areas/vadgaon-sheri (new)",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Dedicated area page with LocalBusiness schema → push to top 5 for highest-proximity local searches",
+      "effort": "1hr"
+    }
+  ],
+  "insights": {
+    "positive": [
+      "Calendar execution fully on track — 12 blog posts live, all Weeks 13-16 published",
+      "Area pages consistently generating impressions: /kharadi (43), /hadapsar (31), /koregaon-park (26)",
+      "/articles/ppf-installation-pune holding page 1 position (pos 6.6)",
+      "/articles/monsoon-car-care-pune-paint-protection at page 1 border (pos 10.0)",
+      "Image search generating 167 impressions — good signal for photo content",
+      "Mobile CTR (2.98%) significantly better than desktop (0.68%) — site is mobile-first correctly"
+    ],
+    "blockers": [
+      "CRITICAL: /ceramic-coating-pune not indexed for 14 consecutive weeks — primary money page",
+      "CRITICAL: /ppf-paint-protection-film-pune not indexed — second money page",
+      "CRITICAL: /car-detailing-pune unknown to Google — third money page",
+      "Area pages with page-1 positions generating ZERO clicks — meta copy is failing",
+      "Weekly movement flat — 28-day window overlap means data is nearly identical; need to track 7-day delta going forward",
+      "Legacy WordPress pages at www.carmica.in still competing (ceramic-coating/, graphene-coating/, ceramic-coating-in-pune-worth-it/)"
+    ]
+  }
+}

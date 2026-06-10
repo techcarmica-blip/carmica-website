@@ -1,0 +1,201 @@
+{
+  "type": "landing",
+  "slug": "car-detailing-viman-nagar-pune",
+  "meta": {
+    "title": "Car Detailing in Viman Nagar, Pune — Carmica Auto Detail",
+    "seoTitle": "Car Detailing in Viman Nagar, Pune — Carmica",
+    "description": "Premium car detailing for Viman Nagar, Pune. Ceramic coating, PPF, and paint correction at Carmica studio — 8 minutes from Viman Nagar with free pickup and drop for all main sessions.",
+    "canonical": "/lp/car-detailing-viman-nagar-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Viman Nagar, Pune",
+      "headline": "Premium Car Detailing for Viman Nagar — Studio 8 Minutes Away",
+      "subheadline": "Ceramic coating, PPF, and paint correction at Carmica Auto Detail in New Kalyani Nagar. Glossmeter-verified results. Free pickup and drop for all Viman Nagar customers.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Viman Nagar and want to book a free gloss check for car detailing."
+      },
+      "ctaSecondary": {
+        "label": "See Services & Pricing",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["8 Min from Viman Nagar", "Glossmeter-Verified", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Viman Nagar Cars Age Faster",
+      "heading": "Your ₹15–40 Lakh Car Deserves Better Than a Bucket Wash",
+      "paragraphs": [
+        "Most IT professionals in Viman Nagar drive mid-to-premium cars and have no time to monitor paint condition. The society washer runs the car under a tap, uses a communal bucket and old cloth, and does the same thing every morning. Each session puts fine scratches into your paint that compound over years into visible swirl marks.",
+        "Viman Nagar also sits close to the airport and Kharadi tech corridor — meaning your car faces construction dust, exhaust, and hard water deposits more than most Pune areas. That combination accelerates paint degradation faster than you'd notice.",
+        "The right answer isn't more frequent washing. It's protecting the surface so that regular washing causes less damage and the car stays sharper between sessions. That's what ceramic coating and PPF do — and we measure the results with a glossmeter before and after every job."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "Services for Viman Nagar Customers",
+      "heading": "What Carmica Offers",
+      "items": [
+        {
+          "title": "Ceramic Coating",
+          "description": "SiO2 and 9H nano ceramic coating that bonds permanently to your paint. Hard water repellency, UV protection, swirl resistance. Prices from ₹12,000.",
+          "icon": "star"
+        },
+        {
+          "title": "Graphene Coating",
+          "description": "Our most popular service. Better heat resistance for Pune summers, longer-lasting hydrophobics through monsoon. 5–7 year protection. Prices from ₹18,000.",
+          "icon": "shield"
+        },
+        {
+          "title": "Paint Protection Film (PPF)",
+          "description": "Thick TPU film that absorbs stone chips and physical impact. Essential if you drive Viman Nagar–Kharadi road or expressways regularly. Partial and full-body coverage.",
+          "icon": "check"
+        },
+        {
+          "title": "Paint Correction",
+          "description": "Machine polishing to remove swirl marks, water spots, and fine scratches before coating. Glossmeter-verified results from 60–72 GU before to 88–94 GU after.",
+          "icon": "zap"
+        },
+        {
+          "title": "Glossmeter Verification",
+          "description": "Every job is verified with a calibrated glossmeter reading at delivery. You see the before and after numbers. This is your proof.",
+          "icon": "document"
+        },
+        {
+          "title": "Free Pickup & Drop",
+          "description": "We offer complimentary pickup and drop within Viman Nagar for all main coating and PPF sessions. Drop your car in the morning, collect it the next day.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How It Works",
+      "heading": "From Booking to Delivery",
+      "steps": [
+        {
+          "number": "01",
+          "title": "WhatsApp Us",
+          "body": "Message us your car model and what you're considering. We'll tell you exactly what's recommended and what it'll cost for your specific car."
+        },
+        {
+          "number": "02",
+          "title": "Free Gloss Check",
+          "body": "Bring the car to the studio or we pick it up from Viman Nagar. We measure current gloss units and assess paint condition — no charge, no commitment."
+        },
+        {
+          "number": "03",
+          "title": "We Do the Work",
+          "body": "Decontamination wash, paint correction if needed, and coating or PPF applied in our controlled studio. We update you at each stage."
+        },
+        {
+          "number": "04",
+          "title": "Verified Delivery",
+          "body": "Post-coating glossmeter readings taken on all main panels. Both readings documented. We walk you through the maintenance routine at delivery."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Detailing Prices for Viman Nagar Customers",
+      "note": "Final pricing quoted after free gloss check. Depends on car size and paint condition.",
+      "plans": [
+        {
+          "name": "Ceramic Coating",
+          "price": "₹12,000 – ₹16,000",
+          "priceNote": "+ correction if needed",
+          "features": [
+            "SiO2 / 9H ceramic coating",
+            "2–3 year protection",
+            "Glossmeter before & after",
+            "Free pickup from Viman Nagar"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Graphene Coating",
+          "price": "₹18,000 – ₹25,000",
+          "priceNote": "+ correction if needed",
+          "features": [
+            "Graphene-infused ceramic",
+            "5–7 year protection",
+            "Better monsoon performance",
+            "Glossmeter before & after",
+            "Free pickup from Viman Nagar"
+          ],
+          "featured": true
+        },
+        {
+          "name": "Partial PPF",
+          "price": "₹18,000 – ₹28,000",
+          "priceNote": "front bumper + bonnet + headlights",
+          "features": [
+            "XPEL or Garware TPU film",
+            "Stone chip protection",
+            "Best for highway drivers",
+            "Can combine with ceramic"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Viman Nagar Customers",
+      "items": [
+        {
+          "quote": "Dropped the car before leaving for office. Picked it up the next evening with graphene coating done. Gloss went from 71 to 93. Couldn't have been easier given my schedule.",
+          "name": "Amit K.",
+          "car": "Tata Harrier",
+          "area": "Viman Nagar",
+          "beforeGU": 71,
+          "afterGU": 93
+        },
+        {
+          "quote": "Got PPF on the bonnet and ceramic on the rest of the car. The studio team explained everything clearly — no pressure selling. Worth every rupee for a car you use daily on the Pune–Nashik route.",
+          "name": "Sneha R.",
+          "car": "Hyundai Tucson",
+          "area": "Viman Nagar",
+          "beforeGU": null,
+          "afterGU": null
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Questions from Viman Nagar Customers",
+      "items": [
+        {
+          "q": "How far is Carmica from Viman Nagar?",
+          "a": "Carmica's studio is in New Kalyani Nagar — approximately 8 minutes from most parts of Viman Nagar via Viman Nagar Road. For all main coating sessions, we offer complimentary pickup and drop so you don't need to make the drive."
+        },
+        {
+          "q": "Is ceramic coating or graphene coating better for Viman Nagar cars?",
+          "a": "Both are excellent. Graphene coating is our recommendation for cars used daily in Pune's heat and monsoon — it handles high bonnet temperatures better and the hydrophobic effect lasts longer. If you drive on the Pune–Nashik expressway, adding partial PPF on the front is also worth considering."
+        },
+        {
+          "q": "How long will my car be at the studio?",
+          "a": "A coating session typically takes 1–2 days including prep and initial cure. With paint correction, allow 2 days. PPF jobs range from 1 day (partial) to 3–5 days (full body). We'll confirm the timeline at the free gloss check."
+        },
+        {
+          "q": "What's included in the free gloss check?",
+          "a": "We take a calibrated glossmeter reading on your paint, assess the surface for swirl marks and contamination, and give you a recommendation for what your car actually needs — not a default package. No charge, no commitment required."
+        },
+        {
+          "q": "Can I combine paint correction with ceramic coating in one visit?",
+          "a": "Yes — and most customers do. Paint correction removes existing swirl marks and water spots so the coating bonds to clean, corrected paint. Combining both in one session is more cost-effective and gives better long-term results."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Viman Nagar's Closest Premium Detailing Studio",
+      "body": "Book a free gloss check — we measure your paint and give you an honest recommendation. Free pickup from Viman Nagar for all main sessions.",
+      "buttonLabel": "Book Free Gloss Check →",
+      "whatsappMessage": "Hi, I'm in Viman Nagar and want to book a free gloss check for car detailing."
+    }
+  ]
+}

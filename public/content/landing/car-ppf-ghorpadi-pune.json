@@ -1,0 +1,145 @@
+{
+  "type": "landing",
+  "slug": "car-ppf-ghorpadi-pune",
+  "meta": {
+    "title": "Car PPF Installation Service in Ghorpadi, Pune | Auto Detailing — Carmica",
+    "seoTitle": "Car PPF Installation Service in Ghorpadi, Pune | Carmica",
+    "description": "Professional car PPF installation service in Ghorpadi, Pune. Paint protection film & ceramic coating. Stop stone chip damage from Solapur Road. Free pickup & drop. Book now.",
+    "canonical": "/lp/car-ppf-ghorpadi-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Ghorpadi, Pune",
+      "headline": "Car PPF Installation & Auto Detailing in Ghorpadi — Studio 15 Minutes Away",
+      "subheadline": "Ghorpadi's exposure to Pune-Solapur Road traffic means your bonnet and bumper take stone chip damage every day. PPF stops it before it reaches the paint. Our studio is 15 minutes away with free pickup included.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Ghorpadi and want to book a free gloss check for PPF / ceramic coating."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["15 Min from Ghorpadi", "Glossmeter-Verified Results", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Ghorpadi Cars Need PPF",
+      "heading": "Solapur Road Stone Chips Are Damaging Your Paint More Than You Realise",
+      "paragraphs": [
+        "Ghorpadi sits at the edge of the Pune-Solapur corridor — one of the busiest freight and highway routes in the region. Stone chips from trucks and gravel-loaded vehicles are a daily reality for cars commuting toward Camp, Hadapsar, or the expressway. Most of this damage is invisible at first. By the time you notice chipped paint, rust has often already started underneath.",
+        "Society washers and local hand wash centres in Ghorpadi use the same abrasive technique that leaves swirl marks across your clear coat. When you combine highway stone chip exposure with wash-induced swirling, your paint degrades noticeably within 2–3 years of ownership.",
+        "PPF on high-impact panels stops the stone chip damage entirely. Ceramic coating over the top prevents the chemical and wash damage. Together, they keep the car in the condition it should be in."
+      ]
+    },
+    {
+      "type": "features",
+      "id": "what-you-get",
+      "heading": "What You Get at Carmica",
+      "items": [
+        {
+          "title": "PPF Installation",
+          "description": "Premium polyurethane film cut and applied to your car's most vulnerable panels. Self-healing, 7–10 year lifespan, invisible on gloss paint."
+        },
+        {
+          "title": "Ceramic Coating",
+          "description": "SiO2 nano ceramic bonded to your clear coat. Glossmeter-verified gloss improvement. Repels Pune's hard water, monsoon acid rain, and bird dropping etching."
+        },
+        {
+          "title": "Paint Correction",
+          "description": "Swirl mark and light scratch removal before coating. Necessary if your paint has existing damage — coating over defects locks them in permanently."
+        },
+        {
+          "title": "Free Pickup & Drop",
+          "description": "We collect from Ghorpadi and return the car when it's done. No time off work, no waiting at the studio."
+        },
+        {
+          "title": "Glossmeter Report",
+          "description": "Before and after gloss readings in GU (Gloss Units). You receive a documented report, not just a promise."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "PPF & Coating Packages for Ghorpadi Cars",
+      "note": "Prices vary by car size and paint condition. Free assessment included.",
+      "tiers": [
+        {
+          "name": "Front Protection",
+          "price": "From ₹18,000",
+          "description": "PPF on front bumper + bonnet. Best for highway commuters with stone chip exposure on the Solapur Road corridor.",
+          "features": ["Front bumper PPF", "Bonnet PPF", "Glossmeter check", "12-month edge warranty"]
+        },
+        {
+          "name": "Partial PPF + Ceramic",
+          "price": "From ₹35,000",
+          "description": "PPF on high-impact panels + ceramic coating across the full car. Covers both stone chip and wash damage.",
+          "features": ["Front bumper + bonnet PPF", "Door edge PPF", "Full car ceramic coating", "Glossmeter-verified delivery", "Free top-up check at 6 months"]
+        },
+        {
+          "name": "Full Car PPF",
+          "price": "From ₹65,000",
+          "description": "Complete PPF coverage. Every panel protected. Best for new or near-new cars where preserving factory paint is the priority.",
+          "features": ["All panels PPF", "Ceramic coating over PPF", "Glossmeter report", "7-year film warranty", "Free annual check"]
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "What Ghorpadi & Nearby Area Owners Say",
+      "items": [
+        {
+          "name": "Rohit S.",
+          "location": "Ghorpadi, Pune",
+          "car": "Honda City",
+          "text": "My bonnet had 4–5 stone chip marks from the expressway route I take daily. Got the front protection PPF done at Carmica and it's been 8 months — not a single new mark. Pickup and drop made the whole thing painless.",
+          "glossBefore": 63,
+          "glossAfter": 91
+        },
+        {
+          "name": "Sangeeta M.",
+          "location": "Ghorpadi, Pune",
+          "car": "Tata Nexon",
+          "text": "I was quoted ₹8,000 for ceramic coating at a local shop. Carmica told me the paint needed correction first — which the other shop hadn't mentioned. The correction + ceramic combo made a visible difference. Worth every rupee.",
+          "glossBefore": 61,
+          "glossAfter": 90
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Questions from Ghorpadi Car Owners",
+      "items": [
+        {
+          "q": "How far is your studio from Ghorpadi?",
+          "a": "Our studio in New Kalyani Nagar is approximately 15 minutes from Ghorpadi via Pune-Solapur Road. We offer free pickup and drop for all PPF and ceramic coating appointments, so you don't need to account for the commute."
+        },
+        {
+          "q": "Is PPF necessary if I already have ceramic coating?",
+          "a": "Ceramic coating protects against chemical damage — hard water, bird droppings, acid rain. It does not protect against stone chips or physical impact. If you drive toward the expressway or Solapur Road regularly, your bonnet and bumper need PPF regardless of what else you have on the car."
+        },
+        {
+          "q": "Can you do just the front bumper and bonnet?",
+          "a": "Yes. Partial PPF — front bumper, bonnet, and optionally the front fenders — is a popular and cost-effective choice for Ghorpadi commuters. It covers the highest-impact areas without the full car cost."
+        },
+        {
+          "q": "What is the difference between cheap PPF and premium PPF?",
+          "a": "Cheap PPF films (often sold under generic or no-name brands) yellow within 12–18 months, lose self-healing, and peel at the edges. Premium films (XPEL and similar) maintain clarity for 7–10 years and come with manufacturer warranties. The film material is the single biggest cost driver in PPF — if a quote seems very low, ask what brand of film they are using."
+        },
+        {
+          "q": "Do you offer a warranty on PPF installation?",
+          "a": "Yes. We offer an edge warranty on installation quality. The film manufacturer's warranty covers film defects. At delivery, we walk you through what is covered and what is not — no surprises."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free Gloss Check for Your Ghorpadi Car",
+      "body": "Bring your car in or send us a WhatsApp. We'll assess the paint, tell you what it needs, and give you an honest quote — no pressure.",
+      "buttonLabel": "Book on WhatsApp →",
+      "whatsappMessage": "Hi, I'm in Ghorpadi and want to book a free gloss check for my car."
+    }
+  ]
+}

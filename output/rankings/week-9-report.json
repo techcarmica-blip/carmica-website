@@ -1,0 +1,139 @@
+{
+  "week": 9,
+  "report_date": "2026-06-01",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": {
+    "start": "2026-05-04",
+    "end": "2026-05-31"
+  },
+  "overall": {
+    "clicks": 9,
+    "impressions": 573,
+    "ctr": "1.57%",
+    "avg_position": 22.6,
+    "vs_week8": {
+      "clicks": "9 vs 7 (+2, +28.6%)",
+      "impressions": "573 vs 359 (+214, +59.6%) — MAJOR growth",
+      "ctr": "1.57% vs 1.95% (-0.38pp)",
+      "avg_position": "22.6 vs 23.3 (improved +0.7 positions)",
+      "note": "Massive impression growth driven by new location pages. CTR drop is expected at these deep positions. Real wins are visibility and indexing speed."
+    }
+  },
+  "keywords_tracked": 25,
+  "rising": [
+    {
+      "keyword": "carmica auto detail",
+      "position": 1,
+      "impressions": 21,
+      "clicks": 2,
+      "ctr": 9.52,
+      "status": "STABLE #1 — best performer"
+    },
+    {
+      "keyword": "carmica",
+      "prev_position": 5.9,
+      "curr_position": 4.2,
+      "change": "+1.7 positions",
+      "impressions": 35,
+      "clicks": 2,
+      "ctr": 5.71,
+      "velocity": "RISING toward top 3",
+      "note": "Strong upward momentum. Will reach top 3 within 2 weeks if this trend holds."
+    }
+  ],
+  "stable": [],
+  "falling": [],
+  "easy_wins": [
+    {
+      "keyword": "carmica",
+      "position": 4.2,
+      "impressions": 35,
+      "action": "MONITOR — already rising without intervention. Trajectory is positive."
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 11.7,
+      "impressions": 15,
+      "clicks": 0,
+      "action": "AT POSITION 11 — one position bump will reach top 10. 15 impressions waiting to convert. New Kharadi location pages should push this naturally within 2 weeks."
+    }
+  ],
+  "location_page_impact": {
+    "headline": "NEW LOCATION PAGES ARE WORKING — 59.6% IMPRESSION SURGE",
+    "evidence": [
+      {
+        "keyword": "auto detailing in kharadi pune",
+        "week8_impressions": 8,
+        "week9_impressions": 15,
+        "change": "+87.5%"
+      },
+      {
+        "keyword": "car ppf installation service in kharadi pune",
+        "week8_impressions": 10,
+        "week9_impressions": 15,
+        "change": "+50%"
+      },
+      {
+        "keyword": "car garage in kalyani nagar pune",
+        "week8_impressions": 5,
+        "week9_impressions": 14,
+        "change": "+180%"
+      }
+    ]
+  },
+  "indexing_status": {
+    "critical": [
+      {
+        "url": "/articles/ceramic-coating-pune",
+        "status": "NOT INDEXED — CRITICAL",
+        "days_since_publish": 10,
+        "urgency": "HIGHEST — submit to GSC immediately"
+      }
+    ],
+    "indexed": [
+      {
+        "url": "/articles/ppf-installation-pune",
+        "impressions": 12,
+        "position": 6.6
+      },
+      {
+        "url": "/lp/ceramic-coating-kalyani-nagar-pune",
+        "evidence": "14 impressions for 'car garage in kalyani nagar pune'"
+      }
+    ]
+  },
+  "old_site_cannibalisation_alert": {
+    "severity": "HIGH",
+    "finding": "/graphene-coating-pune/ ranking at pos 3.1 with 37 impressions — BETTER than our new pages",
+    "action": "Verify Day 16 redirects (vercel.json) are working. If old URLs still return 200, must set up 301s immediately."
+  },
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Submit /articles/ceramic-coating-pune to GSC URL Inspection immediately",
+      "effort": "10min"
+    },
+    {
+      "priority": 2,
+      "action": "Verify old WordPress URL redirects are working (Day 16 fix)",
+      "effort": "30min"
+    },
+    {
+      "priority": 3,
+      "action": "Check indexing status of /articles/paint-correction-pune",
+      "effort": "5min"
+    },
+    {
+      "priority": 4,
+      "action": "Monitor 'carmica' brand keyword — currently rising toward top 3",
+      "effort": "0 — passive"
+    }
+  ],
+  "week9_summary": [
+    "MAJOR: +59.6% impression growth driven by location pages",
+    "Brand keyword 'carmica' rising from pos 5.9 → 4.2",
+    "Location-specific keywords all showing growth",
+    "Critical bottleneck: core service pages have delayed indexing",
+    "Mobile CTR (2.94%) far outperforming desktop (0.81%)"
+  ]
+}

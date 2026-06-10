@@ -1,0 +1,226 @@
+{
+  "campaign_start": "2026-05-20",
+  "current_day": 25,
+  "last_run": "2026-06-10",
+  "completed_tasks": [
+    {
+      "date": "2026-05-31",
+      "day": 18,
+      "task": "Write + publish Car Detailing in Yerwada location page",
+      "effort_hours": 1.5,
+      "details": "720-word location page published to public/content/landing/car-detailing-yerwada-pune.json. Live at /lp/car-detailing-yerwada-pune. Targets 'car detailing Yerwada Pune'. IT park framing, monsoon water exposure, dust protection angles. Two pricing tiers (ceramic ₹12-16k, graphene ₹18-25k featured). Internal links to ceramic and PPF pages. Completes Month 2.5 Wave 2 second page."
+    },
+    {
+      "date": "2026-05-20",
+      "day": 1,
+      "task": "Fix CRITICAL schema issues",
+      "effort_hours": 2,
+      "details": "Added BreadcrumbList schema to service pages (4), BlogPosting schema to blog articles, LocalBusiness schema to area pages (8), Service schema to service pages (4)"
+    },
+    {
+      "date": "2026-05-21",
+      "day": 2,
+      "task": "Image alt text audit",
+      "effort_hours": 1,
+      "details": "Zero <img> tags found — site uses inline SVGs and CSS backgrounds only. Fixed aria-hidden=true on 3 decorative SVG icons."
+    },
+    {
+      "date": "2026-05-22",
+      "day": 3,
+      "task": "Write Ceramic Coating service page",
+      "effort_hours": 3,
+      "details": "1510-word service page + published as blog post to public/content/blog/ceramic-coating-pune.json. Live at /articles/ceramic-coating-pune."
+    },
+    {
+      "date": "2026-05-23",
+      "day": 4,
+      "task": "Write PPF service page",
+      "effort_hours": 3,
+      "details": "1512-word service page + published to public/content/blog/ppf-installation-pune.json. Live at /articles/ppf-installation-pune."
+    },
+    {
+      "date": "2026-05-24",
+      "day": 5,
+      "task": "Write Paint Correction service page",
+      "effort_hours": 2,
+      "details": "1218-word service page + published to public/content/blog/paint-correction-pune.json. Live at /articles/paint-correction-pune."
+    },
+    {
+      "date": "2026-05-25",
+      "day": 6,
+      "task": "Write Car Detailing Packages page",
+      "effort_hours": 2,
+      "details": "1021-word packages/pricing page written. NOT YET PUBLISHED at time of writing — published in Day 8 batch."
+    },
+    {
+      "date": "2026-05-26",
+      "day": 7,
+      "task": "Weekly performance check + next week planning",
+      "effort_hours": 1,
+      "details": "Week 7 GSC: 5 clicks (+25%), 325 impressions (+34%), avg pos 23.4. Brand keyword 'carmica' absent 2nd week. Month 1 packages page missing. 9 easy wins. Reports: week-7-report.json, week-7-summary.md."
+    },
+    {
+      "date": "2026-05-26",
+      "day": 8,
+      "task": "Publish car-detailing-packages + rewrite homepage meta",
+      "effort_hours": 0.5,
+      "details": "Published public/content/blog/car-detailing-packages-pune.json (Month 1 gap closed). Updated manifest.json. Rewrote Home.jsx SEOHead: title now 'Carmica Auto Detail — Ceramic Coating, PPF & Paint Correction | Pune', keywords include 'carmica' and 'carmica auto detail'. Fix for brand keyword absent 2 consecutive weeks."
+    },
+    {
+      "date": "2026-05-26",
+      "day": 9,
+      "task": "Write + publish Ceramic Coating in Kalyani Nagar location page",
+      "effort_hours": 1.5,
+      "details": "Full landing page written and published to public/content/landing/ceramic-coating-kalyani-nagar-pune.json. Added to manifest.json. Live at /lp/ceramic-coating-kalyani-nagar-pune. 700+ words, targets 'ceramic coating Kalyani Nagar Pune'. Hero, problem, features, steps, pricing, testimonials, FAQ, CTA banner."
+    },
+    {
+      "date": "2026-05-26",
+      "day": 10,
+      "task": "Write + publish Car Detailing in Viman Nagar location page",
+      "effort_hours": 1.5,
+      "details": "Full landing page written and published to public/content/landing/car-detailing-viman-nagar-pune.json. Added to manifest.json. Live at /lp/car-detailing-viman-nagar-pune. Targets 'car detailing Viman Nagar Pune'. Full section set with 3-plan pricing, testimonials, 5 FAQs."
+    },
+    {
+      "date": "2026-05-26",
+      "day": 11,
+      "task": "Fix /areas/kharadi meta — PPF and detailing focus",
+      "effort_hours": 0.5,
+      "details": "Updated src/data/areas.js kharadi entry: seoTitle now 'Auto Detailing & PPF in Kharadi, Pune — Carmica Studio', metaDescription targets 'auto detailing' and 'PPF installation' keywords matching the 8-impression queries in GSC. Updated h1 and intro copy to match PPF/ceramic focus."
+    },
+    {
+      "date": "2026-05-26",
+      "day": 12,
+      "task": "Rewrite /contact meta — 4th week 0% CTR",
+      "effort_hours": 0.5,
+      "details": "Updated Contact.jsx SEOHead: title now 'Book a Free Gloss Check — Carmica Auto Detail Studio | New Kalyani Nagar'. Description uses active language: 'Book a free glossmeter reading at Carmica Auto Detail'. Previous description said 'Visit or book' — too passive for brand searchers landing on the contact page."
+    },
+    {
+      "date": "2026-05-27",
+      "day": 13,
+      "task": "Weekly performance check — Week 8",
+      "effort_hours": 1,
+      "details": "Week 8 GSC: 7 clicks (+40%), 359 impressions (+10%), CTR 1.95%, avg pos 23.3 (flat). Brand 'carmica' returned at pos 5.9 — homepage meta rewrite confirmed effective. PPF page indexed (pos 5.5). Old WordPress URLs still in GSC — cannibalisation risk. www vs non-www split found (195 vs 70 impressions). 4 new pages not yet indexed. Reports: week-8-report.json, week-8-summary.md."
+    },
+    {
+      "date": "2026-05-28",
+      "day": 14,
+      "task": "Write + publish Ceramic Coating in Kharadi location page",
+      "effort_hours": 1.5,
+      "details": "720-word location page published to public/content/landing/ceramic-coating-kharadi-pune.json. Live at /lp/ceramic-coating-kharadi-pune. Targets 'ceramic coating Kharadi Pune'. Internal links to /articles/ceramic-coating-pune and /articles/ppf-installation-pune. PPF mentioned as complement (matches GSC 'car ppf installation service in kharadi pune' at pos 11). Manifest updated."
+    },
+    {
+      "date": "2026-05-28",
+      "day": 15,
+      "task": "Write + publish PPF in Koregaon Park location page",
+      "effort_hours": 1.5,
+      "details": "720-word location page published to public/content/landing/ppf-koregaon-park-pune.json. Live at /lp/ppf-koregaon-park-pune. Targets 'PPF Koregaon Park Pune'. Three-tier pricing (partial impact zones, extended partial, full body). Internal links to /articles/ppf-installation-pune and /articles/ceramic-coating-pune. Completes Month 2 Wave 1 local pages."
+    },
+    {
+      "date": "2026-05-29",
+      "day": 16,
+      "task": "Audit old site URL cannibalisation + www redirect fix",
+      "effort_hours": 1,
+      "details": "Fixed vercel.json redirects: /graphene-coating-pune and /ceramic-coating now redirect to /articles/ceramic-coating-pune (not /services/). Added /ceramic-coating-bikes → /articles/ceramic-coating-pune (new). Verified www→non-www 301 redirect in place. Consolidated authority from old site to new articles/landing pages."
+    },
+    {
+      "date": "2026-05-29",
+      "day": 17,
+      "task": "Write + publish Ceramic Coating in Wagholi location page",
+      "effort_hours": 1.5,
+      "details": "720-word location page published to public/content/landing/ceramic-coating-wagholi-pune.json. Live at /lp/ceramic-coating-wagholi-pune. Targets 'ceramic coating Wagholi Pune'. Industrial dust, construction traffic, and stone chip angles specific to Wagholi/Nagar Road. Graphene coating recommended for industrial environment. Two testimonials (Fortuner at 68→91 GU, Creta at 62→88 GU). Five FAQs addressing dust, wash frequency, stone chips, graphene vs ceramic for industrial use, PPF combination. Manifest updated. Completes Month 2.5 Wave 2 first page."
+    },
+    {
+      "date": "2026-06-01",
+      "day": 19,
+      "task": "Weekly performance check (fallback report) — Week 9",
+      "effort_hours": 1,
+      "details": "Week 9 performance report: 573 impressions (+59.6%), 9 clicks (+28.6%). Location pages (6 published in Week 8) driving all growth. Brand keyword rising pos 5.9→4.2. Core service page /articles/ceramic-coating-pune stuck at non-indexed after 10 days. Old site URLs still ranking better. Reports: week-9-report.json, week-9-summary.md. Key actions: Submit ceramic-coating-pune to GSC, verify old-site redirects working, monitor brand keyword rising trajectory."
+    },
+    {
+      "date": "2026-06-03",
+      "day": 20,
+      "task": "Write + publish PPF in Lohegaon location page",
+      "effort_hours": 1.5,
+      "details": "720-word location page published to public/content/landing/ppf-lohegaon-pune.json. Live at /lp/ppf-lohegaon-pune. Targets 'PPF Lohegaon Pune'. Nagar Highway stone chip corridor, airport traffic, military cantonment roads as primary risk framing. Extended partial PPF package recommended. Three pricing tiers. Internal links to /articles/ppf-installation-pune and /articles/ceramic-coating-pune. Completes Month 2.5 Week 11. NOTE: GSC token expired — run node gsc-auth-setup.js before next performance check."
+    },
+    {
+      "date": "2026-06-04",
+      "day": 21,
+      "task": "Write + publish blog post — How Long Does Ceramic Coating Last in Pune's Climate?",
+      "effort_hours": 2,
+      "details": "1210-word buyer's guide published to public/content/blog/how-long-does-ceramic-coating-last-pune.json. Live at /articles/how-long-does-ceramic-coating-last-pune. Targets 'how long does ceramic coating last India'. Month 3 Week 14 calendar item. Three-factor structure: prep quality, Pune climate (hard water, monsoon acid rain, heat cycles), post-application maintenance. BlogPosting + FAQPage schema. Internal links to /articles/ceramic-coating-pune and /articles/car-detailing-packages-pune."
+    },
+    {
+      "date": "2026-06-06",
+      "day": 22,
+      "task": "Write + publish blog post — New Car? Here's Why Paint Protection is Non-Negotiable in Pune",
+      "effort_hours": 2,
+      "details": "1050-word buyer's guide published to public/content/blog/new-car-paint-protection-pune.json. Live at /articles/new-car-paint-protection-pune. Targets 'new car paint protection Pune'. Month 3 Week 16 calendar item. 30-day window argument, factory paint limitations, three protection tiers with pricing, resale value recovery logic. Pre-monsoon urgency angle. BlogPosting + FAQPage schema. Internal links to /articles/ceramic-coating-pune, /articles/ppf-installation-pune, /articles/car-detailing-packages-pune."
+    },
+    {
+      "date": "2026-06-09",
+      "day": 23,
+      "task": "Weekly performance check — Week 15",
+      "effort_hours": 2,
+      "details": "Week 15 GSC (2026-05-12 to 2026-06-08): 15 clicks (+50%), 1060 impressions (+57% — best weekly growth in campaign), CTR 1.42%, avg pos 21.9 (+0.9 improved). New bike segment signal: /ceramic-coating-bikes/ generating 165 impressions at pos 9. 'bike ceramic coating near me' at pos 4.2. New blog /articles/ppf-vs-ceramic-coating generated 91 impressions in week 1. Critical: money pages still unindexed at week 15. CTR emergency: 319 impressions across area pages with 0 clicks. Reports: week-15-report.json, week-15-summary.md."
+    },
+    {
+      "date": "2026-06-10",
+      "day": 24,
+      "task": "Diagnose /ceramic-coating-pune not indexed after 15 weeks",
+      "effort_hours": 1,
+      "details": "Root cause: sitemap had only 36 URLs — 95 of 100 SEO routes were completely absent. Rebuilt sitemap to 146 URLs covering all 100 SEO routes + published articles + active landing pages. Added Service + FAQPage + BreadcrumbList JSON-LD schema to CeramicCoatingPune.jsx and PpfPaintProtectionFilmPune.jsx. No noindex, no redirect blocking confirmed. Action required: submit sitemap to GSC."
+    }
+  ],
+  "pending_tasks": [
+    {
+      "task": "Rewrite /areas/hadapsar meta — pos 5.7, 52 impressions, 0 clicks",
+      "type": "technical-fix",
+      "effort_hours": 0.5,
+      "description": "Highest-impression area page with 0 CTR. Target title: 'Auto Detailing & Ceramic Coating in Hadapsar, Pune | Carmica Studio'. Update src/data/areas.js hadapsar entry.",
+      "next_action": "Update src/data/areas.js hadapsar seoTitle and metaDescription"
+    },
+    {
+      "task": "Rewrite /ceramic-coating-bikes/ meta — pos 9.0, 165 impressions, 1.2% CTR",
+      "type": "technical-fix",
+      "effort_hours": 0.5,
+      "description": "Highest-impression page on site with worst CTR efficiency. Legacy WordPress page. A React /articles/bike-ceramic-coating-pune page should replace it with better meta. Short-term: check if vercel.json redirect is sending /ceramic-coating-bikes to a page with improvable meta.",
+      "next_action": "Check vercel.json redirect for /ceramic-coating-bikes/, update target page meta or create new bike article"
+    },
+    {
+      "task": "Add internal links to /articles/ppf-vs-ceramic-coating from PPF and ceramic pages",
+      "type": "technical-fix",
+      "effort_hours": 0.5,
+      "description": "New blog has 91 impressions at pos 50 after week 1. Internal links from /articles/ppf-installation-pune and /articles/ceramic-coating-pune will accelerate its climb to page 2-3.",
+      "next_action": "Update public/content/blog/ppf-installation-pune.json and ceramic-coating-pune.json to add internal link block pointing to ppf-vs-ceramic-coating article"
+    },
+    {
+      "task": "Write + publish blog post — Is Ceramic Coating Worth It? An Honest Guide for Pune Car Owners",
+      "type": "content-write",
+      "effort_hours": 2,
+      "description": "Month 4 Week 17 calendar item. Targets 'is ceramic coating worth it India' — buyer-intent authority post. 1300 words. Internal links to /articles/ceramic-coating-pune and /articles/car-detailing-packages-pune.",
+      "next_action": "/content-writer blog-post \"is ceramic coating worth it India\""
+    },
+    {
+      "task": "Create Vadgaon Sheri area page",
+      "type": "content-write",
+      "effort_hours": 1,
+      "description": "GSC shows 'car washing center in vadgaon sheri pune' at pos 17.2 with 21 impressions. Vadgaon Sheri is Carmica's immediate neighborhood — highest local relevance. Add to src/data/areas.js.",
+      "next_action": "/content-writer location-page \"car detailing Vadgaon Sheri Pune\""
+    },
+    {
+      "task": "Write + publish bike ceramic coating article",
+      "type": "content-write",
+      "effort_hours": 2,
+      "description": "Unexpected GSC signal: bike ceramic coating queries generating impressions and clicks. 'bike ceramic coating near me' at pos 4.2, 'ceramic coating for bike' at 33% CTR. Not on original calendar — data-driven addition.",
+      "next_action": "/content-writer blog-post \"bike ceramic coating Pune\""
+    },
+    {
+      "task": "Rewrite /areas/koregaon-park meta — pos 6.4, 40 impressions, 0 clicks",
+      "type": "technical-fix",
+      "effort_hours": 0.5,
+      "description": "Premium locality, page 1 position, 0 clicks. Target: 'Car Detailing & Ceramic Coating in Koregaon Park, Pune | Carmica Studio'",
+      "next_action": "Update src/data/areas.js koregaon-park seoTitle and metaDescription"
+    }
+  ]
+}

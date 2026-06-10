@@ -1,0 +1,192 @@
+{
+  "type": "landing",
+  "slug": "new-car-ceramic-coating-pune",
+  "meta": {
+    "title": "New Car Ceramic Coating Pune — Protect From Day One | Carmica",
+    "seoTitle": "New Car Ceramic Coating Pune — First 30 Days Protection Package",
+    "description": "Just bought a new car in Pune? The factory paint has zero protection. Get a ceramic coating applied within the first 30 days — before dealership washes and road contaminants damage the surface.",
+    "canonical": "/lp/new-car-ceramic-coating-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "New Car Protection — Pune",
+      "headline": "Your New Car's Paint Has Zero Protection From the Factory",
+      "subheadline": "The factory clear coat is unprotected paint. Ceramic coating it within the first 30 days preserves the original finish permanently — before any damage can occur.",
+      "ctaPrimary": {
+        "label": "Book New Car Coating on WhatsApp",
+        "whatsappMessage": "Hi, I just bought a new car and would like to book a ceramic coating session within the first 30 days."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["1-Year Gloss Guarantee", "Glossmeter Verified", "Pickup & Drop Included"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "The Problem With Waiting",
+      "heading": "What Happens to New Car Paint in the First 90 Days",
+      "paragraphs": [
+        "A new car leaves the factory with pristine, unblemished paint — and no protection beyond the clear coat itself. Within the first week of normal use in Pune, that paint encounters acid rain deposits, road grime, dealership washes with alkaline shampoos, UV exposure, and bird dropping etching. None of these leave visible marks immediately. The damage accumulates invisibly.",
+        "By the time most car owners consider a ceramic coating — typically when the car starts to look slightly less new — the clear coat has already taken its first round of micro-damage. Swirl marks from incorrect washes. Light etching from dried acid rain. The coating is now sealing paint that has been slightly compromised, rather than original factory-perfect paint.",
+        "Coating within the first 30 days means you are preserving the factory finish in its original state. The before/after gloss reading shows a smaller improvement in absolute numbers — because the paint is already in excellent condition — but the protection is significantly better than coating a 6-month-old car."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What's Included",
+      "heading": "The New Car Protection Package",
+      "items": [
+        {
+          "title": "Foam Wash Decontamination",
+          "description": "A foam cannon wash with pH-neutral product removes transport dust, dealer handling marks, and any bonded contaminants before we do anything to the paint.",
+          "icon": "zap"
+        },
+        {
+          "title": "Light Machine Polish",
+          "description": "Even new cars sometimes have light buffer marks or handling swirls from the transport and delivery process. We remove them before coating.",
+          "icon": "star"
+        },
+        {
+          "title": "Ceramic Coating Application",
+          "description": "Professional SiO2 coating applied in a controlled environment. Chemically bonds to the factory clear coat — not a spray-on wax or sealant.",
+          "icon": "shield"
+        },
+        {
+          "title": "Glossmeter Reading + Certificate",
+          "description": "Before and after GU score on record. You leave with documented proof of your paint's condition and the 1-year gloss guarantee in writing.",
+          "icon": "document"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How It Works",
+      "heading": "Book to Delivery in 24 Hours",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Send One WhatsApp",
+          "body": "Tell us your car, approximate delivery date from the dealership, and your location in Pune. We suggest the best timing — ideally 3–7 days after delivery once you've done the registration paperwork."
+        },
+        {
+          "number": "02",
+          "title": "Pickup From Your Location",
+          "body": "We collect the car directly. No need to drive to the studio and arrange your own return."
+        },
+        {
+          "number": "03",
+          "title": "Full Day at the Studio",
+          "body": "Decontamination wash, light polish, ceramic coating, and curing. We share WhatsApp photo updates throughout the day so you can track progress."
+        },
+        {
+          "number": "04",
+          "title": "Reading + Drop Off",
+          "body": "Glossmeter verification before delivery. You get the before/after GU numbers and the written guarantee. Your new car, protected for the next 12 months minimum."
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "New Car Owners in Pune Who Got It Right",
+      "items": [
+        {
+          "quote": "Booked Carmica the day I took delivery of my Taigun. The paint at delivery was 94 GU — genuinely pristine. After coating it read 96 GU. That gap is sealed in now. I know because they measured it.",
+          "name": "Rohan P.",
+          "car": "Volkswagen Taigun",
+          "area": "Viman Nagar",
+          "beforeGU": 94,
+          "afterGU": 96
+        },
+        {
+          "quote": "I waited 4 months before coating my previous car. The Carmica team showed me the difference a 4-month-old uncoated car makes versus a freshly delivered one — the baseline GU scores tell the whole story. This time I booked them week one.",
+          "name": "Meera K.",
+          "car": "Hyundai Tucson",
+          "area": "Kalyani Nagar",
+          "beforeGU": 91,
+          "afterGU": 95
+        },
+        {
+          "quote": "The dealership offered their own protective coating for ₹15,000. I asked if they do a glossmeter reading. They had no idea what I was talking about. Booked Carmica instead. Not the same product category.",
+          "name": "Aakash D.",
+          "car": "MG Astor",
+          "area": "Wakad",
+          "beforeGU": 89,
+          "afterGU": 94
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Annual Plans — Best Applied to a New Car",
+      "note": "A new car is the ideal starting point for an annual plan. You begin with maximum paint quality and maintain it year-round.",
+      "plans": [
+        {
+          "name": "Shield",
+          "price": "₹14,999",
+          "priceNote": "+ GST / year",
+          "features": [
+            "24 ceramic shampoo wash visits (bi-monthly at studio)",
+            "2 full coating + machine polish sessions at 6-month intervals",
+            "Glossmeter reading before and after every major session",
+            "1-year gloss guarantee — minimum 85 GU maintained",
+            "Complimentary pickup & drop for coating sessions"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Shield Elite",
+          "price": "₹20,000",
+          "priceNote": "+ GST / year",
+          "features": [
+            "24 ceramic shampoo wash visits (bi-monthly at studio)",
+            "2 full coating + machine polish sessions at 6-month intervals",
+            "2 interior sanitisation sessions using steam",
+            "Glass coating on all exterior glass surfaces",
+            "Headlight restoration + UV protection coating",
+            "Glossmeter reading at every major session",
+            "1-year gloss guarantee — minimum 85 GU maintained",
+            "Complimentary pickup & drop for coating sessions",
+            "Priority scheduling — guaranteed slot within 48 hours"
+          ],
+          "featured": true
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "New Car Coating — Common Questions",
+      "items": [
+        {
+          "q": "When is the best time to get a new car coated?",
+          "a": "Ideally within the first 2 weeks of delivery, after you have completed registration and number plate formalities. Before the car has been through more than 1–2 wash cycles. The sooner, the better — you are locking in factory-perfect paint."
+        },
+        {
+          "q": "The dealership said they already applied a coating at delivery. Is it genuine?",
+          "a": "Most dealership-applied 'coatings' are spray sealants that last 3–6 months. A genuine professional ceramic coating takes 4–6 hours in a controlled environment — it cannot be done in a workshop alongside multiple cars. Ask them if they will show you a glossmeter reading. If they cannot, it is not a ceramic coating."
+        },
+        {
+          "q": "Does coating a new car void the paint warranty?",
+          "a": "No. Ceramic coating is a non-abrasive, additive process. It does not affect, damage, or modify the OEM paint in any way. It adds a protective layer on top of the factory clear coat. No manufacturer paint warranty is voided by ceramic coating."
+        },
+        {
+          "q": "My car is 3 months old — is it too late?",
+          "a": "Not at all. A machine polish before coating removes any surface damage accumulated in those 3 months. The coating result is still excellent — you are protecting the paint from this point forward. The advantage of coating at delivery is smaller in absolute terms than most people assume."
+        },
+        {
+          "q": "What is the difference between the Shield and Shield Elite plans for a new car?",
+          "a": "Shield is excellent for most cars — sedans, hatchbacks, family SUVs. Shield Elite is designed for premium SUVs, luxury cars, or owners who want the most comprehensive coverage including glass coating, headlight restoration, and interior steam sanitisation."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Your New Car Deserves Better Than Factory Paint Alone",
+      "body": "One session. One day. Documented with glossmeter readings before and after. Your new car's paint, protected for the year ahead.",
+      "buttonLabel": "Book New Car Coating on WhatsApp →",
+      "whatsappMessage": "Hi, I just bought a new car and would like to book a ceramic coating session at Carmica. When can I come in?"
+    }
+  ]
+}

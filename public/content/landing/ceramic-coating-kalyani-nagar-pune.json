@@ -1,0 +1,191 @@
+{
+  "type": "landing",
+  "slug": "ceramic-coating-kalyani-nagar-pune",
+  "meta": {
+    "title": "Ceramic Coating in Kalyani Nagar, Pune — Carmica Auto Detail",
+    "seoTitle": "Ceramic Coating in Kalyani Nagar, Pune — Carmica",
+    "description": "Professional ceramic coating for Kalyani Nagar car owners. Carmica's studio is in New Kalyani Nagar — walkable from most of Kalyani Nagar. SiO2 & 9H ceramic with glossmeter-verified results.",
+    "canonical": "/lp/ceramic-coating-kalyani-nagar-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Kalyani Nagar, Pune",
+      "headline": "Ceramic Coating for Your Car — Studio in New Kalyani Nagar",
+      "subheadline": "Pune's hard water and society washers are damaging your paint one wash at a time. Ceramic coating stops this — and our studio is right here in Kalyani Nagar, 2 minutes from most buildings.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Kalyani Nagar and want to book a free gloss check for ceramic coating."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["Studio in New Kalyani Nagar", "Glossmeter-Verified Results", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Kalyani Nagar Cars Need Ceramic Coating",
+      "heading": "Your Paint Is Taking Damage Every Single Day",
+      "paragraphs": [
+        "Kalyani Nagar's water quality is hard — high in calcium and magnesium. Every wash leaves mineral deposits that etch microscopically into your clear coat over months. You don't see it until the damage is permanent and expensive to fix.",
+        "Most society washers in Kalyani Nagar use a single dirty bucket, communal mitts, and no lubrication. That rubbing sound during a wash? It's fine scratches being put into your paint. Under direct sunlight, you'll see them as swirl marks on a dark car.",
+        "Ceramic coating creates a hard, semi-permanent barrier on your paint that water beads off, contaminants don't bond to, and washing damage can't penetrate as easily. The result is measurable — we take glossmeter readings before and after every job so you can see the difference in numbers."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What Ceramic Coating Does",
+      "heading": "What You Get After Ceramic Coating at Carmica",
+      "items": [
+        {
+          "title": "Hard Water Protection",
+          "description": "Ceramic coating's hydrophobic surface causes water to bead and roll off before mineral deposits can bond. Kalyani Nagar's high-TDS water stops etching your paint.",
+          "icon": "shield"
+        },
+        {
+          "title": "Swirl-Resistant Surface",
+          "description": "9H hardness-rated ceramic significantly reduces swirl formation from routine washing. Your paint stays sharper longer.",
+          "icon": "star"
+        },
+        {
+          "title": "Easier to Clean",
+          "description": "Coated paint repels dust and contamination. You'll wash the car less frequently and it'll look cleaner between washes.",
+          "icon": "zap"
+        },
+        {
+          "title": "Glossmeter Verification",
+          "description": "We measure and document gloss units (GU) before and after every job. You receive your proof of coating quality at delivery.",
+          "icon": "document"
+        },
+        {
+          "title": "Free Pickup & Drop",
+          "description": "For all coating sessions, we offer complimentary pickup and drop within Kalyani Nagar. No need to take time off to drive.",
+          "icon": "clock"
+        },
+        {
+          "title": "Studio 2 Minutes Away",
+          "description": "Our studio is in New Kalyani Nagar. Most Kalyani Nagar residents are within a 2-minute drive. Walk-ins welcome during studio hours.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Our Process",
+      "heading": "What Happens at the Studio",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Free Gloss Check",
+          "body": "We measure your paint's current gloss units with a calibrated glossmeter and assess the surface condition. You get an honest recommendation — not a default upsell."
+        },
+        {
+          "number": "02",
+          "title": "Decontamination & Correction",
+          "body": "pH-neutral foam wash, clay bar decontamination, and paint correction if your paint has swirl marks. Ceramic coating must go on a clean, corrected surface to bond properly and last."
+        },
+        {
+          "number": "03",
+          "title": "Ceramic Coating Application",
+          "body": "SiO2 or 9H ceramic coating applied panel by panel in our controlled studio environment. One or two layers depending on your package. Cure time is respected — no rushing."
+        },
+        {
+          "number": "04",
+          "title": "Glossmeter Verification & Handoff",
+          "body": "Post-coating glossmeter reading taken on all main panels and documented. You see the before and after numbers. We walk you through the maintenance routine at delivery."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Ceramic Coating Prices for Kalyani Nagar",
+      "note": "Prices depend on car size and paint condition. All packages include pre-coating assessment and post-coating glossmeter verification.",
+      "plans": [
+        {
+          "name": "Ceramic Coating",
+          "price": "₹12,000 – ₹16,000",
+          "priceNote": "+ paint correction if needed",
+          "features": [
+            "SiO2 / 9H nano ceramic",
+            "2–3 year protection",
+            "Decontamination prep included",
+            "Glossmeter before & after",
+            "Free post-wash top-up (30 days)"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Graphene Coating",
+          "price": "₹18,000 – ₹25,000",
+          "priceNote": "+ paint correction if needed",
+          "features": [
+            "Graphene-infused nano ceramic",
+            "5–7 year protection",
+            "Better heat resistance (Pune summers)",
+            "Better water repellency (monsoon)",
+            "Decontamination + correction prep",
+            "Glossmeter before & after"
+          ],
+          "featured": true
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Kalyani Nagar Customers",
+      "items": [
+        {
+          "quote": "Got the graphene coating done on my Creta. The gloss reading went from 68 to 91 — I could see the difference before they even showed me the numbers. Studio is literally 3 minutes from my building.",
+          "name": "Nikhil S.",
+          "car": "Hyundai Creta",
+          "area": "Kalyani Nagar",
+          "beforeGU": 68,
+          "afterGU": 91
+        },
+        {
+          "quote": "Had swirl marks on my black Verna that were driving me crazy. Single-stage correction plus ceramic coating — car looks brand new. They picked it up from my parking and delivered it back the next day.",
+          "name": "Priya M.",
+          "car": "Hyundai Verna",
+          "area": "New Kalyani Nagar",
+          "beforeGU": 62,
+          "afterGU": 88
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How long does ceramic coating take at Carmica?",
+          "a": "A ceramic coating session typically takes 1–2 days including prep, application, and initial cure time. Graphene coating with paint correction can take 2 days. We'll give you a specific timeline at the free gloss check."
+        },
+        {
+          "q": "Do I need paint correction before ceramic coating?",
+          "a": "If your paint has visible swirl marks, water spots, or fine scratches, correction is strongly recommended before coating. Ceramic coating locks in the surface as-is — including defects. We assess this at the free gloss check and quote accordingly."
+        },
+        {
+          "q": "Is ceramic coating or graphene coating better for Pune?",
+          "a": "Graphene coating is our recommendation for Pune. It handles Pune's summer heat (bonnet temperatures above 60°C) better than standard ceramic, and the hydrophobic effect lasts longer through monsoon conditions. It also carries a 5–7 year lifespan vs 2–3 years for ceramic."
+        },
+        {
+          "q": "Can you pick up my car from Kalyani Nagar?",
+          "a": "Yes. We offer complimentary pickup and drop within Kalyani Nagar and nearby areas for all main coating sessions. WhatsApp us to arrange."
+        },
+        {
+          "q": "How do you verify the coating quality?",
+          "a": "We use a calibrated glossmeter to take readings on your paint before work begins and again at delivery. Both readings are documented and shared with you. This is your measurable proof — not just a word from the studio."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free Gloss Check — Studio in New Kalyani Nagar",
+      "body": "No commitment required. We measure your paint, show you the gloss reading, and give you an honest recommendation. Takes 20 minutes.",
+      "buttonLabel": "Book Free Gloss Check →",
+      "whatsappMessage": "Hi, I'm in Kalyani Nagar and want to book a free gloss check for ceramic coating."
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "week": 11,
+  "report_date": "2026-05-30",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": {
+    "start": "2026-05-03",
+    "end": "2026-05-30"
+  },
+  "overall": {
+    "clicks": 9,
+    "impressions": 544,
+    "ctr": "1.65%",
+    "avg_position": 21.6
+  },
+  "keywords_tracked": 25,
+  "week_over_week": {
+    "clicks_change": "0 (0.0%)",
+    "impressions_change": "+65 (+13.6%)",
+    "ctr_change": "-0.23% (1.88% → 1.65%)",
+    "position_change": "-0.6 (22.2 → 21.6)"
+  },
+  "rising": [
+    {
+      "keyword": "auto body repairing shop in pune",
+      "prev": "51.7",
+      "curr": "41.6",
+      "change": "10.1",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "stable": [
+    {
+      "keyword": "carmica",
+      "prev": "5.9",
+      "curr": "4.5",
+      "change": "1.4",
+      "impressions": 32,
+      "clicks": 2,
+      "ctr": 6.25
+    },
+    {
+      "keyword": "carmica auto detail",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 21,
+      "clicks": 2,
+      "ctr": 9.52
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "prev": "17.3",
+      "curr": "20.2",
+      "change": "-2.9",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "best ceramic coating in pune",
+      "prev": "18.0",
+      "curr": "18.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "bike ppf pune",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car mechanic in wadgaon sheri pune",
+      "prev": "51.7",
+      "curr": "50.4",
+      "change": "1.3",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car painting pune",
+      "prev": "1.0",
+      "curr": "1.0",
+      "change": "0.0",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "prev": "11.0",
+      "curr": "11.7",
+      "change": "-0.7",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "falling": [],
+  "new_entries": [
+    {
+      "keyword": "auto body shop in pune",
+      "position": 29,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto body shops pune",
+      "position": 23.5,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ceramic coating in pune",
+      "position": 58,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car detailing studio",
+      "position": 81,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car garage in kalyani nagar pune",
+      "position": 48.1,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car paint protection",
+      "position": 1,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car painting near me",
+      "position": 30,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf in pune",
+      "position": 41,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in dhankawadi pune",
+      "position": 35.6,
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "position": 19.8,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in laxmipura",
+      "position": 21,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in pune",
+      "position": 49.3,
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in wagholi pune",
+      "position": 36,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car rubbing and polishing near me",
+      "position": 1.5,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover shop near me",
+      "position": 19,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover spray",
+      "position": 14,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "ctr_issues": [
+    {
+      "keyword": "best ceramic coating in pune",
+      "position": "18.0",
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    },
+    {
+      "keyword": "bike ppf pune",
+      "position": "1.0",
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    },
+    {
+      "keyword": "car painting pune",
+      "position": "1.0",
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": "11.7",
+      "ctr": 0,
+      "fix": "Rewrite meta description"
+    }
+  ],
+  "easy_wins": [
+    {
+      "keyword": "carmica",
+      "position": 4.5,
+      "impressions": 32,
+      "clicks": 2,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "best ceramic coating in pune",
+      "position": 18,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "position": 19.8,
+      "impressions": 8,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 11.7,
+      "impressions": 15,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "car scratch remover shop near me",
+      "position": 19,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    },
+    {
+      "keyword": "car scratch remover spray",
+      "position": 14,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Content update or meta rewrite"
+    }
+  ],
+  "actions_this_week": [
+    {
+      "priority": 2,
+      "action": "Optimize 6 easy-win keywords (position 4-20)",
+      "page": "landing pages",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Move keywords from pos 4-20 to top 3",
+      "effort": "1.5hrs"
+    },
+    {
+      "priority": 3,
+      "action": "Rewrite meta descriptions for 4 low-CTR pages",
+      "page": "top pages",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Improve CTR from <3% to 5%+",
+      "effort": "1hr"
+    },
+    {
+      "priority": 3,
+      "action": "Publish next content from calendar",
+      "page": "content-strategy",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Maintain location page cadence",
+      "effort": "2hrs"
+    }
+  ],
+  "insights": {
+    "positive": [
+      "Impressions +13.6% (479 → 544)",
+      "Position improved by 0.6 (22.2 → 21.6)",
+      "1 keywords rising"
+    ],
+    "blockers": [
+      "0 keywords falling — needs investigation",
+      "4 pages with CTR < 3% (need meta rewrite)",
+      "Still ranking average position 21.6 (need top 10 push)"
+    ]
+  }
+}

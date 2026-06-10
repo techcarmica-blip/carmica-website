@@ -1,0 +1,411 @@
+{
+  "week": 7,
+  "report_date": "2026-05-26",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": {
+    "start": "2026-04-28",
+    "end": "2026-05-25"
+  },
+  "overall": {
+    "clicks": 5,
+    "impressions": 325,
+    "ctr": "1.53%",
+    "avg_position": 23.4,
+    "vs_week6": {
+      "clicks": "5 vs 4 (+1, +25%)",
+      "impressions": "325 vs 242 (+83, +34%)",
+      "ctr": "1.53% vs 1.65% (-0.12pp)",
+      "avg_position": "23.4 vs 20.8 (-2.6 — new low-position keywords expanding coverage)",
+      "note": "Impressions up 34% — biggest weekly gain so far. Core issue unchanged: Month 1 service pages still not live."
+    }
+  },
+  "keywords_tracked": 25,
+  "rising": [
+    {
+      "keyword": "car washing service in pune",
+      "prev": 121,
+      "curr": 111,
+      "change": 10,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "stable": [
+    {
+      "keyword": "carmica auto detail",
+      "prev": 1,
+      "curr": 1,
+      "change": 0,
+      "impressions": 13,
+      "clicks": 2,
+      "ctr": 15.38
+    },
+    {
+      "keyword": "auto body repairing shop in pune",
+      "prev": 37.3,
+      "curr": 37,
+      "change": 0.3,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto body shops pune",
+      "prev": 19,
+      "curr": 19.3,
+      "change": -0.3,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "prev": 17.3,
+      "curr": 17.3,
+      "change": 0.1,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "bike ppf pune",
+      "prev": 1,
+      "curr": 1,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car detailing studio",
+      "prev": 81,
+      "curr": 81,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car garage in kalyani nagar pune",
+      "prev": 43.5,
+      "curr": 47,
+      "change": -3.5,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car mechanic in wadgaon sheri pune",
+      "prev": 53.2,
+      "curr": 50.1,
+      "change": 3.1,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car painting pune",
+      "prev": 1,
+      "curr": 1,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf in pune",
+      "prev": 41,
+      "curr": 41,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in dhankawadi pune",
+      "prev": 35.3,
+      "curr": 35.4,
+      "change": -0.1,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "prev": 21,
+      "curr": 21,
+      "change": 0,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "prev": 8.1,
+      "curr": 9.9,
+      "change": -1.8,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in pune",
+      "prev": 49.6,
+      "curr": 49.6,
+      "change": 0,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in wagholi pune",
+      "prev": 36,
+      "curr": 36,
+      "change": 0,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover shop near me",
+      "prev": 19,
+      "curr": 19,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover spray",
+      "prev": 14,
+      "curr": 14,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover wax",
+      "prev": 16,
+      "curr": 16,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car wash kharadi",
+      "prev": 12,
+      "curr": 12,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car wash near me",
+      "prev": 9,
+      "curr": 9,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car washing center in vadgaon sheri pune",
+      "prev": 16,
+      "curr": 16,
+      "change": 0,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "falling": [
+    {
+      "keyword": "auto body shop in pune",
+      "prev": 16,
+      "curr": 26,
+      "change": -10,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car wash service in pune with phone number",
+      "prev": 106,
+      "curr": 111,
+      "change": -5,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "new_entries": [
+    {
+      "keyword": "car ppf installation service in laxmipura",
+      "curr": 21,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": "0.00"
+    }
+  ],
+  "dropped_from_top25": [
+    {
+      "keyword": "cara mica",
+      "prev_pos": 3
+    },
+    {
+      "keyword": "carmica",
+      "prev_pos": 5.3
+    }
+  ],
+  "not_ranking": [
+    "ceramic coating pune",
+    "graphene coating pune",
+    "paint correction pune",
+    "car detailing packages pune",
+    "ppf installation pune",
+    "ceramic coating kalyani nagar pune",
+    "ceramic coating kharadi pune",
+    "ppf koregaon park pune"
+  ],
+  "ctr_issues": [
+    {
+      "keyword": "auto body shops pune",
+      "position": 19.3,
+      "impressions": 6,
+      "ctr": 0,
+      "fix": "rewrite meta"
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "position": 17.3,
+      "impressions": 8,
+      "ctr": 0,
+      "fix": "rewrite meta"
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 9.9,
+      "impressions": 9,
+      "ctr": 0,
+      "fix": "rewrite meta"
+    },
+    {
+      "keyword": "car washing center in vadgaon sheri pune",
+      "position": 16,
+      "impressions": 8,
+      "ctr": 0,
+      "fix": "rewrite meta"
+    }
+  ],
+  "brand_alert": {
+    "keyword": "carmica",
+    "status": "ABSENT from top 25 — 2nd consecutive week",
+    "action": "Homepage meta rewrite triggered. Week 6 set this as the threshold.",
+    "note": "carmica auto detail still holds #1 at 13 impressions, 15.38% CTR."
+  },
+  "index_spot_check": [
+    {
+      "url": "https://carmica.in",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-05-23T22:42:34Z"
+    },
+    {
+      "url": "https://carmica.in/ceramic-coating-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "lastCrawl": "N/A"
+    },
+    {
+      "url": "https://carmica.in/graphene-coating-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "lastCrawl": "N/A"
+    },
+    {
+      "url": "https://carmica.in/ppf-paint-protection-film-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "lastCrawl": "N/A"
+    },
+    {
+      "url": "https://carmica.in/car-detailing-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": "N/A"
+    }
+  ],
+  "sitemap": {
+    "url": "https://carmica.in/sitemap.xml",
+    "errors": "0",
+    "warnings": "0"
+  },
+  "calendar_check": {
+    "month1_status": "4 service pages WRITTEN, NONE published. Ongoing since Week 3.",
+    "month2_week5_due": {
+      "title": "Ceramic Coating in Kalyani Nagar, Pune",
+      "keyword": "ceramic coating Kalyani Nagar Pune",
+      "status": "OVERDUE — was due Week 5, still not written"
+    },
+    "month2_week6_due": {
+      "title": "Car Detailing in Viman Nagar, Pune",
+      "keyword": "car detailing Viman Nagar Pune",
+      "status": "DUE THIS WEEK — not yet written"
+    }
+  },
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "PUBLISH Month 1 service pages — 4 pages written but not live for 4 weeks. Convert to JSON in public/content/, update manifest.json and sitemap.xml, deploy.",
+      "page": "public/content/ + public/sitemap.xml",
+      "skill_to_use": "content-writer (convert .md to JSON) + manual deploy",
+      "expected_impact": "Enables indexing of ceramic coating Pune, PPF Pune, paint correction Pune — the 3 money keywords.",
+      "effort": "2hrs"
+    },
+    {
+      "priority": 2,
+      "action": "Rewrite homepage meta — carmica brand keyword absent 2 consecutive weeks (Weeks 6+7). Week 6 set this as the trigger threshold.",
+      "page": "src/pages/Home.jsx SEOHead",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "Brand keyword recovery. carmica auto detail holds #1 so issue is title/description not matching brand-only query.",
+      "effort": "30min"
+    },
+    {
+      "priority": 3,
+      "action": "Write Ceramic Coating in Kalyani Nagar location page — 2 weeks overdue. 700 words, keyword: ceramic coating Kalyani Nagar Pune.",
+      "page": "output/content/ceramic-coating-kalyani-nagar-pune-location-page.md",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Studio location page — will rank fastest of all local pages due to proximity signals.",
+      "effort": "1.5hrs"
+    },
+    {
+      "priority": 4,
+      "action": "Write Car Detailing in Viman Nagar location page — due this week. 700 words, keyword: car detailing Viman Nagar Pune.",
+      "page": "output/content/car-detailing-viman-nagar-pune-location-page.md",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Second Month 2 local page. Adjacent to studio — high-value IT professional buyer segment.",
+      "effort": "1.5hrs"
+    },
+    {
+      "priority": 5,
+      "action": "Fix /areas/kharadi redirect — carry-over Weeks 3-6. pos 17.3, 8 impressions, 0 clicks. Run meta-generator after fix.",
+      "page": "App.jsx + vercel.json",
+      "skill_to_use": "seo-audit",
+      "expected_impact": "Kharadi PPF keyword at pos 8.1 with 7 impressions — first click acquisition opportunity once redirect resolved.",
+      "effort": "30min"
+    },
+    {
+      "priority": 6,
+      "action": "Rewrite /contact meta — 4th straight week at pos 4.2, 0% CTR. Broken snippet for brand searchers.",
+      "page": "src/pages/Contact.jsx SEOHead",
+      "skill_to_use": "meta-generator",
+      "expected_impact": "25 impressions near top 5 should yield 3-6 clicks/week with a compelling description.",
+      "effort": "30min"
+    }
+  ],
+  "next_check": "2026-06-02"
+}

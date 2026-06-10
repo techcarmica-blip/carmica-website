@@ -1,0 +1,192 @@
+{
+  "type": "landing",
+  "slug": "monsoon-paint-protection-pune",
+  "meta": {
+    "title": "Pre-Monsoon Paint Protection Pune — Carmica Studio",
+    "seoTitle": "Pre-Monsoon Ceramic Coating Pune — Book Before June | Carmica",
+    "description": "Protect your car's paint before Pune's monsoon hits. Carmica's pre-monsoon ceramic coating session includes machine polish, full coating, and glossmeter verification.",
+    "canonical": "/lp/monsoon-paint-protection-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Pre-Monsoon Season — Limited Slots",
+      "headline": "Protect Your Car Before Pune's Rains Hit",
+      "subheadline": "Acid rain, standing water contamination, and 90% humidity for three months — unprotected paint doesn't survive Pune's monsoon undamaged. One session at Carmica changes that.",
+      "ctaPrimary": {
+        "label": "Book Pre-Monsoon Session on WhatsApp",
+        "whatsappMessage": "Hi, I'd like to book a pre-monsoon paint protection session before June."
+      },
+      "ctaSecondary": {
+        "label": "What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["Glossmeter Verified", "1-Year Gloss Guarantee", "Pickup & Drop Included"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "What the Monsoon Does",
+      "heading": "Pune's Monsoon Is Harder on Paint Than You Think",
+      "paragraphs": [
+        "Rainwater in Pune's industrial corridor has a pH of 5.2–5.8 during active monsoon months — that is mildly acidic. Over repeated wet-dry cycles on bare paint, it etches into the clear coat. You won't see it happening. You'll notice it six months later when the paint looks dull and doesn't respond to polishing the way it used to.",
+        "Then there's road spray — rain picks up brake dust, iron particles, and tar from Pune's roads and deposits it onto lower panels. If your car isn't coated, that contamination bonds to the clear coat and requires abrasive decontamination to remove. Do it three monsoons in a row and you've thinned the clear coat significantly.",
+        "A ceramic coating applied before the monsoon creates a chemical barrier between the paint and everything the rain brings with it. The damage slides off instead of bonding."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What's Included",
+      "heading": "The Complete Pre-Monsoon Protection Session",
+      "items": [
+        {
+          "title": "Pre-Service Gloss Check",
+          "description": "We measure your paint's current GU score on multiple panels before we touch the car. You see the baseline number.",
+          "icon": "star"
+        },
+        {
+          "title": "Machine Polish",
+          "description": "Removes existing swirl marks, light water spots, and surface oxidation — so we're sealing clean paint, not damage.",
+          "icon": "zap"
+        },
+        {
+          "title": "Ceramic Coating",
+          "description": "Professional-grade SiO2 coating applied in a dust-controlled environment. Not a spray-on. Cured and bonded to the clear coat.",
+          "icon": "shield"
+        },
+        {
+          "title": "Post-Service Verification",
+          "description": "After curing, we re-read the gloss score. You leave with a documented before/after result and the 1-year guarantee.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How It Works",
+      "heading": "From Booking to Pickup — One Day",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Book on WhatsApp",
+          "body": "One message. We confirm a date, arrange pickup from your location in Pune, and tell you the expected ready time. No deposit required."
+        },
+        {
+          "number": "02",
+          "title": "We Pick Up Your Car",
+          "body": "Our team collects the car from your location and brings it to the New Kalyani Nagar studio. You do nothing."
+        },
+        {
+          "number": "03",
+          "title": "Polish, Coat, Cure",
+          "body": "Machine polish followed by ceramic coating application in a dust-controlled bay. Curing takes 4–6 hours. We send you photo updates during the session."
+        },
+        {
+          "number": "04",
+          "title": "Glossmeter Reading + Delivery",
+          "body": "We re-read the GU score, show you the before/after numbers, and drop the car back. You receive a written record of both readings."
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "What Pune Car Owners Say",
+      "items": [
+        {
+          "quote": "I got the pre-monsoon session done in May last year. Three months of Pune rain, and when I washed the car in October there were almost no water marks. My previous car without coating looked terrible after every monsoon.",
+          "name": "Vikram S.",
+          "car": "Mahindra XUV700",
+          "area": "Baner",
+          "beforeGU": 71,
+          "afterGU": 92
+        },
+        {
+          "quote": "The glossmeter reading was what convinced me. 68 before, 90 after — I could see the difference immediately in how the paint looked under studio lighting. The pickup and drop made the whole thing effortless.",
+          "name": "Ananya R.",
+          "car": "Honda City",
+          "area": "Kothrud",
+          "beforeGU": 68,
+          "afterGU": 90
+        },
+        {
+          "quote": "Had Carmica's Shield plan for the last year. The 6-month sessions are timed perfectly — one before monsoon, one after. My paint score has stayed above 87 GU all year. They send the reading on WhatsApp after every session.",
+          "name": "Suresh M.",
+          "car": "Toyota Innova Crysta",
+          "area": "Hadapsar",
+          "beforeGU": 73,
+          "afterGU": 91
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Annual Plans — Built Around the Monsoon Cycle",
+      "note": "Both plans include pre-monsoon coating as the first 6-month session. The second session falls in November — post-monsoon restoration.",
+      "plans": [
+        {
+          "name": "Shield",
+          "price": "₹14,999",
+          "priceNote": "+ GST / year",
+          "features": [
+            "24 ceramic shampoo wash visits (bi-monthly)",
+            "2 full coating + machine polish sessions (May & Nov)",
+            "Glossmeter reading at every major session",
+            "1-year gloss guarantee — 85 GU minimum",
+            "Complimentary pickup & drop for coating sessions"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Shield Elite",
+          "price": "₹20,000",
+          "priceNote": "+ GST / year",
+          "features": [
+            "24 ceramic shampoo wash visits (bi-monthly)",
+            "2 full coating + machine polish sessions (May & Nov)",
+            "2 interior sanitisation sessions using steam",
+            "Glass coating — all exterior glass surfaces",
+            "Headlight restoration + UV protection coating",
+            "Glossmeter reading at every major session",
+            "1-year gloss guarantee — 85 GU minimum",
+            "Complimentary pickup & drop for coating sessions",
+            "Priority scheduling — slot within 48 hours"
+          ],
+          "featured": true
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Questions About the Pre-Monsoon Session",
+      "items": [
+        {
+          "q": "What's the deadline to book before the monsoon?",
+          "a": "Pune's monsoon typically begins in the second week of June. We recommend booking in May to allow time for full coating cure before the first rain event. Slots in the last two weeks of May fill quickly — book early."
+        },
+        {
+          "q": "Does my car need to be washed before I bring it in?",
+          "a": "A basic rinse is helpful, but we do a thorough decontamination wash as part of the machine polish prep. You don't need to detail it before the session."
+        },
+        {
+          "q": "How long does the coating last through the monsoon?",
+          "a": "A professionally applied coating lasts 12–18 months with correct maintenance. Our annual plans are structured so the second 6-month session falls in November, restoring the coating immediately after the monsoon season."
+        },
+        {
+          "q": "Can I get just a one-time session without the annual plan?",
+          "a": "Yes. A single machine polish + ceramic coating session is available. However, the annual plan is more cost-effective and includes the full maintenance schedule — which significantly extends the life of the coating."
+        },
+        {
+          "q": "Is pickup and drop available for the pre-monsoon session?",
+          "a": "Yes — pickup and drop is included for all coating sessions across both plans. No extra charge within Pune."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Monsoon Slots Are Limited — Book Now",
+      "body": "We take 3–4 coating sessions per day to maintain quality. Pre-monsoon slots fill in late April and May. Lock in your date today.",
+      "buttonLabel": "Book Pre-Monsoon Session →",
+      "whatsappMessage": "Hi, I'd like to book a pre-monsoon ceramic coating session. What slots are available in May?"
+    }
+  ]
+}

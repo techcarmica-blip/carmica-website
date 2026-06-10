@@ -1,0 +1,206 @@
+{
+  "type": "landing",
+  "slug": "ppf-lohegaon-pune",
+  "meta": {
+    "title": "Paint Protection Film (PPF) in Lohegaon, Pune — Carmica Auto Detail",
+    "seoTitle": "PPF Installation in Lohegaon, Pune — Carmica",
+    "description": "PPF installation for Lohegaon car owners. Carmica's studio is 18 minutes away in New Kalyani Nagar. XPEL clear film for stone chips, highway debris, and airport traffic. Free pickup included.",
+    "canonical": "/lp/ppf-lohegaon-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Lohegaon, Pune",
+      "headline": "Paint Protection Film — Studio 18 Minutes from Lohegaon",
+      "subheadline": "The Nagar Highway and Lohegaon Road generate more stone chip damage than most Pune areas. XPEL PPF stops that damage before it reaches your paint. Free pickup from Lohegaon included.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Lohegaon and want to book a free gloss check and PPF consultation for my car."
+      },
+      "ctaSecondary": {
+        "label": "See Pricing & Coverage Options",
+        "href": "#pricing"
+      },
+      "trustBadges": ["18 Min from Lohegaon", "XPEL Certified Film", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Lohegaon Cars Take More Damage",
+      "heading": "Nagar Highway Stone Chips Are a Different Category of Risk",
+      "paragraphs": [
+        "Lohegaon runs directly alongside the Pune-Nagar Highway — one of Pune's heaviest truck and construction vehicle corridors. Airport support traffic, military vehicles, and logistics trucks generate constant road debris. Your bonnet, bumper, and A-pillars take impacts daily at speeds where stones hit with enough force to chip paint through to the primer.",
+        "At the same time, Lohegaon Road itself is periodically under expansion. Loose gravel, fresh tarmac, and construction dust are year-round problems. A standard ceramic coating protects against chemical damage, UV, and acid rain — but cannot absorb physical impact. That is what PPF does.",
+        "XPEL's self-healing TPU film takes the chip, absorbs the impact, and the surface repairs itself under sunlight. Install it on your bonnet, front bumper, and A-pillars — and the most vulnerable surfaces on your car are permanently protected against the kind of road that runs through Lohegaon."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What We Offer",
+      "heading": "PPF & Paint Protection for Lohegaon Cars",
+      "items": [
+        {
+          "title": "XPEL Clear PPF — Computer Cut",
+          "description": "Computer-cut templates for your specific car model. Film edges align precisely with panel edges — no exposed gaps, no lifting, no bubbling. Optically clear and invisible when installed correctly.",
+          "icon": "shield"
+        },
+        {
+          "title": "Self-Healing Film",
+          "description": "Minor surface scratches heal under ambient heat or sunlight. PPF maintains its clarity and protection without special treatment throughout its rated 10-year lifespan.",
+          "icon": "star"
+        },
+        {
+          "title": "Partial, Extended & Full Coverage",
+          "description": "Partial covers bonnet + bumper + A-pillars. Extended adds door edges, mirrors, and handle cups. Full body protects every exterior panel. We recommend extended partial for Nagar Highway drivers.",
+          "icon": "document"
+        },
+        {
+          "title": "PPF + Ceramic Combo",
+          "description": "Ceramic coating is applied over the PPF surface after installation. Physical protection from the film, chemical and UV protection from the coating — both in one studio session.",
+          "icon": "zap"
+        },
+        {
+          "title": "Free Pickup from Lohegaon",
+          "description": "Complimentary pickup and drop within Lohegaon for all PPF and coating sessions. We collect from your home or office, service the car at our studio, and return it to you.",
+          "icon": "clock"
+        },
+        {
+          "title": "Glossmeter Verification",
+          "description": "We take a glossmeter reading before and after every session. You receive the exact numbers — not just a visual impression of improvement.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Our Process",
+      "heading": "What Happens When You Book",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Free Gloss Check & PPF Consultation",
+          "body": "We inspect your paint — gloss units, chip damage, depth, and condition — then recommend the right coverage zone based on your driving patterns and the Nagar Highway exposure. You get an exact quote before anything starts."
+        },
+        {
+          "number": "02",
+          "title": "Decontamination & Preparation",
+          "body": "The car is washed with pH-neutral foam, iron contamination removed chemically, and a clay bar treatment completes surface decontamination. PPF adhesion is only as good as the surface under it — this step is not skipped."
+        },
+        {
+          "number": "03",
+          "title": "PPF Installation",
+          "body": "Computer-cut XPEL film installed panel by panel. Edges are tucked where possible for maximum protection. Film is inspected under controlled studio lighting before delivery."
+        },
+        {
+          "number": "04",
+          "title": "Ceramic Coat Over PPF + Verification",
+          "body": "Ceramic coating applied over the PPF surface and any uncoated panels. Glossmeter reading taken. Both readings documented. Car returned to you with the full report."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "PPF Pricing for Lohegaon",
+      "note": "Prices depend on car segment and coverage zones. All packages include decontamination prep, post-PPF ceramic coat, 1-year installation warranty, and glossmeter verification.",
+      "plans": [
+        {
+          "name": "Partial Impact Coverage",
+          "price": "₹18,000 – ₹24,000",
+          "priceNote": "bonnet, bumper, A-pillars",
+          "features": [
+            "XPEL clear PPF on front bonnet",
+            "Front bumper full coverage",
+            "Both A-pillars",
+            "Post-PPF ceramic coat",
+            "1-year installation warranty",
+            "Glossmeter before & after"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Extended Partial — Recommended",
+          "price": "₹28,000 – ₹38,000",
+          "priceNote": "bonnet + bumper + A-pillars + doors + mirrors",
+          "features": [
+            "All Partial zones included",
+            "Door edge guards (full length)",
+            "Door handle cup protection",
+            "Wing mirror coverage",
+            "Post-PPF ceramic coat",
+            "1-year warranty + free inspection at 12 months"
+          ],
+          "featured": true
+        },
+        {
+          "name": "Full Body PPF",
+          "price": "₹70,000 – ₹1,10,000",
+          "priceNote": "every exterior panel",
+          "features": [
+            "All exterior panels covered",
+            "Roof, doors, quarter panels",
+            "Rocker panels and lower bumpers",
+            "Post-PPF ceramic coat",
+            "10-year XPEL film rating",
+            "Ideal for ₹25 lakh+ cars or original paint preservation"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Lohegaon Customers",
+      "items": [
+        {
+          "quote": "Drive the Nagar Highway every day. My Thar's bonnet was chipped in the first year. Carmica did extended partial PPF and ceramic together. The bonnet has taken highway debris for 8 months since installation — not a single new chip through to the paint.",
+          "name": "Rohit P.",
+          "car": "Mahindra Thar",
+          "area": "Lohegaon",
+          "beforeGU": 62,
+          "afterGU": 89
+        },
+        {
+          "quote": "I was skeptical about spending ₹32,000 on film. But the free gloss check convinced me — my paint was already at 64 GU when it should be 90+. After correction, PPF, and ceramic, it came out at 93 GU. The pickup made it convenient — dropped my car keys at 8 AM and it was back by evening Day 2.",
+          "name": "Anisha D.",
+          "car": "Hyundai Creta",
+          "area": "Lohegaon, near Airport",
+          "beforeGU": 64,
+          "afterGU": 93
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How long does XPEL PPF last in Lohegaon's conditions?",
+          "a": "XPEL PPF is rated for 10 years. Lohegaon's climate — highway exposure, dust, and monsoon — is well within the operating range. The self-healing property remains active throughout the film's life. We see consistent results at 7–10 years with standard care (no brushed washes on the film surface)."
+        },
+        {
+          "q": "Is PPF visible on the car after installation?",
+          "a": "Optically clear PPF is invisible when installed correctly. The film has no colour, no sheen, and no texture change visible to the eye under normal light. Under very controlled bright light you can see the film edge — but on a road or in a car park, nobody will know it is there."
+        },
+        {
+          "q": "Can I combine PPF with ceramic coating at Carmica?",
+          "a": "Yes — and this is our standard approach. Ceramic coating is applied over the PPF surface at the end of the same session. The film provides physical impact protection. The ceramic provides chemical resistance, UV block, and long-lasting hydrophobic water repellency. Both are done together."
+        },
+        {
+          "q": "Do you pick up cars from Lohegaon for the PPF service?",
+          "a": "Yes. We offer complimentary pickup and drop for all PPF and coating sessions. WhatsApp us with your address in Lohegaon and your available timing — we arrange collection and return around your schedule."
+        },
+        {
+          "q": "Which PPF coverage level do you recommend for Nagar Highway drivers?",
+          "a": "Extended Partial. The bonnet, front bumper, and A-pillars are the minimum — but on the Nagar Highway, door edges and mirrors also take regular stone chip impact from overtaking and oncoming vehicles. Extended Partial covers all the high-risk zones without the cost of full body PPF."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free Gloss Check — Free Pickup from Lohegaon",
+      "body": "See your paint condition before committing to anything. Honest assessment, exact quote, no pressure. We collect your car from Lohegaon and return it protected.",
+      "buttonLabel": "Book Free Gloss Check →",
+      "whatsappMessage": "Hi, I'm in Lohegaon and want to book a free gloss check and PPF consultation for my car."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "src/pages/Home.jsx": {
+    "primary": "car detailing Pune",
+    "secondary": ["auto detailing studio Pune", "ceramic coating Pune", "car care Pune", "paint protection Pune"]
+  },
+  "src/pages/Plans.jsx": {
+    "primary": "car detailing plan Pune",
+    "secondary": ["annual car care plan Pune", "ceramic coating subscription Pune", "car maintenance plan Pune"]
+  },
+  "src/pages/HowItWorks.jsx": {
+    "primary": "car detailing process Pune",
+    "secondary": ["glossmeter verification Pune", "how ceramic coating works", "car care process Pune"]
+  },
+  "src/pages/Studio.jsx": {
+    "primary": "car detailing studio Pune",
+    "secondary": ["Kalyani Nagar car detailing studio", "professional car care studio Pune", "detailing studio New Kalyani Nagar"]
+  },
+  "src/pages/FAQ.jsx": {
+    "primary": "car detailing FAQ Pune",
+    "secondary": ["ceramic coating questions Pune", "car care FAQ Pune", "detailing service questions Pune"]
+  },
+  "src/pages/Contact.jsx": {
+    "primary": "contact car detailing Pune",
+    "secondary": ["book car detailing Pune", "Carmica Auto Detail contact", "car detailing appointment Pune"]
+  },
+  "src/pages/services/CeramicCoating.jsx": {
+    "primary": "ceramic coating Pune",
+    "secondary": ["SiO2 ceramic coating Pune", "best ceramic coating Pune", "ceramic coating price Pune", "nano ceramic coating Pune"]
+  },
+  "src/pages/services/CarDetailing.jsx": {
+    "primary": "car detailing Pune",
+    "secondary": ["professional car detailing Pune", "car detailing near me Pune", "auto detailing Pune"]
+  },
+  "src/pages/services/CarWashTopUp.jsx": {
+    "primary": "car wash Pune",
+    "secondary": ["foam wash car Pune", "ceramic car wash Pune", "car wash top up Pune"]
+  },
+  "src/pages/services/PaintProtection.jsx": {
+    "primary": "paint protection film Pune",
+    "secondary": ["PPF Pune", "paint protection Pune", "car paint protection Pune", "STEK PPF Pune"]
+  },
+  "src/pages/landing/SignatureLanding.jsx": {
+    "primary": "car detailing package Pune",
+    "secondary": ["ceramic coating package Pune", "car care plan Pune", "professional detailing Pune"]
+  },
+  "src/pages/landing/SignatureBlackLanding.jsx": {
+    "primary": "graphene coating Pune",
+    "secondary": ["graphene car coating Pune", "premium car detailing Pune", "black car detailing Pune"]
+  },
+  "src/pages/landing/CeramicCoatingPuneLanding.jsx": {
+    "primary": "ceramic coating Pune price",
+    "secondary": ["ceramic coating near me Pune", "ceramic coating cost Pune", "book ceramic coating Pune"]
+  },
+  "src/seo/services/CeramicCoatingPune.jsx": {
+    "primary": "ceramic coating Pune",
+    "secondary": ["professional ceramic coating Pune", "ceramic coating price Pune 2025", "car ceramic coating Pune"]
+  },
+  "src/seo/services/GrapheneCoatingPune.jsx": {
+    "primary": "graphene coating Pune",
+    "secondary": ["graphene ceramic coating Pune", "best graphene coating Pune", "graphene car coating price Pune"]
+  },
+  "src/seo/services/PpfPaintProtectionFilmPune.jsx": {
+    "primary": "PPF paint protection film Pune",
+    "secondary": ["paint protection film Pune price", "STEK PPF Pune", "clear bra Pune", "car PPF Pune"]
+  },
+  "src/seo/services/PaintCorrectionPune.jsx": {
+    "primary": "paint correction Pune",
+    "secondary": ["swirl mark removal Pune", "car paint correction price Pune", "machine polish Pune"]
+  },
+  "src/seo/services/DeepInteriorCarCleaningPune.jsx": {
+    "primary": "interior car cleaning Pune",
+    "secondary": ["deep car interior cleaning Pune", "car interior detailing Pune", "seat shampoo Pune"]
+  },
+  "src/seo/models/HyundaiCretaCeramicCoatingPune.jsx": {
+    "primary": "Hyundai Creta ceramic coating Pune",
+    "secondary": ["Creta detailing Pune", "Hyundai Creta paint protection Pune", "Creta coating price Pune"]
+  },
+  "src/seo/models/BmwDetailingPune.jsx": {
+    "primary": "BMW detailing Pune",
+    "secondary": ["BMW ceramic coating Pune", "BMW paint correction Pune", "BMW car care Pune"]
+  },
+  "src/seo/models/MercedesBenzDetailingPune.jsx": {
+    "primary": "Mercedes Benz detailing Pune",
+    "secondary": ["Mercedes ceramic coating Pune", "Mercedes car care Pune", "GLC detailing Pune"]
+  },
+  "src/seo/models/RangeRoverDetailingPune.jsx": {
+    "primary": "Range Rover detailing Pune",
+    "secondary": ["Range Rover PPF Pune", "luxury SUV detailing Pune", "Range Rover paint protection Pune"]
+  },
+  "src/seo/areas/CarDetailingKharadiPune.jsx": {
+    "primary": "car detailing Kharadi Pune",
+    "secondary": ["ceramic coating Kharadi", "car wash Kharadi Pune", "detailing near EON IT Park Pune"]
+  },
+  "src/seo/areas/CeramicCoatingVimanNagarPune.jsx": {
+    "primary": "ceramic coating Viman Nagar Pune",
+    "secondary": ["car detailing Viman Nagar", "paint protection Viman Nagar Pune", "ceramic coating near airport Pune"]
+  },
+  "src/seo/areas/CarDetailingKoregaonParkPune.jsx": {
+    "primary": "car detailing Koregaon Park Pune",
+    "secondary": ["ceramic coating Koregaon Park", "luxury car detailing Koregaon Park", "car care Koregaon Park Pune"]
+  },
+  "src/seo/education/WhatIsCeramicCoatingIndia.jsx": {
+    "primary": "what is ceramic coating",
+    "secondary": ["ceramic coating benefits India", "how ceramic coating works", "ceramic coating explained India"]
+  },
+  "src/seo/education/CeramicCoatingCostPune2025.jsx": {
+    "primary": "ceramic coating cost Pune 2025",
+    "secondary": ["ceramic coating price Pune", "how much ceramic coating Pune", "ceramic coating charges Pune"]
+  },
+  "src/seo/education/IsCeramicCoatingWorthItIndia.jsx": {
+    "primary": "is ceramic coating worth it India",
+    "secondary": ["ceramic coating benefits India", "ceramic coating ROI India", "should I get ceramic coating India"]
+  },
+  "src/seo/brands/StekDynoshieldPpfPune.jsx": {
+    "primary": "STEK DYNOshield PPF Pune",
+    "secondary": ["STEK PPF India", "best PPF film Pune", "STEK paint protection film Pune"]
+  },
+  "src/seo/brands/BestCeramicCoatingBrandsIndia.jsx": {
+    "primary": "best ceramic coating brands India",
+    "secondary": ["CarPro CQUARTZ India", "Gyeon ceramic coating India", "top ceramic coating brands India"]
+  },
+
+  "src/seo/models/MahindraXuv700CeramicCoatingPune.jsx": {
+    "primary": "Mahindra XUV700 ceramic coating Pune",
+    "secondary": ["XUV700 detailing Pune", "XUV700 paint protection Pune", "Mahindra XUV700 graphene coating Pune", "XUV700 coating price Pune"]
+  },
+
+  "src/seo/models/ToyotaFortunerDetailingPune.jsx": {
+    "primary": "Toyota Fortuner detailing Pune",
+    "secondary": ["Fortuner ceramic coating Pune", "Fortuner PPF Pune", "Toyota Fortuner paint protection Pune", "Fortuner graphene coating Pune"]
+  },
+
+  "src/seo/education/CeramicCoatingVsPpfIndia.jsx": {
+    "primary": "ceramic coating vs PPF India",
+    "secondary": ["should I get ceramic coating or PPF India", "PPF vs ceramic coating cost India", "ceramic vs paint protection film India", "which is better PPF or ceramic coating"]
+  },
+
+  "src/seo/areas/CarDetailingHadapsarPune.jsx": {
+    "primary": "car detailing Hadapsar Pune",
+    "secondary": ["ceramic coating Hadapsar", "car wash Hadapsar Pune", "paint protection Hadapsar", "detailing near Magarpatta Pune"]
+  },
+
+  "src/seo/services/NewCarProtectionPackagePune.jsx": {
+    "primary": "new car protection package Pune",
+    "secondary": ["new car ceramic coating Pune", "new car detailing Pune", "protect new car paint Pune", "new car PPF Pune", "new car coating package Pune"]
+  }
+}

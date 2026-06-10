@@ -1,0 +1,29 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.carmica.in" }], "destination": "https://carmica.in/:path*", "permanent": true },
+    { "source": "/ceramic-coating-in-pune-worth-it", "destination": "/articles/ceramic-coating-pune", "permanent": true },
+    { "source": "/ceramic-coating-in-pune-worth-it/", "destination": "/articles/ceramic-coating-pune", "permanent": true },
+    { "source": "/car-detailing-pune", "destination": "/services/car-detailing-pune", "permanent": true },
+    { "source": "/car-detailing-pune/", "destination": "/services/car-detailing-pune", "permanent": true },
+    { "source": "/ceramic-coating", "destination": "/articles/ceramic-coating-pune", "permanent": true },
+    { "source": "/ceramic-coating/", "destination": "/articles/ceramic-coating-pune", "permanent": true },
+    { "source": "/ceramic-coating-bikes", "destination": "/ceramic-coating-bikes-pune", "permanent": true },
+    { "source": "/ceramic-coating-bikes/", "destination": "/ceramic-coating-bikes-pune", "permanent": true },
+    { "source": "/services/ceramic-coating-pune", "destination": "/ceramic-coating-pune", "permanent": true },
+    { "source": "/services/ceramic-coating-pune/", "destination": "/ceramic-coating-pune", "permanent": true },
+    { "source": "/graphene-coating", "destination": "/articles/ceramic-coating-pune", "permanent": true },
+    { "source": "/graphene-coating/", "destination": "/articles/ceramic-coating-pune", "permanent": true },
+    { "source": "/category/carmica", "destination": "/", "permanent": true },
+    { "source": "/category/carmica/", "destination": "/", "permanent": true },
+    { "source": "/billionaire-gloss", "destination": "/", "permanent": true },
+    { "source": "/billionaire-gloss/", "destination": "/", "permanent": true },
+    { "source": "/car-washing-center-in-pune", "destination": "/areas/vadgaon-sheri", "permanent": true },
+    { "source": "/car-washing-center-in-pune/", "destination": "/areas/vadgaon-sheri", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "nodeVersion": "22"
+}

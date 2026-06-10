@@ -1,0 +1,191 @@
+{
+  "type": "landing",
+  "slug": "ceramic-coating-wagholi-pune",
+  "meta": {
+    "title": "Ceramic Coating in Wagholi, Pune — Carmica Auto Detail",
+    "seoTitle": "Ceramic Coating in Wagholi, Pune — Carmica",
+    "description": "Ceramic coating for Wagholi car owners. Carmica's studio is 15 minutes from Wagholi. SiO2 & graphene coating with glossmeter-verified results and free pickup.",
+    "canonical": "/lp/ceramic-coating-wagholi-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Wagholi, Pune",
+      "headline": "Ceramic Coating for Your Car — Studio 15 Minutes from Wagholi",
+      "subheadline": "Wagholi's industrial dust, construction traffic, and Pune's hard water are breaking down your paint. Ceramic coating stops this — and our studio is 15 minutes away with free pickup included.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Wagholi and want to book a free gloss check for ceramic coating."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["15 Min from Wagholi", "Glossmeter-Verified Results", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Wagholi Cars Need Ceramic Coating",
+      "heading": "Your Paint Is Under Attack from Wagholi's Industrial Environment",
+      "paragraphs": [
+        "Wagholi's location on Nagar Road means constant exposure to industrial dust from the surrounding factories and logistics hubs, heavy construction traffic, and debris from ongoing infrastructure work. Your car's clear coat takes damage from all three — dust particles embed themselves, stone chips fly from truck traffic, and construction grit is abrasive enough to scratch on every wash.",
+        "Add Pune's hard water mineral deposits and the typical society washer's single-bucket routine, and your paint accumulates fine scratches — invisible swirls that catch the light on sunny days. On a dark or metallic car, these are clearly visible damage that only polishing can fix. But ceramic coating stops the next round of damage before it starts.",
+        "Ceramic coating creates a hard, hydrophobic barrier on your clear coat that water beads off, contaminants cannot bond to, and regular washing damage cannot penetrate as easily. We measure the result with a calibrated glossmeter before and after every job — so you have the numbers, not just a promise."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What Ceramic Coating Does",
+      "heading": "What You Get After Ceramic Coating at Carmica",
+      "items": [
+        {
+          "title": "Industrial Dust Protection",
+          "description": "Wagholi's factory dust embeds itself into unprotected paint. Ceramic coating's hydrophobic surface causes particles to slide off during washing instead of being dragged across your clear coat.",
+          "icon": "shield"
+        },
+        {
+          "title": "Stone Chip Resistance",
+          "description": "Heavy traffic on Nagar Road means stone chips are inevitable. Ceramic coating hardens your clear coat surface, reducing the damage radius of each chip impact.",
+          "icon": "star"
+        },
+        {
+          "title": "Hard Water Protection",
+          "description": "Ceramic coating's water-beading effect prevents Pune's mineral-heavy water from etching into your paint. Monsoon water rolls off instead of marking your paint.",
+          "icon": "zap"
+        },
+        {
+          "title": "Glossmeter Verification",
+          "description": "We measure gloss units before and after every job and document both readings. You receive your proof at delivery — not a promise.",
+          "icon": "document"
+        },
+        {
+          "title": "Free Pickup & Drop",
+          "description": "Complimentary pickup and drop within Wagholi for all coating sessions. No need to take time away from work.",
+          "icon": "clock"
+        },
+        {
+          "title": "Studio 15 Minutes Away",
+          "description": "Our studio is in New Kalyani Nagar — 15 minutes via Nagar Road from Wagholi. Walk-ins welcome for gloss checks during studio hours.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Our Process",
+      "heading": "What Happens at the Studio",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Free Gloss Check",
+          "body": "We measure your paint's current gloss units with a calibrated glossmeter and assess the surface condition — including swirl marks, water spots, industrial dust staining, and paint depth. You get an honest recommendation, not an automatic upsell."
+        },
+        {
+          "number": "02",
+          "title": "Decontamination & Correction",
+          "body": "pH-neutral foam wash, clay bar decontamination to remove industrial particles, and machine paint correction if your paint has swirl marks or fine scratches from traffic. Ceramic coating must go on a clean, corrected surface to bond properly and last its full lifespan."
+        },
+        {
+          "number": "03",
+          "title": "Ceramic or Graphene Coating Application",
+          "body": "SiO2 ceramic or graphene-infused nano ceramic applied panel by panel in our controlled studio environment. One or two layers depending on your package. Cure time is respected — no rushing the job."
+        },
+        {
+          "number": "04",
+          "title": "Glossmeter Verification & Handoff",
+          "body": "Post-coating glossmeter reading taken on all main panels. Both readings documented and shared with you. We walk you through the maintenance routine at delivery so the coating performs as expected."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Ceramic Coating Prices for Wagholi",
+      "note": "Prices depend on car size and paint condition. All packages include pre-coating assessment and post-coating glossmeter verification.",
+      "plans": [
+        {
+          "name": "Ceramic Coating",
+          "price": "₹12,000 – ₹16,000",
+          "priceNote": "+ paint correction if needed",
+          "features": [
+            "SiO2 / 9H nano ceramic",
+            "2–3 year protection",
+            "Decontamination prep included",
+            "Glossmeter before & after",
+            "Free post-wash top-up (30 days)"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Graphene Coating",
+          "price": "₹18,000 – ₹25,000",
+          "priceNote": "+ paint correction if needed",
+          "features": [
+            "Graphene-infused nano ceramic",
+            "5–7 year protection",
+            "Better heat resistance (Pune summers)",
+            "Better industrial dust repellency",
+            "Decontamination + correction prep",
+            "Glossmeter before & after"
+          ],
+          "featured": true
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Wagholi Customers",
+      "items": [
+        {
+          "quote": "My Fortuner operates on the Nagar Road logistics runs. Carmica's graphene coating has kept the paint from deteriorating despite constant exposure to dust and highway chips. The glossmeter numbers showed it — jumped from 68 to 91 GU.",
+          "name": "Vikram M.",
+          "car": "Toyota Fortuner",
+          "area": "Wagholi",
+          "beforeGU": 68,
+          "afterGU": 91
+        },
+        {
+          "quote": "Living in Wagholi, your car gets dirty fast from factory dust. After ceramic coating, the dust doesn't stick anymore. Washing is so much easier and the paint looks sharper.",
+          "name": "Priya S.",
+          "car": "Hyundai Creta",
+          "area": "Wagholi, Pune",
+          "beforeGU": 62,
+          "afterGU": 88
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How long does a ceramic coating session take for a Wagholi pickup?",
+          "a": "A ceramic coating session typically takes 1–2 days including prep, application, and initial cure time. Graphene coating with paint correction takes 2 full days. We provide a specific timeline at the free gloss check, and arrange pickup and delivery around your schedule."
+        },
+        {
+          "q": "Do you pick up cars from Wagholi?",
+          "a": "Yes. We offer complimentary pickup and drop within Wagholi and nearby areas for all main coating and correction sessions. WhatsApp us with your address and we will arrange a time."
+        },
+        {
+          "q": "How often should I wash my car after ceramic coating in Wagholi's dusty environment?",
+          "a": "Even with ceramic coating, we recommend weekly washes in Wagholi due to the industrial dust exposure. The coating makes dust removal easier and non-damaging — it won't scratch or stick to coated paint like it does to unprotected paint."
+        },
+        {
+          "q": "Will ceramic coating prevent stone chips from highway driving?",
+          "a": "Ceramic coating hardens your clear coat and can reduce the severity of stone chip damage, but it cannot prevent it entirely. For complete protection against stone chips on the impact zones (bonnet, bumper, A-pillars), consider adding PPF (paint protection film) to those areas alongside your ceramic coating."
+        },
+        {
+          "q": "Should I get graphene or ceramic for Wagholi's environment?",
+          "a": "For Wagholi's high dust and industrial environment, graphene coating is our recommendation. It lasts 5–7 years versus 2–3 for ceramic, handles heat better, and maintains hydrophobic properties longer under constant dust exposure. For logistics or fleet use, graphene is the better investment."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free Gloss Check — Free Pickup from Wagholi",
+      "body": "No commitment required. We measure your paint, show you the gloss reading, and give you an honest recommendation. Free pickup from Wagholi included.",
+      "buttonLabel": "Book Free Gloss Check →",
+      "whatsappMessage": "Hi, I'm in Wagholi and want to book a free gloss check for ceramic coating."
+    }
+  ]
+}

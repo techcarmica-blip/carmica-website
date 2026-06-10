@@ -1,0 +1,150 @@
+{
+  "type": "landing",
+  "slug": "free-gloss-check",
+  "meta": {
+    "title": "Book a Free Gloss Check — Carmica Studio, Pune",
+    "seoTitle": "Free Glossmeter Reading for Your Car — Carmica, New Kalyani Nagar Pune",
+    "description": "Book a free 10-minute glossmeter reading at Carmica Studio, Pune. Know your paint's exact condition — before you spend a rupee on any service.",
+    "canonical": "/lp/free-gloss-check",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "No Cost. No Commitment.",
+      "headline": "Know Exactly What Your Car Paint Score Is",
+      "subheadline": "A 10-minute glossmeter reading at our New Kalyani Nagar studio — free, with zero obligation to book any service.",
+      "ctaPrimary": {
+        "label": "Book Free Gloss Check on WhatsApp",
+        "whatsappMessage": "Hi, I'd like to book a free gloss check for my car."
+      },
+      "ctaSecondary": {
+        "label": "See What a Gloss Check Includes",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["Glossmeter Certified", "10 Minutes", "Zero Obligation"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Most Car Owners Don't Know",
+      "heading": "You Cannot Tell Paint Condition by Looking at It",
+      "paragraphs": [
+        "Your car might look clean and shiny to you — but paint that reads 65 GU on a glossmeter is already degraded. The reflective quality that protects against UV, heat, and oxidation has broken down. Washing it will not bring that back.",
+        "Most car owners only find out their paint is compromised when they see visible dullness, swirl marks, or early oxidation — at which point the damage requires a machine polish and full decontamination session to reverse.",
+        "A glossmeter gives you the number. An objective, documented reading. Not a sales pitch — a measurement."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What You Get",
+      "heading": "Your Free Gloss Check Includes",
+      "items": [
+        {
+          "title": "Glossmeter Reading",
+          "description": "We measure your car's paint on a 0–100 GU scale using a calibrated glossmeter device. Multiple panels measured.",
+          "icon": "star"
+        },
+        {
+          "title": "Condition Report",
+          "description": "We tell you exactly where your paint stands — what is working, what is degraded, and what caused it.",
+          "icon": "shield"
+        },
+        {
+          "title": "Honest Recommendation",
+          "description": "If your car only needs a wash maintenance plan, we will tell you that. No upsell if your paint does not need it.",
+          "icon": "check"
+        },
+        {
+          "title": "Written Score Card",
+          "description": "You leave with your car's exact GU score documented. Useful if you are selling, buying, or planning care.",
+          "icon": "document"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "How It Works",
+      "heading": "Three Steps From Now to Number",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Send Us a WhatsApp",
+          "body": "One message to confirm a 10-minute slot at our New Kalyani Nagar studio. No forms, no deposits, no back-and-forth."
+        },
+        {
+          "number": "02",
+          "title": "Bring Your Car In",
+          "body": "We perform a multi-panel glossmeter reading. You watch the numbers as we measure. The reading takes 10 minutes."
+        },
+        {
+          "number": "03",
+          "title": "Leave With Your Score",
+          "body": "We share the full condition report. If you choose to proceed with a service, we apply the reading as credit toward the booking."
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "What Pune Car Owners Say After Their Gloss Check",
+      "items": [
+        {
+          "quote": "I had no idea my Fortuner was reading 68 GU. It looked fine to me. After the Carmica session it came up to 91 and the difference in how the light reflects is immediately visible.",
+          "name": "Rahul M.",
+          "car": "Toyota Fortuner",
+          "area": "Koregaon Park",
+          "beforeGU": 68,
+          "afterGU": 91
+        },
+        {
+          "quote": "The free check was genuinely free. No pressure, no pitch while we were there. They showed me the reading, explained what it meant, and let me decide.",
+          "name": "Priya K.",
+          "car": "Hyundai Creta",
+          "area": "Viman Nagar",
+          "beforeGU": null,
+          "afterGU": null
+        },
+        {
+          "quote": "My BMW had been detailed elsewhere six months ago. Carmica measured it at 72 GU. That told me everything I needed to know about where that money had gone.",
+          "name": "Aditya N.",
+          "car": "BMW 3 Series",
+          "area": "Kalyani Nagar",
+          "beforeGU": 72,
+          "afterGU": 93
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Questions About the Free Gloss Check",
+      "items": [
+        {
+          "q": "Is the gloss check genuinely free?",
+          "a": "Yes. No booking fee, no minimum purchase, no credit card required. We do it because a documented reading is the best way to show you what Carmica actually does — and what your paint actually needs."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "The reading itself takes 10 minutes. We measure 4–6 panels and walk you through the results on the spot. Plan for 20 minutes total including the condition discussion."
+        },
+        {
+          "q": "Do I need to clean my car before coming in?",
+          "a": "Yes — a light wash helps get an accurate baseline reading. Heavy dust on the surface can affect the measurement. A quick rinse is sufficient, not a full detail."
+        },
+        {
+          "q": "What if my car scores well and doesn't need a service?",
+          "a": "We will tell you that directly, and suggest only what the maintenance schedule requires. We would rather earn your trust with an honest assessment than book a service your car does not need."
+        },
+        {
+          "q": "Where is the studio located?",
+          "a": "New Kalyani Nagar, Pune. Exact address is sent over WhatsApp when you confirm your slot."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book Your Free Gloss Reading Today",
+      "body": "Slots are limited to 4 per day to keep the readings unhurried. Book now — it costs nothing to know.",
+      "buttonLabel": "Book Free Gloss Check on WhatsApp →",
+      "whatsappMessage": "Hi, I'd like to book a free gloss check for my car. When is the next available slot?"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "type": "landing",
+  "slug": "ppf-koregaon-park-pune",
+  "meta": {
+    "title": "PPF in Koregaon Park, Pune — Paint Protection Film | Carmica Auto Detail",
+    "seoTitle": "PPF in Koregaon Park, Pune — Paint Protection Film | Carmica",
+    "description": "Paint Protection Film installation in Koregaon Park, Pune. Carmica's studio is 7 minutes from Koregaon Park. PPF for stone chips, scratch protection, and long-term paint value.",
+    "canonical": "/lp/ppf-koregaon-park-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Koregaon Park, Pune",
+      "headline": "Paint Protection Film for Your Car — Studio 7 Minutes from Koregaon Park",
+      "subheadline": "North Main Road stone chips, basement parking scrapes, and high-speed Nagar Road access are quietly damaging your paint. PPF stops this before it reaches the clear coat — and our studio is 7 minutes away with free pickup included.",
+      "ctaPrimary": {
+        "label": "Book a Free PPF Consultation",
+        "whatsappMessage": "Hi, I'm in Koregaon Park and want to book a free PPF consultation for my car."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["7 Min from Koregaon Park", "Computer-Cut PPF Templates", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Koregaon Park Cars Need PPF",
+      "heading": "Your Paint Is Being Damaged on Routes You Drive Every Day",
+      "paragraphs": [
+        "Koregaon Park sits between two of Pune's busiest stone chip corridors — the North Main Road and FC Road approach from one side, the Bund Garden bridge and Nagar Road access from the other. At city speeds, construction trucks, two-wheelers, and highway traffic throw debris that your bonnet and front bumper absorb every single day. These are physical impacts — ceramic coating will not stop them.",
+        "Society basement parking in Koregaon Park's older residential buildings adds another layer of risk. Tight turning radius, low light, and proximity to other vehicles means door edges and rear quarter panels take scrapes routinely. Left unprotected, these are repaint jobs. With PPF, the film absorbs the contact and your paint underneath stays original.",
+        "Original, unrepainted paint is worth real money at resale. Cars in Koregaon Park tend to hold higher market values and see more active secondhand transactions. PPF is not just protection — it is a documented investment in what your car is worth when you sell it."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What PPF Does",
+      "heading": "What You Get After PPF Installation at Carmica",
+      "items": [
+        {
+          "title": "Stone Chip Protection",
+          "description": "TPU film absorbs the energy of stone chips and road debris before it reaches your clear coat. The impact zones — bonnet, bumper, fenders — stay damage-free through years of Pune highway and city driving.",
+          "icon": "shield"
+        },
+        {
+          "title": "Self-Healing Surface",
+          "description": "Premium PPF's top coat heals light surface marks using ambient heat. Minor contact and fine scratches disappear on their own — particularly effective in Pune's high-temperature climate.",
+          "icon": "star"
+        },
+        {
+          "title": "Original Paint Preserved",
+          "description": "PPF keeps your factory paint original and unrepainted. At resale, original paint in all panels commands a measurable premium over cars with respray history.",
+          "icon": "check"
+        },
+        {
+          "title": "Optically Clear — No Visible Film",
+          "description": "High-quality clear PPF is invisible on the car. No gloss change, no edge shadowing, no film line. Your car looks exactly as it did before — just permanently protected underneath.",
+          "icon": "zap"
+        },
+        {
+          "title": "Computer-Cut Templates",
+          "description": "We use pre-cut patterns for your specific car model — no hand-cutting on your panels. Precise fit at every edge, zero risk to your paint during installation.",
+          "icon": "document"
+        },
+        {
+          "title": "Free Pickup from Koregaon Park",
+          "description": "Complimentary pickup and drop within Koregaon Park for all PPF sessions. Drop it with us in the morning, collect it the next evening.",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Our Process",
+      "heading": "What Happens at the Studio",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Free Surface Inspection & Quote",
+          "body": "We assess your paint's current condition — existing chips, scratches, swirl marks — and discuss your driving pattern and usage. You get an exact scope recommendation and a fixed quote before any work begins. No surprises."
+        },
+        {
+          "number": "02",
+          "title": "Decontamination & Correction",
+          "body": "Clay bar decontamination and paint correction if your surface has existing defects. PPF locks the surface as-is — so we make sure it is in the best condition before the film goes on. No rushing this step."
+        },
+        {
+          "number": "03",
+          "title": "Computer-Cut Installation",
+          "body": "Pre-cut templates for your car model applied in our dust-controlled studio environment. Edges tucked and sealed at door jambs and panel seams. No hand-cutting over your paint — ever."
+        },
+        {
+          "number": "04",
+          "title": "Quality Check & Walkthrough",
+          "body": "Every panel inspected in direct light before handover. We walk you through what to expect in the first 24 hours — initial haze clears as the film settles — and what the maintenance routine looks like long-term."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "PPF Prices for Koregaon Park Cars",
+      "note": "Prices depend on film grade (TPU entry vs premium self-healing), coverage scope, and car size. All packages include surface inspection and a fixed quote before installation begins.",
+      "plans": [
+        {
+          "name": "Partial PPF — Impact Zones",
+          "price": "₹18,000 – ₹28,000",
+          "priceNote": "bonnet, front bumper, fenders",
+          "features": [
+            "Covers 80% of stone chip risk",
+            "Computer-cut templates",
+            "Edge tuck and seal",
+            "Self-healing TPU film",
+            "1-day installation"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Partial PPF — Extended Coverage",
+          "price": "₹25,000 – ₹38,000",
+          "priceNote": "impact zones + door edges + A-pillars",
+          "features": [
+            "Full front + side entry protection",
+            "Covers basement parking scrapes",
+            "Computer-cut templates",
+            "Premium self-healing film",
+            "1–2 day installation"
+          ],
+          "featured": true
+        },
+        {
+          "name": "Full Body PPF",
+          "price": "₹55,000 – ₹90,000",
+          "priceNote": "complete panel coverage",
+          "features": [
+            "Every external panel protected",
+            "Maximum resale value retention",
+            "Premium self-healing film",
+            "2–3 day installation",
+            "Best for high-value vehicles"
+          ],
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Koregaon Park Customers",
+      "items": [
+        {
+          "quote": "My Fortuner was getting stone chips from the Nagar Road route constantly. Carmica did a partial PPF — bonnet, bumpers, and fenders. Six months later, not a single new chip. The film itself is invisible. I wish I had done it earlier.",
+          "name": "Vikram S.",
+          "car": "Toyota Fortuner",
+          "area": "Koregaon Park, Road 6"
+        },
+        {
+          "quote": "Got a full-body PPF on my XUV700 before the monsoon. The stone chips and mud contamination that usually came back with every highway drive just stopped. At 9 months the paint still looks showroom-condition. Worth every rupee.",
+          "name": "Ananya M.",
+          "car": "Mahindra XUV700",
+          "area": "Koregaon Park, North Main Road"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How long does PPF last in Pune's climate?",
+          "a": "Quality TPU PPF lasts 7–10 years in Pune conditions. The UV load and heat are high but modern films are UV-stabilised and rated for Indian climates. Self-healing films actually work faster in Pune's heat — ambient temperature helps the top coat heal light marks more quickly."
+        },
+        {
+          "q": "Does PPF change how the car looks?",
+          "a": "No. High-quality clear PPF is optically invisible after installation and full cure. There is no gloss change, no visible edge line, and no film shadow in normal light. Your car looks exactly as it did before — the protection is underneath. Matte PPF is available if you want a satin finish instead."
+        },
+        {
+          "q": "Can I combine PPF with ceramic coating?",
+          "a": "Yes — and for Koregaon Park cars that see both highway and city use, we recommend it. PPF handles stone chip impact on the high-risk zones; ceramic coating goes over the top for chemical protection, water beading, and easier washing. The two layers work differently and are fully compatible."
+        },
+        {
+          "q": "Do you do partial PPF or only full-body wraps?",
+          "a": "Both. Most clients start with a partial kit — bonnet, front bumper, fenders, and A-pillars — which covers around 80% of the impact risk for roughly 30–40% of the full-body cost. We recommend scope based on your specific car, driving routes, and budget. You will get an exact recommendation at the free consultation."
+        },
+        {
+          "q": "How long does PPF installation take?",
+          "a": "Partial kits take 1 full day. Full-body wraps take 2–3 days depending on car size. The film needs 24 hours of ambient cure time after installation before the first wash, which we factor into the schedule. We arrange pickup and drop around your availability."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free PPF Consultation — Free Pickup from Koregaon Park",
+      "body": "No commitment required. We inspect your paint, assess your driving risk zones, and give you a fixed quote. Free pickup from Koregaon Park included for all PPF sessions.",
+      "buttonLabel": "Book Free Consultation →",
+      "whatsappMessage": "Hi, I'm in Koregaon Park and want to book a free PPF consultation for my car."
+    }
+  ]
+}

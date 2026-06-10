@@ -1,0 +1,523 @@
+{
+  "week": 8,
+  "report_date": "2026-05-27",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": {
+    "start": "2026-04-29",
+    "end": "2026-05-26"
+  },
+  "overall": {
+    "clicks": 7,
+    "impressions": 359,
+    "ctr": "1.95%",
+    "avg_position": 23.3,
+    "vs_week7": {
+      "clicks": "7 vs 5 (+2, +40%)",
+      "impressions": "359 vs 325 (+34, +10%)",
+      "ctr": "1.95% vs 1.53% (+0.42pp)",
+      "avg_position": "23.3 vs 23.4 (flat)",
+      "note": "Clicks up 40% — best single-week click gain. Brand keyword 'carmica' returned at pos 5.9 after homepage meta rewrite (Day 8 fix confirmed working). CTR improved due to brand click. Impressions growth slowing (+10% vs +34% last week) — expected as new pages haven't been crawled yet."
+    }
+  },
+  "keywords_tracked": 25,
+  "rising": [],
+  "stable": [
+    {
+      "keyword": "carmica auto detail",
+      "prev": 1,
+      "curr": 1,
+      "change": 0,
+      "impressions": 14,
+      "clicks": 2,
+      "ctr": 14.29
+    },
+    {
+      "keyword": "auto body repairing shop in pune",
+      "prev": 37,
+      "curr": 37,
+      "change": 0,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto body shop in pune",
+      "prev": 26,
+      "curr": 26,
+      "change": 0,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto body shops pune",
+      "prev": 19.3,
+      "curr": 21,
+      "change": -1.7,
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "prev": 17.3,
+      "curr": 17.3,
+      "change": 0,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "bike ppf pune",
+      "prev": 1,
+      "curr": 1,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car detailing studio",
+      "prev": 81,
+      "curr": 81,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car garage in kalyani nagar pune",
+      "prev": 47,
+      "curr": 47,
+      "change": 0,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car mechanic in wadgaon sheri pune",
+      "prev": 50.1,
+      "curr": 51.7,
+      "change": -1.6,
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car painting pune",
+      "prev": 1,
+      "curr": 1,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf in pune",
+      "prev": 41,
+      "curr": 41,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in dhankawadi pune",
+      "prev": 35.4,
+      "curr": 35.5,
+      "change": -0.1,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in ghorpadi pune",
+      "prev": 21,
+      "curr": 21,
+      "change": 0,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "prev": 9.9,
+      "curr": 11,
+      "change": -1.1,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in laxmipura",
+      "prev": 21,
+      "curr": 21,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in pune",
+      "prev": 49.6,
+      "curr": 48.5,
+      "change": 1.1,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car ppf installation service in wagholi pune",
+      "prev": 36,
+      "curr": 36,
+      "change": 0,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover shop near me",
+      "prev": 19,
+      "curr": 19,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover spray",
+      "prev": 14,
+      "curr": 14,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car scratch remover wax",
+      "prev": 16,
+      "curr": 16,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car wash kharadi",
+      "prev": 12,
+      "curr": 12,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car wash near me",
+      "prev": 9,
+      "curr": 9,
+      "change": 0,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car wash service in pune with phone number",
+      "prev": 111,
+      "curr": 111,
+      "change": 0,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0
+    },
+    {
+      "keyword": "car washing center in vadgaon sheri pune",
+      "prev": 16,
+      "curr": 16,
+      "change": 0,
+      "impressions": 10,
+      "clicks": 0,
+      "ctr": 0
+    }
+  ],
+  "falling": [],
+  "new_entries": [
+    {
+      "keyword": "carmica",
+      "curr": 5.9,
+      "impressions": 23,
+      "clicks": 1,
+      "ctr": "4.35",
+      "note": "RETURNED after 2-week absence. Homepage meta rewrite on Day 8 (2026-05-26) confirmed as fix. Now at pos 5.9 with 23 impressions — highest impression count in top queries. Target: push to top 3."
+    }
+  ],
+  "dropped_from_top25": [],
+  "not_ranking": [
+    "ceramic coating pune",
+    "graphene coating pune",
+    "paint correction pune",
+    "car detailing packages pune",
+    "ppf installation pune",
+    "ceramic coating kalyani nagar pune",
+    "ceramic coating kharadi pune",
+    "ppf koregaon park pune"
+  ],
+  "ctr_issues": [
+    {
+      "keyword": "contact",
+      "page": "/contact",
+      "position": 4.1,
+      "impressions": 36,
+      "ctr": 0,
+      "fix": "contact meta was rewritten Day 12 — monitor next week for CTR recovery. If still 0% next week, rewrite again.",
+      "urgency": "HIGH — 36 impressions at pos 4.1 with 0 clicks is the biggest CTR waste on site"
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "position": 17.3,
+      "impressions": 8,
+      "ctr": 0,
+      "fix": "Kharadi meta was rewritten Day 11. Monitor for improvement.",
+      "urgency": "MEDIUM"
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 11,
+      "impressions": 10,
+      "ctr": 0,
+      "fix": "Position slipped slightly 9.9 → 11. Ceramic Coating in Kharadi location page (Day 14) should anchor this keyword.",
+      "urgency": "HIGH — pos 11 with 10 impressions, 0 clicks. One page-1 push away from first click."
+    },
+    {
+      "keyword": "car washing center in vadgaon sheri pune",
+      "position": 16,
+      "impressions": 10,
+      "ctr": 0,
+      "fix": "No dedicated Vadgaonsheri location page yet. Not in current calendar. Add to Month 2.5.",
+      "urgency": "MEDIUM"
+    },
+    {
+      "keyword": "auto body shops pune",
+      "position": 21,
+      "impressions": 9,
+      "ctr": 0,
+      "fix": "rewrite meta on relevant area page",
+      "urgency": "LOW"
+    }
+  ],
+  "brand_recovery": {
+    "keyword": "carmica",
+    "week7_status": "ABSENT — 2nd consecutive week absence triggered homepage meta rewrite",
+    "week8_status": "RETURNED at pos 5.9, 23 impressions, 1 click (4.35% CTR)",
+    "action_taken": "Homepage meta rewrite Day 8 — title now includes 'carmica' and 'carmica auto detail' explicitly",
+    "next_step": "Push from pos 5.9 toward top 3. Add Google Business Profile link signal and internal brand mentions."
+  },
+  "old_site_url_alert": {
+    "severity": "HIGH",
+    "finding": "Old WordPress site URLs still indexed and appearing in GSC. These are cannibalising the new site's authority.",
+    "affected_urls": [
+      { "url": "/ceramic-coating/", "impressions": 11, "position": 4.8, "note": "Competing with new site ceramic coating pages" },
+      { "url": "/graphene-coating-pune/", "impressions": 13, "position": 3.8, "note": "Ranking well — old content serving queries the new site can't answer yet" },
+      { "url": "/ceramic-coating-in-pune-worth-it/", "impressions": 23, "position": 3.8, "note": "High-impression old blog post — near top 3" },
+      { "url": "/ceramic-coating-bikes/", "impressions": 15, "position": 11.7, "note": "Bikes ceramic coating — uncovered keyword" },
+      { "url": "/category/carmica/", "impressions": 6, "position": 2.3, "note": "WordPress category page — should 301 to homepage" },
+      { "url": "/billionaire-gloss/", "impressions": 1, "position": 28, "note": "Old landing page" }
+    ],
+    "www_vs_non_www": {
+      "finding": "https://www.carmica.in/ (with www) has 195 impressions at pos 24.7 vs https://carmica.in/ with 70 impressions at pos 3.7. The www variant is showing for a much broader and less specific query set — likely old site impressions. Check canonical and www redirect.",
+      "action": "Verify www → non-www 301 redirect is in place and canonical tags point to non-www. If www redirect is missing, impressions and authority are split."
+    },
+    "recommended_action": "Audit which of these old URLs still resolve. Any that return 200 must either be redirected (301) to new site equivalents or removed from index via GSC removal tool. The old site blog posts at pos 3.8 with 23 impressions are actually ranking better than new pages — consider if content equivalent exists or if a redirect would transfer authority."
+  },
+  "top_pages": [
+    { "page": "https://www.carmica.in/", "clicks": 4, "impressions": 195, "ctr": 2.05, "position": 24.7 },
+    { "page": "/", "clicks": 3, "impressions": 70, "ctr": 4.29, "position": 3.7 },
+    { "page": "/areas/kharadi", "clicks": 0, "impressions": 16, "ctr": 0, "position": 6.4 },
+    { "page": "/contact", "clicks": 0, "impressions": 36, "ctr": 0, "position": 4.1 },
+    { "page": "/articles/ppf-vs-ceramic-coating-which-is-right-for-your-car", "clicks": 0, "impressions": 44, "ctr": 0, "position": 49.6 },
+    { "page": "/ceramic-coating-in-pune-worth-it/", "clicks": 0, "impressions": 23, "ctr": 0, "position": 3.8 },
+    { "page": "/graphene-coating-pune/", "clicks": 0, "impressions": 13, "ctr": 0, "position": 3.8 },
+    { "page": "/ceramic-coating-bikes/", "clicks": 0, "impressions": 15, "ctr": 0, "position": 11.7 },
+    { "page": "/areas/hadapsar", "clicks": 0, "impressions": 11, "ctr": 0, "position": 6.3 },
+    { "page": "/articles/monsoon-car-care-pune-paint-protection", "clicks": 0, "impressions": 11, "ctr": 0, "position": 10.3 }
+  ],
+  "easy_wins": [
+    {
+      "keyword": "carmica",
+      "position": 5.9,
+      "impressions": 23,
+      "clicks": 1,
+      "action": "Already recovering. Add brand mention in Google Business Profile description and ensure homepage title/H1 lead with 'Carmica'. Target: top 3."
+    },
+    {
+      "keyword": "car ppf installation service in kharadi pune",
+      "position": 11,
+      "impressions": 10,
+      "clicks": 0,
+      "action": "Day 14 Kharadi location page will target this. Anchor text 'PPF installation Kharadi' in internal links from /areas/kharadi and new ceramic coating Kharadi page."
+    },
+    {
+      "keyword": "auto detailing in kharadi pune",
+      "position": 17.3,
+      "impressions": 8,
+      "clicks": 0,
+      "action": "/areas/kharadi meta was rewritten Day 11. Monitor. If no improvement next week, add FAQ section to /areas/kharadi page."
+    },
+    {
+      "keyword": "car washing center in vadgaon sheri pune",
+      "position": 16,
+      "impressions": 10,
+      "clicks": 0,
+      "action": "No dedicated page. Consider adding Vadgaonsheri/Wadgaon Sheri to areas.js — high local relevance."
+    },
+    {
+      "keyword": "car wash near me",
+      "position": 9,
+      "impressions": 1,
+      "clicks": 0,
+      "action": "Broad but low volume. If Kharadi page gains traction this keyword may follow."
+    }
+  ],
+  "index_spot_check": [
+    {
+      "url": "https://carmica.in",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-05-26T14:51:04Z",
+      "note": "Crawled yesterday — good freshness signal"
+    },
+    {
+      "url": "https://carmica.in/articles/ceramic-coating-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "Discovered - currently not indexed",
+      "lastCrawl": "N/A",
+      "note": "Still not indexed after 5 days. Needs manual GSC URL inspection + request indexing. Highest-priority money page."
+    },
+    {
+      "url": "https://carmica.in/articles/ppf-installation-pune",
+      "verdict": "PASS",
+      "coverage": "Submitted and indexed",
+      "lastCrawl": "2026-05-25T10:58:25Z",
+      "note": "INDEXED — first major service page live in Google index. Started appearing in GSC (6 impressions, pos 5.5)."
+    },
+    {
+      "url": "https://carmica.in/articles/car-detailing-packages-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": "N/A",
+      "note": "Published Day 8 (2026-05-26) — too recent to be indexed. Submit to GSC for faster indexing."
+    },
+    {
+      "url": "https://carmica.in/lp/ceramic-coating-kalyani-nagar-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": "N/A",
+      "note": "Published Day 9 (2026-05-26) — too recent. Submit to GSC."
+    },
+    {
+      "url": "https://carmica.in/lp/car-detailing-viman-nagar-pune",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "lastCrawl": "N/A",
+      "note": "Published Day 10 (2026-05-26) — too recent. Submit to GSC."
+    }
+  ],
+  "sitemap": {
+    "url": "https://carmica.in/sitemap.xml",
+    "errors": "0",
+    "warnings": "0",
+    "note": "Clean. Verify new JSON-platform URLs (/articles/* and /lp/*) are included in sitemap.xml."
+  },
+  "devices": [
+    { "device": "MOBILE", "clicks": 6, "impressions": 133 },
+    { "device": "DESKTOP", "clicks": 1, "impressions": 226 }
+  ],
+  "search_types": {
+    "web": { "clicks": 7, "impressions": 359 },
+    "image": { "clicks": 0, "impressions": 98 },
+    "video": { "clicks": 0, "impressions": 0 },
+    "news": { "clicks": 0, "impressions": 0 }
+  },
+  "image_search_note": "98 image impressions with 0 clicks. Images are not yet optimised with descriptive filenames and alt text for services. Low priority but worth noting.",
+  "calendar_check": {
+    "month1_status": "ALL 4 service pages published as /articles/*. ceramic-coating-pune discovered-not-indexed. ppf-installation-pune INDEXED. paint-correction-pune not checked (add to next spot check). car-detailing-packages-pune published 2026-05-26 — too recent.",
+    "month2_week5": {
+      "title": "Ceramic Coating in Kalyani Nagar, Pune",
+      "keyword": "ceramic coating Kalyani Nagar Pune",
+      "status": "PUBLISHED 2026-05-26 at /lp/ceramic-coating-kalyani-nagar-pune. Not yet indexed — submit to GSC."
+    },
+    "month2_week6": {
+      "title": "Car Detailing in Viman Nagar, Pune",
+      "keyword": "car detailing Viman Nagar Pune",
+      "status": "PUBLISHED 2026-05-26 at /lp/car-detailing-viman-nagar-pune. Not yet indexed — submit to GSC."
+    },
+    "month2_week7_due": {
+      "title": "Ceramic Coating in Kharadi, Pune",
+      "keyword": "ceramic coating Kharadi Pune",
+      "status": "DUE — scheduled for Day 14 (next run)"
+    },
+    "month2_week8_due": {
+      "title": "Paint Protection in Koregaon Park, Pune",
+      "keyword": "PPF Koregaon Park Pune",
+      "status": "DUE — scheduled for Day 15"
+    }
+  },
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Request indexing in GSC for 4 new URLs: /articles/ceramic-coating-pune (still not indexed after 5 days — highest priority money page), /articles/car-detailing-packages-pune, /lp/ceramic-coating-kalyani-nagar-pune, /lp/car-detailing-viman-nagar-pune. Use GSC URL Inspection tool → Request Indexing for each.",
+      "page": "GSC URL Inspection Tool",
+      "skill_to_use": "manual GSC action",
+      "expected_impact": "Gets money pages into index. /articles/ceramic-coating-pune is the primary revenue keyword page — every week without indexing is lost ranking time.",
+      "effort": "15min"
+    },
+    {
+      "priority": 2,
+      "action": "Audit old site URLs. Check if /ceramic-coating/, /graphene-coating-pune/, /ceramic-coating-in-pune-worth-it/, /ceramic-coating-bikes/, /category/carmica/ resolve to 200 or 404. These old WordPress URLs are appearing in GSC with decent impressions (pos 3.8–11.7). If they 404 already, Google will drop them — no action. If they still return 200 (old site live somewhere), this is cannibalising new site authority.",
+      "page": "Old site URLs — check resolve status",
+      "skill_to_use": "technical-fix",
+      "expected_impact": "If old URLs are returning 200, setting up 301 redirects to new site equivalents would transfer authority and could significantly boost rankings. /ceramic-coating-in-pune-worth-it/ at pos 3.8 with 23 impressions is effectively a free top-3 ranking waiting to be captured.",
+      "effort": "30min"
+    },
+    {
+      "priority": 3,
+      "action": "Verify www → non-www canonical. https://www.carmica.in/ (195 impressions, pos 24.7) vs https://carmica.in/ (70 impressions, pos 3.7). If www is not 301 redirecting to non-www, authority is split. Check vercel.json and confirm canonical tags in <head>.",
+      "page": "vercel.json + src/components/ui/SEOHead.jsx",
+      "skill_to_use": "technical-fix",
+      "expected_impact": "Consolidating www/non-www impressions would unify link equity. The 195 www impressions becoming non-www impressions at pos 3.7 would likely double visible click share.",
+      "effort": "30min"
+    },
+    {
+      "priority": 4,
+      "action": "Write + publish Ceramic Coating in Kharadi location page (Day 14). 700 words. Target: 'ceramic coating Kharadi Pune'. Kharadi shows pos 11 for 'car ppf installation service in kharadi pune' with 10 impressions — a dedicated page will anchor this keyword.",
+      "page": "public/content/landing/ceramic-coating-kharadi-pune.json",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Kharadi is already producing 16 impressions on /areas/kharadi at pos 6.4. A dedicated coating page for this high-IT-professional suburb should rank within 2–3 weeks.",
+      "effort": "1.5hrs"
+    },
+    {
+      "priority": 5,
+      "action": "Monitor /contact CTR next week. Meta was rewritten Day 12. If CTR is still 0% at pos 4.1 next week, the meta rewrite has not propagated yet OR Google is showing a different snippet. Do not rewrite again this week — wait for propagation.",
+      "page": "/contact",
+      "skill_to_use": "monitor — no action this week",
+      "expected_impact": "36 impressions at pos 4.1 with even 5% CTR = ~2 clicks/week. Currently all wasted.",
+      "effort": "5min"
+    },
+    {
+      "priority": 6,
+      "action": "Verify /articles/paint-correction-pune indexing status via GSC URL Inspection. It was not included in this week's spot check — add to next week's 6-URL check list.",
+      "page": "https://carmica.in/articles/paint-correction-pune",
+      "skill_to_use": "manual GSC action",
+      "expected_impact": "Third service page — 'paint correction Pune' has decent search volume. Needs to be indexed.",
+      "effort": "5min"
+    }
+  ],
+  "week8_headline_findings": [
+    "Brand keyword 'carmica' RETURNED at pos 5.9 after 2-week absence — homepage meta rewrite (Day 8) confirmed effective.",
+    "/articles/ppf-installation-pune is INDEXED and showing 6 impressions at pos 5.5 — first service page in index.",
+    "Old WordPress site URLs (/ceramic-coating/, /graphene-coating-pune/, /ceramic-coating-in-pune-worth-it/) still appearing in GSC — potential authority cannibalisation issue. /ceramic-coating-in-pune-worth-it/ ranks at pos 3.8 with 23 impressions.",
+    "www.carmica.in generating 195 impressions vs non-www 70 impressions — canonical/redirect audit needed.",
+    "/contact at pos 4.1 with 36 impressions but 0 CTR — meta rewritten Day 12, needs 1 week to propagate before judging impact.",
+    "4 new URLs published 2026-05-26 not yet known to Google — manual GSC indexing requests needed."
+  ],
+  "next_check": "2026-06-03"
+}

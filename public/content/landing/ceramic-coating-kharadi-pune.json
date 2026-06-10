@@ -1,0 +1,191 @@
+{
+  "type": "landing",
+  "slug": "ceramic-coating-kharadi-pune",
+  "meta": {
+    "title": "Car PPF Installation Service in Kharadi, Pune | Auto Detailing — Carmica",
+    "seoTitle": "Car PPF Installation Service in Kharadi, Pune | Carmica",
+    "description": "Professional car PPF installation service in Kharadi, Pune. Stop stone chips from Kharadi Bypass. Auto detailing & ceramic coating. 10 min pickup & drop. Book free gloss check.",
+    "canonical": "/lp/ceramic-coating-kharadi-pune",
+    "noindex": false
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "Kharadi, Pune",
+      "headline": "PPF & Ceramic Coating in Kharadi — Studio 10 Minutes Away",
+      "subheadline": "Stone chips from the Nagar highway, construction dust, and society washer swirls are damaging your paint. PPF stops stone chips, ceramic coating stops washage damage — and our studio is 10 minutes away with free pickup included.",
+      "ctaPrimary": {
+        "label": "Book a Free Gloss Check",
+        "whatsappMessage": "Hi, I'm in Kharadi and want to book a free gloss check for ceramic coating."
+      },
+      "ctaSecondary": {
+        "label": "See What's Included",
+        "href": "#what-you-get"
+      },
+      "trustBadges": ["10 Min from Kharadi Bypass", "Glossmeter-Verified Results", "Free Pickup & Drop"]
+    },
+    {
+      "type": "problem",
+      "eyebrow": "Why Kharadi Cars Need Ceramic Coating",
+      "heading": "Your Paint Is Taking More Damage Than You Realise",
+      "paragraphs": [
+        "Kharadi sits at the junction of the Pune–Nagar highway and the Bypass. That means your car is exposed daily to construction dust from ongoing infrastructure projects, stone chips from NH60 highway traffic, and the hard water mineral deposits that come with every car wash from Pune's municipal supply. Each of these attacks your clear coat in a different way.",
+        "Most society washers in Kharadi IT housing use a single bucket and a communal mitt. The dragging motion against your paint — without enough water lubrication — creates fine scratches that show up as swirl marks under direct sunlight. On a dark or silver car, this is visible damage that cannot be washed off. Polishing removes it. Coating prevents the next round.",
+        "Ceramic coating creates a hard, semi-permanent barrier on your clear coat that water beads off, contaminants cannot bond to, and washing damage cannot penetrate as easily. We measure the result with a calibrated glossmeter before and after every job — so you have the numbers, not just a word from the studio."
+      ]
+    },
+    {
+      "type": "features",
+      "eyebrow": "What Ceramic Coating Does",
+      "heading": "What You Get After Ceramic Coating at Carmica",
+      "items": [
+        {
+          "title": "Hard Water Protection",
+          "description": "Ceramic coating's hydrophobic surface causes water to bead and roll off before mineral deposits can etch into your paint. Pune's high-TDS water stops causing damage.",
+          "icon": "shield"
+        },
+        {
+          "title": "Swirl-Resistant Surface",
+          "description": "9H hardness-rated ceramic significantly reduces swirl formation from routine washing. Your paint stays sharper through months of society washer use.",
+          "icon": "star"
+        },
+        {
+          "title": "Easier to Clean",
+          "description": "Coated paint repels dust and construction contamination. Your car stays cleaner between washes — which matters in Kharadi's active dust environment.",
+          "icon": "zap"
+        },
+        {
+          "title": "Glossmeter Verification",
+          "description": "We measure gloss units before and after every job and document both readings. You receive your proof at delivery — not a promise.",
+          "icon": "document"
+        },
+        {
+          "title": "Free Pickup & Drop",
+          "description": "Complimentary pickup and drop within Kharadi for all coating sessions. No need to take time away from work.",
+          "icon": "clock"
+        },
+        {
+          "title": "Studio 10 Minutes Away",
+          "description": "Our studio is in New Kalyani Nagar — 10 minutes via Kharadi Bypass Road. Walk-ins welcome for gloss checks during studio hours.",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "eyebrow": "Our Process",
+      "heading": "What Happens at the Studio",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Free Gloss Check",
+          "body": "We measure your paint's current gloss units with a calibrated glossmeter and assess the surface condition — including swirl marks, water spots, and paint depth. You get an honest recommendation, not a default upsell."
+        },
+        {
+          "number": "02",
+          "title": "Decontamination & Correction",
+          "body": "pH-neutral foam wash, clay bar decontamination, and machine paint correction if your paint has swirl marks or fine scratches. Ceramic coating must go on a clean, corrected surface to bond properly and last its full lifespan."
+        },
+        {
+          "number": "03",
+          "title": "Ceramic or Graphene Coating Application",
+          "body": "SiO2 ceramic or graphene-infused nano ceramic applied panel by panel in our controlled studio environment. One or two layers depending on your package. Cure time is respected — no rushing the job."
+        },
+        {
+          "number": "04",
+          "title": "Glossmeter Verification & Handoff",
+          "body": "Post-coating glossmeter reading taken on all main panels. Both readings documented and shared with you. We walk you through the maintenance routine at delivery so the coating performs as expected."
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "heading": "Ceramic Coating Prices for Kharadi",
+      "note": "Prices depend on car size and paint condition. All packages include pre-coating assessment and post-coating glossmeter verification.",
+      "plans": [
+        {
+          "name": "Ceramic Coating",
+          "price": "₹12,000 – ₹16,000",
+          "priceNote": "+ paint correction if needed",
+          "features": [
+            "SiO2 / 9H nano ceramic",
+            "2–3 year protection",
+            "Decontamination prep included",
+            "Glossmeter before & after",
+            "Free post-wash top-up (30 days)"
+          ],
+          "featured": false
+        },
+        {
+          "name": "Graphene Coating",
+          "price": "₹18,000 – ₹25,000",
+          "priceNote": "+ paint correction if needed",
+          "features": [
+            "Graphene-infused nano ceramic",
+            "5–7 year protection",
+            "Better heat resistance (Pune summers)",
+            "Better water repellency (monsoon)",
+            "Decontamination + correction prep",
+            "Glossmeter before & after"
+          ],
+          "featured": true
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "heading": "Kharadi Customers",
+      "items": [
+        {
+          "quote": "Had my XUV700 done — graphene coating plus single-stage correction. The gloss went from 71 to 94. They picked it up from my Kharadi society and delivered it the next evening. No hassle at all.",
+          "name": "Rohan P.",
+          "car": "Mahindra XUV700",
+          "area": "Kharadi",
+          "beforeGU": 71,
+          "afterGU": 94
+        },
+        {
+          "quote": "My Nexon EV had terrible swirl marks from 18 months of a society washer. After correction and ceramic coating at Carmica, it looks better than the showroom. The glossmeter reading was the proof I needed.",
+          "name": "Sneha K.",
+          "car": "Tata Nexon EV",
+          "area": "Kharadi Bypass",
+          "beforeGU": 65,
+          "afterGU": 89
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How long does a ceramic coating session take for a Kharadi pickup?",
+          "a": "A ceramic coating session typically takes 1–2 days including prep, application, and initial cure time. Graphene coating with paint correction takes 2 full days. We provide a specific timeline at the free gloss check, and arrange pickup and delivery around your schedule."
+        },
+        {
+          "q": "Do you pick up cars from Kharadi?",
+          "a": "Yes. We offer complimentary pickup and drop within Kharadi and nearby areas for all main coating and correction sessions. WhatsApp us with your address and we will arrange a time."
+        },
+        {
+          "q": "Can ceramic coating remove existing swirl marks?",
+          "a": "No — coating protects the surface going forward, but it does not remove defects. If your paint has visible swirl marks, we recommend machine paint correction first, then coating. Coating locks in the surface as-is, so starting with corrected paint gives you the best long-term result."
+        },
+        {
+          "q": "Is graphene coating better than ceramic for Pune conditions?",
+          "a": "For Pune specifically, graphene is our recommendation. It handles the extreme heat load on bonnets in Pune's summer (above 60°C) better than standard ceramic and its hydrophobic effect lasts longer through monsoon conditions. The lifespan is also 5–7 years versus 2–3 years for ceramic."
+        },
+        {
+          "q": "Can I also get PPF done at the same time as ceramic coating?",
+          "a": "Yes. PPF and ceramic coating complement each other — PPF on the impact zones (bonnet, bumper, A-pillars) handles stone chips from Nagar highway driving, ceramic handles the rest of the car's chemical and wash protection. We can quote and schedule both at the same session."
+        }
+      ]
+    },
+    {
+      "type": "cta_banner",
+      "heading": "Book a Free Gloss Check — Free Pickup from Kharadi",
+      "body": "No commitment required. We measure your paint, show you the gloss reading, and give you an honest recommendation. Free pickup from Kharadi included.",
+      "buttonLabel": "Book Free Gloss Check →",
+      "whatsappMessage": "Hi, I'm in Kharadi and want to book a free gloss check for ceramic coating."
+    }
+  ]
+}

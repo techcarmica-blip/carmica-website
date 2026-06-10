@@ -1,0 +1,103 @@
+{
+  "week": 1,
+  "report_date": "2026-05-20",
+  "data_source": "gsc-metrics-api",
+  "gsc_period": { "start": "2026-04-22", "end": "2026-05-19" },
+  "overall": {
+    "clicks": 0,
+    "impressions": 0,
+    "ctr": "0%",
+    "avg_position": 0
+  },
+  "status": "early-indexing",
+  "note": "Sitemap submitted 2026-05-19. Google has not yet crawled or indexed any pages. Zero data is expected — not a problem.",
+  "keywords_tracked": 0,
+  "rising": [],
+  "stable": [],
+  "falling": [],
+  "new_entries": [],
+  "not_ranking": [
+    "ceramic coating Pune",
+    "PPF installation Pune",
+    "paint correction Pune",
+    "car detailing packages Pune",
+    "ceramic coating Kalyani Nagar Pune",
+    "car detailing Viman Nagar Pune",
+    "ceramic coating Kharadi Pune",
+    "PPF Koregaon Park Pune"
+  ],
+  "ctr_issues": [],
+  "easy_wins": [],
+  "index_spot_check": [
+    { "url": "https://carmica.in", "verdict": "UNKNOWN", "coverageState": "Not yet crawled", "lastCrawl": "Never" },
+    { "url": "https://carmica.in/services/ceramic-coating-pune", "verdict": "UNKNOWN", "coverageState": "Not yet crawled", "lastCrawl": "Never" },
+    { "url": "https://carmica.in/services/car-detailing-pune", "verdict": "UNKNOWN", "coverageState": "Not yet crawled", "lastCrawl": "Never" },
+    { "url": "https://carmica.in/plans", "verdict": "UNKNOWN", "coverageState": "Not yet crawled", "lastCrawl": "Never" },
+    { "url": "https://carmica.in/areas/kalyani-nagar", "verdict": "UNKNOWN", "coverageState": "Not yet crawled", "lastCrawl": "Never" }
+  ],
+  "sitemap": {
+    "url": "https://carmica.in/sitemap.xml",
+    "submitted": "2026-05-19",
+    "errors": 0,
+    "warnings": 0,
+    "pages_listed": 24,
+    "pages_indexed": 0
+  },
+  "calendar_check": {
+    "week_1_due": [
+      { "title": "Ceramic Coating in Pune — Carmica Auto Detail", "type": "service-page", "keyword": "ceramic coating Pune", "words": 1500, "priority": "P1", "status": "NOT PUBLISHED" }
+    ],
+    "published_this_week": 0,
+    "behind_schedule": [
+      "Ceramic Coating in Pune service page (Week 1, P1)"
+    ]
+  },
+  "actions_this_week": [
+    {
+      "priority": 1,
+      "action": "Write and publish Ceramic Coating service page",
+      "page": "/articles/ceramic-coating-pune",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Primary money keyword — ranking this page is the #1 SEO goal",
+      "effort": "half-day",
+      "command": "/content-writer service-page \"ceramic coating Pune\""
+    },
+    {
+      "priority": 2,
+      "action": "Request manual indexing for homepage via GSC URL Inspection tool",
+      "page": "https://carmica.in",
+      "skill_to_use": "manual-gsc",
+      "expected_impact": "Speeds up initial crawl by 2–5 days",
+      "effort": "30min",
+      "command": "GSC > URL Inspection > https://carmica.in > Request Indexing"
+    },
+    {
+      "priority": 3,
+      "action": "Write and publish PPF service page",
+      "page": "/articles/ppf-installation-pune",
+      "skill_to_use": "content-writer",
+      "expected_impact": "Second P1 keyword — needed before blog posts reference it",
+      "effort": "half-day",
+      "command": "/content-writer service-page \"PPF installation Pune\""
+    },
+    {
+      "priority": 4,
+      "action": "Complete image alt text audit",
+      "page": "site-wide",
+      "skill_to_use": "technical-fix",
+      "expected_impact": "Accessibility + image search signals",
+      "effort": "1hr",
+      "command": "Audit <img> tags in Home.jsx, service pages, testimonials"
+    },
+    {
+      "priority": 5,
+      "action": "Rerun /performance-tracker next Monday (2026-05-27)",
+      "page": null,
+      "skill_to_use": "performance-tracker",
+      "expected_impact": "First meaningful indexing data expected by then",
+      "effort": "30min",
+      "command": "/performance-tracker"
+    }
+  ],
+  "next_check": "2026-05-27"
+}
